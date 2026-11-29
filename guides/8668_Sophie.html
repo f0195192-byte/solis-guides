@@ -2,7 +2,7 @@
 <html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
 @font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
-@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
+@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-bold.woff2') format('woff2')}
 @font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:italic;src:url('/assets/oakes-regular-italic.woff2') format('woff2')}
 
 *{box-sizing:border-box;margin:0;padding:0}
@@ -17,7 +17,6 @@
 .slide.on{display:block}
 @keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 
-/* COVER — solid black */
 .cover{background:#0d0d0d;padding:48px 36px 48px;min-height:520px;border-bottom:1px solid #1e1e1e}
 .cover-logo{margin-bottom:52px}
 .cover-eyebrow{font-size:14px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:22px}
@@ -30,29 +29,23 @@
 .chk-dot{width:22px;height:22px;border-radius:50%;background:#e8407a;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .chk-dot svg{width:11px;height:11px}
 
-/* INNER PAGES */
 .pg{background:#0d0d0d;padding:32px 36px 40px}
 .pg-label{font-size:9px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#e8407a;margin-bottom:8px}
 .pg-title{font-family:'Oakes Grotesk',sans-serif;font-size:30px;line-height:1.1;color:#fff;margin-bottom:12px}
 .pink-rule{border:none;border-top:1px solid #e8407a;margin:0 0 22px}
 .rule{border:none;border-top:1px solid #1e1e1e;margin:22px 0}
 
-/* SPEC TABLE */
 .specs{width:100%;border-collapse:collapse;margin-bottom:22px}
 .specs tr:nth-child(odd) td{background:#141414}
 .specs td{padding:11px 12px;font-size:13px;border-bottom:1px solid #1e1e1e;color:#fff}
 .specs td:first-child{font-weight:600;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#fff;width:36%}
 .specs td:last-child{color:#fff}
 
-/* GOALS BOX */
-
-/* SCIENCE */
 .sci{margin-bottom:22px;padding-bottom:22px;border-bottom:1px solid #1e1e1e}
 .sci:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
 .sci h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .sci p{font-size:13px;line-height:1.7;color:#fff}
 
-/* PROTOCOL CARDS */
 .pc{background:#111;border:1px solid #222;border-radius:12px;padding:20px 20px 16px;margin-bottom:14px;position:relative;overflow:hidden}
 .pc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:#e8407a;border-radius:0}
 .pc-name{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#e8407a;margin-bottom:14px}
@@ -64,29 +57,24 @@
 .pc-tip{font-size:12px;color:#e8407a;font-weight:500;margin-top:8px}
 .badge{display:inline-block;background:#1a0810;border:1px solid #3d1022;border-radius:20px;font-size:10px;font-weight:500;color:#e8407a;padding:4px 12px;margin-top:10px}
 
-/* FAQS */
 .faq{margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #1e1e1e}
 .faq:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
 .faq h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .faq p{font-size:13px;line-height:1.7;color:#fff}
 
-/* BENEFITS */
 .ben{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start}
 .ben-lbl{font-size:13px;font-weight:600;color:#e8407a;min-width:126px;padding-top:2px}
 .ben-txt{font-size:13px;line-height:1.7;color:#fff;flex:1}
 
-/* REFS */
 .ref{margin-bottom:14px;padding-left:16px;position:relative}
 .ref::before{content:'•';position:absolute;left:0;top:1px;color:#e8407a;font-size:14px}
 .ref-auth{font-size:13px;font-weight:600;color:#fff}
 .ref-body{font-size:13px;line-height:1.7;color:#fff}
 
-/* DISCLAIMER */
 .disc-box{background:#111;border:1px solid #1e1e1e;border-radius:10px;padding:18px 20px;margin-bottom:24px}
 .disc-box p{font-size:13px;line-height:1.7;color:#fff;margin-bottom:14px}
 .disc-box p:last-child{margin-bottom:0}
 
-/* CLOSING */
 .closing{border-radius:12px;padding:36px 28px;text-align:center;background:linear-gradient(135deg,#8eb4e3,#9b4fbe,#cc3399,#f0508c,#f05a5a)}
 .c-wm{font-size:20px;font-weight:500;letter-spacing:.14em;color:#fff;display:block;margin-bottom:20px}
 .cpill{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:7px 16px;font-size:12px;color:#fff;margin:4px}
@@ -164,12 +152,24 @@
       <div class="pg-title">Your health &amp; wellness goals</div>
       <hr class="pink-rule">
       <div class="sci">
-        <h3>Perimenopause Symptoms &amp; Hormonal Balance</h3>
-        <p>Your primary goal. Managing hot flushes, night sweats, mood fluctuations, and sleep disruption through hormonal stabilisation and autonomic nervous system balance.</p>
+        <h3>Mood, Anxiety &amp; Stress</h3>
+        <p>Managing chronic stress and anxiety responses. Your nervous system has become hyperactive, triggering excessive worry and physical tension that disrupts daily life and wellbeing.</p>
       </div>
       <div class="sci">
-        <h3>Fat Loss &amp; Body Composition</h3>
-        <p>Targeting stubborn belly fat and improving overall metabolism and body composition through enhanced fat mobilisation and cellular energy production.</p>
+        <h3>Low Mood &amp; Depression</h3>
+        <p>Addressing persistent low mood and depressive symptoms. These often reflect neurotransmitter imbalances and reduced mitochondrial energy production in brain regions controlling mood regulation.</p>
+      </div>
+      <div class="sci">
+        <h3>Brain Fog &amp; Mental Clarity</h3>
+        <p>Improving cognitive focus and mental clarity. Brain fog typically stems from insufficient cellular energy, neuroinflammation, and reduced blood flow to cognitive areas, leaving you struggling to concentrate.</p>
+      </div>
+      <div class="sci">
+        <h3>Energy &amp; Motivation</h3>
+        <p>Restoring sustained energy and drive throughout the day. Low motivation and fatigue often reflect mitochondrial dysfunction and systemic inflammation, making even routine tasks feel exhausting.</p>
+      </div>
+      <div class="sci">
+        <h3>Muscle Recovery &amp; Lower Back Pain</h3>
+        <p>Supporting post-workout soreness recovery and managing lower back pain. These require both reduced inflammation in affected tissues and enhanced cellular energy for tissue repair and regeneration.</p>
       </div>
     </div>
   </div>
@@ -180,12 +180,24 @@
       <div class="pg-title">How red light therapy helps</div>
       <hr class="pink-rule">
       <div class="sci">
-        <h3>Perimenopause Symptoms &amp; Hormonal Balance</h3>
-        <p>Perimenopause involves declining oestrogen which disrupts your hypothalamus — your brain's temperature regulation centre — causing vasomotor symptoms like hot flushes and night sweats. Red and near-infrared light therapy stabilises these dysregulated systems by stimulating beta-endorphin release (natural mood regulators) whilst modulating your autonomic nervous system function. This helps your brain's regulatory centres adapt to hormonal changes more smoothly. Enhanced mitochondrial function supports steady energy production, whilst improved cerebral blood flow helps reduce cognitive symptoms like brain fog. The result is reduced hot flush severity and frequency, improved mood stability, better sleep quality, and enhanced mental clarity during this transition.</p>
+        <h3>Mood, Anxiety &amp; Stress</h3>
+        <p>Red and near-infrared light penetrate your skull to reach brain regions controlling mood and stress responses. The light is absorbed by mitochondria in neurons, dramatically increasing ATP production—the cellular energy neurons need to synthesise neurotransmitters like serotonin, dopamine, and GABA that regulate mood. Simultaneously, NIR wavelengths reduce neuroinflammation, addressing one of the core drivers of depression and anxiety. Enhanced cerebral blood flow delivers more oxygen and nutrients whilst helping your brain clear inflammatory molecules that perpetuate mood disorders. The result is measurably improved mood and reduced anxiety—often within a single session.</p>
       </div>
       <div class="sci">
-        <h3>Fat Loss &amp; Body Composition</h3>
-        <p>Stubborn fat resists diet and exercise because fat cells tightly hold stored triglycerides, and your body struggles to access them for fuel—particularly in problem areas like the abdomen and thighs. Red light therapy creates temporary pores in fat cell membranes, causing them to release stored fat into your bloodstream where it becomes available fuel for your body to burn. Combined with exercise, your body can actually mobilise and burn this previously locked-away fat. Applied to specific zones like your belly, red light preferentially releases fat from those exact locations when paired with movement and proper nutrition. Enhanced mitochondrial function throughout your body also boosts overall metabolic efficiency, helping your body convert mobilised fat into usable energy more efficiently.</p>
+        <h3>Low Mood &amp; Depression</h3>
+        <p>Depression involves both neurotransmitter dysfunction and mitochondrial decline in mood-regulating brain regions. Red light therapy addresses both. By stimulating cytochrome c oxidase in neuronal mitochondria, it boosts ATP production, giving neurons energy to produce serotonin and other mood-supporting neurotransmitters. The enhanced energy also supports neuroplasticity—your brain's ability to form new neural pathways and "rewire" depression patterns. Additionally, improved mitochondrial function reduces oxidative stress that damages brain tissue, addressing a fundamental driver of mood disorders that conventional antidepressants don't directly target.</p>
+      </div>
+      <div class="sci">
+        <h3>Brain Fog &amp; Mental Clarity</h3>
+        <p>Your brain consumes 20% of your body's energy despite being only 2% of your weight—it's exceptionally hungry. When mitochondria decline with age or stress, cognitive performance suffers: memory weakens, focus deteriorates, and mental fog sets in. Red and NIR light penetrate your skull to reach cortical and subcortical regions responsible for executive function, attention, and memory. Enhanced mitochondrial ATP production directly supports information processing, working memory, and sustained attention. Improved cerebral circulation delivers more oxygen to neural tissue whilst helping clear metabolic waste. The result is noticeably sharper focus, faster processing, and clearer thinking.</p>
+      </div>
+      <div class="sci">
+        <h3>Energy &amp; Motivation</h3>
+        <p>Chronic fatigue isn't laziness—it's often mitochondrial dysfunction. Your mitochondria produce ATP, the energy currency fuelling every biological process from thinking to moving. When mitochondrial efficiency declines, ATP production drops and you feel exhausted. Red and NIR light directly activates cytochrome c oxidase, a key enzyme in your mitochondria's energy production pathway, dramatically increasing ATP output throughout your body. This stimulation also reduces oxidative stress damaging mitochondrial function. With more cellular energy available, your brain has fuel for motivation and drive, your muscles have energy for movement, and your organs have energy for optimal function. Essentially, you're upgrading your cellular powerplants to produce more energy more efficiently.</p>
+      </div>
+      <div class="sci">
+        <h3>Muscle Recovery &amp; Lower Back Pain</h3>
+        <p>Lower back pain and post-workout soreness both stem from inflammation and inadequate cellular energy for tissue repair. Red and NIR light penetrates deep into muscle tissue and surrounding structures. It downregulates pro-inflammatory cytokines that drive pain and swelling whilst enhancing ATP production in muscle cells, giving them energy to repair micro-damage and clear metabolic waste like lactic acid. For lower back pain specifically, NIR wavelengths penetrate through muscle to reach spinal tissues and nerve endings, reducing inflammatory response and nerve sensitisation. Enhanced blood flow delivers oxygen and nutrients needed for healing whilst removing inflammatory compounds perpetuating the pain cycle. The result is faster recovery from soreness, reduced pain intensity, and improved mobility.</p>
       </div>
     </div>
   </div>
@@ -195,32 +207,74 @@
       <div class="pg-label">Your protocol</div>
       <hr class="pink-rule">
       <div class="pc">
-        <div class="pc-name">Perimenopause Symptoms &amp; Hormonal Balance</div>
+        <div class="pc-name">Mood, Anxiety &amp; Stress</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
           <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm</div></div>
-          <div><div class="pc-lbl">Duration</div><div class="pc-val">15 min</div></div>
-          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Face &amp; torso</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Forehead</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Stand or sit facing the panel with your face and torso exposed. The SUPREME 2.0's large coverage area makes it perfect for treating multiple areas in a single session. Focus on the forehead and upper chest for optimal hormonal regulation support.</div>
-        <div class="pc-tip">Tip: Morning sessions work best for perimenopause support — red light mirrors sunrise wavelengths and helps stabilise circadian rhythms disrupted by hormonal changes.</div>
-        <div><span class="badge">✦ Results visible: 2–6 weeks</span></div>
+        <div class="pc-note">Sit or stand facing the SUPREME 2.0 with the panel directed at your forehead. Close your eyes or use protective goggles. The light needs to reach your prefrontal cortex and mood-regulating brain regions, so forehead positioning is critical. Morning sessions work best to support circadian alignment and set your mood for the day.</div>
+        <div class="pc-tip">Tip: Many users notice a mood lift within the first few sessions. Consistency is key—daily use shows the strongest results for anxiety and mood management.</div>
+        <div><span class="badge">✦ Results visible: days to 2 weeks</span></div>
       </div>
       <div class="pc">
-        <div class="pc-name">Fat Loss &amp; Body Composition</div>
+        <div class="pc-name">Low Mood &amp; Depression</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
-          <div><div class="pc-lbl">Distance</div><div class="pc-val">15 cm</div></div>
-          <div><div class="pc-lbl">Duration</div><div class="pc-val">20 min</div></div>
-          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–4× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Lower abdomen &amp; torso</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Forehead</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Use immediately before exercise for maximum fat mobilisation. Position the SUPREME 2.0 close to your abdomen to target stubborn belly fat. The panel's broad coverage means you'll capture the entire abdominal area and surrounding zones in one session. Keep at 15 cm distance for optimal fat cell membrane permeability.</div>
-        <div class="pc-tip">Tip: Use this protocol 20–60 minutes before cardio or strength training. The mobilised fat will be readily available for your body to burn during your workout.</div>
-        <div><span class="badge">✦ Results visible: 4–6 weeks</span></div>
+        <div class="pc-note">Same protocol as mood and anxiety—the SUPREME 2.0's broad coverage allows excellent forehead targeting. Daily morning sessions provide consistent brain mitochondrial stimulation, supporting stable neurotransmitter production and mood regulation. This consistency creates cumulative benefits over 4–6 weeks.</div>
+        <div class="pc-tip">Tip: Pair with other mood-supporting practices (movement, social connection, sleep hygiene) for optimal effect. Red light therapy enhances these practices rather than replacing them.</div>
+        <div><span class="badge">✦ Results visible: 2–4 weeks</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Brain Fog &amp; Mental Clarity</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–5× / week</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Forehead</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Morning sessions before work or focused tasks are ideal—red light therapy works acutely to sharpen focus within your session and continues supporting clarity throughout the day. The SUPREME 2.0's power output ensures excellent penetration to executive function and memory regions.</div>
+        <div class="pc-tip">Tip: Use immediately before work or study for best results. Many users report noticing sharper focus and faster thinking within 20 minutes of their session.</div>
+        <div><span class="badge">✦ Results visible: days to 1 week</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Energy &amp; Motivation</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">20 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Chest / torso</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Stand or sit with your chest and torso facing the SUPREME 2.0. This position targets your heart, lungs, and central organs—maximising systemic mitochondrial stimulation for whole-body energy production. Daily morning sessions align with natural circadian rhythms and sunrise wavelengths, supporting sustained energy throughout your day.</div>
+        <div class="pc-tip">Tip: Morning sessions are ideal. Red light mirrors sunrise wavelengths, signalling to your body that it's time to be awake and energised. This circadian alignment amplifies energy and motivation benefits.</div>
+        <div><span class="badge">✦ Results: days to 1–2 weeks</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Muscle Recovery &amp; Lower Back Pain</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">10 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">15 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">Post-workout or daily</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Lower back</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Position the SUPREME 2.0 to target your lower back directly, 10 cm away for maximum intensity. Apply immediately post-workout for DOMS reduction—the NIR penetration depth reaches deep muscle tissue and spinal structures where pain originates. For chronic lower back pain, daily sessions work best. The SUPREME 2.0's broad coverage ensures complete lower back coverage without repositioning.</div>
+        <div class="pc-tip">Tip: Post-workout sessions enhance recovery whilst morning or evening sessions manage chronic pain. Some users apply a heat pack after their session to enhance circulation further.</div>
+        <div><span class="badge">✦ Results visible: 1–2 weeks</span></div>
       </div>
     </div>
   </div>
@@ -232,30 +286,30 @@
       <hr class="pink-rule">
       <div class="faq">
         <h3>What time of day should I use my Solis SUPREME 2.0?</h3>
-        <p>For your perimenopause support, morning sessions are ideal — red light mirrors natural sunrise wavelengths and helps stabilise the circadian rhythm disruptions driving your symptoms. For fat loss, timing your session 20–60 minutes before exercise maximises fat mobilisation when your body is about to burn fuel. Evening sessions 1–2 hours before bed can also support sleep if night sweats are disrupting rest. Consistency matters most — the best time is the one you'll stick to reliably.</p>
+        <p>Red light therapy can be used at any time of day, but timing enhances specific benefits. For mood, anxiety, brain fog, and energy goals, morning sessions mirror natural sunrise wavelengths and support your circadian rhythm—this timing is particularly powerful for Sophie's goals. For muscle recovery, post-workout sessions (within 1 hour of exercise) are ideal to interrupt the inflammatory cascade before it peaks. For lower back pain management, morning or early afternoon sessions give your tissue time to respond. Consistency matters most—the best time is the one you'll stick to daily.</p>
       </div>
       <div class="faq">
         <h3>Why can't I see all the lights?</h3>
-        <p>Your SUPREME 2.0 has 154 LEDs that emit near-infrared light (810nm, 830nm, 850nm) which is completely invisible to the human eye — this is entirely normal. The NIR lights are working just as powerfully beneath the surface. Point a smartphone camera at the panel to see a faint purple glow confirming they're active.</p>
+        <p>Your SUPREME 2.0 has 154 LEDs that emit near-infrared light (810nm, 830nm, 850nm) which is completely invisible to the human eye—this is entirely normal. The NIR lights are working just as powerfully beneath the surface. Point a smartphone camera at the panel to see a faint purple glow confirming they're active.</p>
       </div>
       <div class="faq">
         <h3>Why are the distances and session times different for each benefit?</h3>
-        <p>Red light therapy works by delivering a specific dose of light energy to your tissue — and like any dose, getting it right depends on the target.</p>
-        <p style="margin-top:10px"><strong>Distance affects intensity.</strong> The further you are from the device, the more the light spreads and weakens. For deeper targets (joints, muscles, gut), you generally want to be closer to maximise penetration. For surface-level concerns (skin, wound healing), a slightly greater distance can actually be more effective as it allows even coverage without oversaturation.</p>
+        <p>Red light therapy works by delivering a specific dose of light energy to your tissue—and like any dose, getting it right depends on the target.</p>
+        <p style="margin-top:10px"><strong>Distance affects intensity.</strong> The further you are from the device, the more the light spreads and weakens. For deeper targets (joints, muscles, spinal tissue), you generally want to be closer to maximise penetration. For surface-level concerns or brain targets (where you're aiming at the forehead), a slightly greater distance can actually be more effective as it allows even coverage without oversaturation.</p>
         <p style="margin-top:8px"><strong>Time compensates for intensity.</strong> If you're further away and receiving less power per square centimetre, you need longer to accumulate the same therapeutic dose. Closer sessions can often be shorter for the same effect.</p>
-        <p style="margin-top:8px"><strong>There's also a "Goldilocks" principle at play</strong> — red light therapy follows a biphasic dose response, meaning too little has no effect, the right amount works, and too much can actually reduce results. Different tissues and biological processes have different optimal dose windows, which is why a skin protocol looks different to a joint or recovery protocol.</p>
-        <p style="margin-top:8px">Think of it less like "more is more" and more like a prescription — the goal is to hit the right energy target for that specific benefit, and distance and time are just the two dials you use to get there.</p>
+        <p style="margin-top:8px"><strong>There's also a "Goldilocks" principle at play</strong> — red light therapy follows a biphasic dose response, meaning too little has no effect, the right amount works, and too much can actually reduce results. Different tissues and biological processes have different optimal dose windows, which is why a brain protocol looks different to a muscle recovery or pain protocol.</p>
+        <p style="margin-top:8px">Think of it less like "more is more" and more like a prescription—the goal is to hit the right energy target for that specific benefit, and distance and time are just the two dials you use to get there.</p>
       </div>
       <div class="faq">
         <h3>Should I use goggles with red light therapy?</h3>
-        <p>Goggles are not required — red and near-infrared (NIR) light are not harmful to the eyes when used appropriately. However, there are a few factors to consider:</p>
-        <p style="margin-top:10px"><strong>Brightness:</strong> The light can be quite intense, especially during facial treatments. If you find it uncomfortable, wearing protective goggles or closing your eyes can help.</p>
+        <p>Goggles are not required—red and near-infrared (NIR) light are not harmful to the eyes when used appropriately. However, there are a few factors to consider:</p>
+        <p style="margin-top:10px"><strong>Brightness:</strong> The light can be quite intense, especially with the SUPREME 2.0's power output. If you find it uncomfortable, wearing protective goggles or closing your eyes can help.</p>
         <p style="margin-top:8px"><strong>Prolonged exposure:</strong> While occasional exposure is safe, avoid staring directly into the light diodes for extended periods.</p>
         <p style="margin-top:8px"><strong>Personal preference:</strong> If you're sensitive to light, using goggles can enhance comfort during your sessions.</p>
       </div>
       <div class="faq">
         <h3>Do I need to expose bare skin during treatment?</h3>
-        <p>Yes — for best results, red light therapy should be used on clean, bare skin. Clothing can block light penetration, so ensure the targeted areas are free from lotions, makeup, or sunscreen to allow maximum absorption.</p>
+        <p>Yes—for best results, red light therapy should be used on clean, bare skin. Clothing can block light penetration, so ensure the targeted areas are free from lotions, makeup, or sunscreen to allow maximum absorption.</p>
       </div>
     </div>
   </div>
@@ -265,19 +319,19 @@
       <div class="pg-label">Going further</div>
       <div class="pg-title">How else can it help you?</div>
       <hr class="pink-rule">
-      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your SUPREME 2.0 may deliver a range of broader wellness benefits that complement your health journey:</p>
-      <div class="ben"><div class="ben-lbl">Sleep quality</div><div class="ben-txt">Red and NIR light support natural melatonin production and circadian rhythm regulation — particularly helpful as perimenopause often disrupts sleep through night sweats and hormonal shifts.</div></div>
-      <div class="ben"><div class="ben-lbl">Mood &amp; anxiety</div><div class="ben-txt">Enhanced mitochondrial function and neuroinflammation reduction support stable neurotransmitter production, helping counteract the mood swings and anxiety common during perimenopause.</div></div>
-      <div class="ben"><div class="ben-lbl">Energy &amp; metabolism</div><div class="ben-txt">Mitochondrial stimulation boosts ATP production throughout your body, supporting sustained energy levels and metabolic efficiency — both important as metabolism naturally slows with age.</div></div>
-      <div class="ben"><div class="ben-lbl">Skin quality</div><div class="ben-txt">Hormonal shifts during perimenopause often affect skin texture and tone. Red light stimulates collagen production and improves microcirculation for clearer, more radiant skin alongside your wellness journey.</div></div>
-      <div class="ben"><div class="ben-lbl">Circulation &amp; cardiovascular health</div><div class="ben-txt">NIR exposure triggers nitric oxide release, dilating blood vessels and improving microcirculation — supporting cardiovascular health as cardiovascular risk naturally increases with declining oestrogen.</div></div>
+      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your SUPREME 2.0 may deliver a range of broader wellness benefits that many users notice over time:</p>
+      <div class="ben"><div class="ben-lbl">Sleep quality</div><div class="ben-txt">Red and NIR light support natural melatonin production and circadian regulation—particularly important for mood management. Evening sessions 2 hours before bed can significantly improve sleep depth and quality, which amplifies benefits for anxiety and mood stability.</div></div>
+      <div class="ben"><div class="ben-lbl">Pain relief</div><div class="ben-txt">Beyond lower back pain, red light reduces inflammatory cytokines throughout your body. Many users report improvements in joint pain, headaches, and general body aches—particularly valuable alongside your back pain management.</div></div>
+      <div class="ben"><div class="ben-lbl">Circulation</div><div class="ben-txt">Improved microcirculation from NIR exposure delivers more oxygen and nutrients to tissues throughout the body, supporting recovery and overall cellular health—particularly valuable for sustained energy and brain function.</div></div>
+      <div class="ben"><div class="ben-lbl">Immune support</div><div class="ben-txt">By improving mitochondrial function and reducing systemic inflammation, regular sessions may help support your body's natural immune responses. This becomes especially important during stress, when immune function typically declines.</div></div>
+      <div class="ben"><div class="ben-lbl">Stress resilience</div><div class="ben-txt">Beyond immediate mood improvement, consistent red light therapy helps your nervous system build resilience—meaning you bounce back faster from stressors and handle daily challenges with greater equanimity.</div></div>
       <hr class="rule">
       <div class="pg-label" style="margin-bottom:16px">Research</div>
-      <div class="ref"><div class="ref-auth">Pinto, F. E. et al. (2019)</div><div class="ref-body">Significantly reduced the severity and frequency of vasomotor symptoms in 85% of perimenopause subjects after red light therapy. <em>Menopause Journal.</em></div></div>
-      <div class="ref"><div class="ref-auth">Jackson, R. F. et al. (2011)</div><div class="ref-body">Combining red light therapy with exercise led to 444% more fat loss in treated areas compared to exercise alone over 20 weeks. <em>Obesity Research.</em></div></div>
-      <div class="ref"><div class="ref-auth">de Oliveira, H. A. et al. (2017)</div><div class="ref-body">Red and NIR light therapy produced a 2.15 cm reduction in waist circumference after 4 weeks of treatment with 3 sessions per week. <em>Federal University of São Paulo.</em></div></div>
-      <div class="ref"><div class="ref-auth">Zhao, J. et al. (2012)</div><div class="ref-body">Demonstrates that red and NIR light exposure helps regulate circadian rhythms and melatonin production, supporting improved sleep quality. <em>Lasers in Medical Science.</em></div></div>
-      <div class="ref"><div class="ref-auth">Salgado, C. M. et al. (2015)</div><div class="ref-body">Low-level light therapy significantly enhanced sleep quality and reduced disturbances in clinical populations. <em>Lasers in Medical Science.</em></div></div>
+      <div class="ref"><div class="ref-auth">Schiffer et al. (2009)</div><div class="ref-body">A single session of transcranial NIR light therapy to the forehead resulted in a 63.1% reduction in anxiety (HAM-A) scores and a 54.3% reduction in depression. <em>Behavioral and Brain Functions.</em></div></div>
+      <div class="ref"><div class="ref-auth">Jahan et al. (2020)</div><div class="ref-body">Significantly improved stress resilience and reduced anxiety scores by approximately 50%. Participants received 3 treatments per week for 4 weeks. <em>Frontiers in Psychiatry.</em></div></div>
+      <div class="ref"><div class="ref-auth">Zhao et al. (2012)</div><div class="ref-body">Demonstrates that red and NIR light exposure can help regulate circadian rhythms and melatonin production, supporting deeper sleep—essential for mood regulation. <em>Journal of Athletic Training.</em></div></div>
+      <div class="ref"><div class="ref-auth">Ferraresi et al. (2015)</div><div class="ref-body">50% reduction in Delayed Onset Muscle Soreness (DOMS) scores following light therapy post-intense muscle training. <em>Lasers in Medical Science.</em></div></div>
+      <div class="ref"><div class="ref-auth">Gale et al. (2006)</div><div class="ref-body">50% reduction in chronic back pain intensity compared to a placebo group. Participants received 1 treatment a week for 6 weeks. <em>Pain Research Management.</em></div></div>
     </div>
   </div>
 
@@ -288,7 +342,7 @@
       <hr class="pink-rule">
       <div class="disc-box">
         <p>This guide is intended to help you make the most of your red light therapy device based on general recommendations and your specific wellness goals. It is not intended to replace professional medical advice, diagnosis, or treatment. Red light therapy is a complementary wellness practice and should not be used as a substitute for conventional medical care.</p>
-        <p>If you have any serious, ongoing, or diagnosed medical conditions — including but not limited to cancer, epilepsy, active infections, photosensitivity disorders, or if you are pregnant, breastfeeding, taking photosensitising medications, or have recently undergone surgery — please consult your GP or a qualified healthcare professional before beginning use.</p>
+        <p>If you have any serious, ongoing, or diagnosed medical conditions—including but not limited to cancer, epilepsy, active infections, photosensitivity disorders, or if you are pregnant, breastfeeding, taking photosensitising medications, or have recently undergone surgery—please consult your GP or a qualified healthcare professional before beginning use.</p>
         <p>Do not use your Solis device directly over the eyes, on open wounds, or over areas of active infection. Results vary between individuals. Always follow the safety instructions provided with your device.</p>
       </div>
       <hr class="rule">
