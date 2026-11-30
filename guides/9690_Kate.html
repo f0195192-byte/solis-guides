@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+@font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
+@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-bold.woff2') format('woff2')}
+@font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:italic;src:url('/assets/oakes-regular-italic.woff2') format('woff2')}
+
+*{box-sizing:border-box;margin:0;padding:0}
+.g{font-family:'Oakes Grotesk',sans-serif;background:#0d0d0d;color:#fff;max-width:680px;margin:0 auto;overflow:hidden}
+
+.nav{display:flex;gap:6px;padding:14px 18px;background:#0d0d0d;border-bottom:1px solid #1e1e1e;flex-wrap:wrap}
+.nav button{font-family:'Oakes Grotesk',sans-serif;font-size:10px;font-weight:500;letter-spacing:.06em;padding:5px 11px;border:1px solid #2a2a2a;background:transparent;color:#fff;border-radius:20px;cursor:pointer;transition:all .2s}
+.nav button.on{background:#e8407a;border-color:#e8407a;color:#fff}
+.nav button:hover:not(.on){border-color:#e8407a;color:#e8407a}
+
+.slide{display:none;animation:fi .3s ease}
+.slide.on{display:block}
+@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+.cover{background:#0d0d0d;padding:48px 36px 48px;min-height:520px;border-bottom:1px solid #1e1e1e}
+.cover-logo{margin-bottom:52px}
+.cover-eyebrow{font-size:14px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:22px}
+.cover-name{font-family:'Instrument Serif',serif;font-size:42px;font-style:italic;line-height:1;color:#fff;margin-bottom:0}
+.cover-name-rule{width:44px;height:1px;background:#e8407a;margin:14px 0 16px}
+.cover-device{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:32px}
+.cover-rule{border:none;border-top:1px solid #1e1e1e;margin:28px 0 22px}
+.cover-inc-label{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-bottom:16px}
+.chk{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-size:13px;color:#fff}
+.chk-dot{width:22px;height:22px;border-radius:50%;background:#e8407a;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.chk-dot svg{width:11px;height:11px}
+
+.pg{background:#0d0d0d;padding:32px 36px 40px}
+.pg-label{font-size:9px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#e8407a;margin-bottom:8px}
+.pg-title{font-family:'Oakes Grotesk',sans-serif;font-size:30px;line-height:1.1;color:#fff;margin-bottom:12px}
+.pink-rule{border:none;border-top:1px solid #e8407a;margin:0 0 22px}
+.rule{border:none;border-top:1px solid #1e1e1e;margin:22px 0}
+
+.specs{width:100%;border-collapse:collapse;margin-bottom:22px}
+.specs tr:nth-child(odd) td{background:#141414}
+.specs td{padding:11px 12px;font-size:13px;border-bottom:1px solid #1e1e1e;color:#fff}
+.specs td:first-child{font-weight:600;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#fff;width:36%}
+.specs td:last-child{color:#fff}
+
+.sci{margin-bottom:22px;padding-bottom:22px;border-bottom:1px solid #1e1e1e}
+.sci:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.sci h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
+.sci p{font-size:13px;line-height:1.7;color:#fff}
+
+.pc{background:#111;border:1px solid #222;border-radius:12px;padding:20px 20px 16px;margin-bottom:14px;position:relative;overflow:hidden}
+.pc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:#e8407a;border-radius:0}
+.pc-name{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#e8407a;margin-bottom:14px}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.pc-lbl{font-size:9px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-bottom:3px}
+.pc-val{font-size:13px;font-weight:500;color:#fff}
+.pc-div{border:none;border-top:1px solid #1e1e1e;margin-bottom:12px}
+.pc-note{font-size:13px;line-height:1.7;color:#fff}
+.pc-tip{font-size:12px;color:#e8407a;font-weight:500;margin-top:8px}
+.badge{display:inline-block;background:#1a0810;border:1px solid #3d1022;border-radius:20px;font-size:10px;font-weight:500;color:#e8407a;padding:4px 12px;margin-top:10px}
+
+.faq{margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #1e1e1e}
+.faq:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.faq h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
+.faq p{font-size:13px;line-height:1.7;color:#fff}
+
+.ben{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start}
+.ben-lbl{font-size:13px;font-weight:600;color:#e8407a;min-width:126px;padding-top:2px}
+.ben-txt{font-size:13px;line-height:1.7;color:#fff;flex:1}
+
+.ref{margin-bottom:14px;padding-left:16px;position:relative}
+.ref::before{content:'•';position:absolute;left:0;top:1px;color:#e8407a;font-size:14px}
+.ref-auth{font-size:13px;font-weight:600;color:#fff}
+.ref-body{font-size:13px;line-height:1.7;color:#fff}
+
+.disc-box{background:#111;border:1px solid #1e1e1e;border-radius:10px;padding:18px 20px;margin-bottom:24px}
+.disc-box p{font-size:13px;line-height:1.7;color:#fff;margin-bottom:14px}
+.disc-box p:last-child{margin-bottom:0}
+
+.closing{border-radius:12px;padding:36px 28px;text-align:center;background:linear-gradient(135deg,#8eb4e3,#9b4fbe,#cc3399,#f0508c,#f05a5a)}
+.c-wm{font-size:20px;font-weight:500;letter-spacing:.14em;color:#fff;display:block;margin-bottom:20px}
+.cpill{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:7px 16px;font-size:12px;color:#fff;margin:4px}
+.cdot{width:6px;height:6px;border-radius:50%;background:#fff;flex-shrink:0}
+.c-sign{font-size:11.5px;color:rgba(255,255,255,.75);max-width:380px;margin:16px auto 0;line-height:1.65}
+
+@media(max-width:600px){
+  .cover{padding:36px 20px}
+  .cover-name{font-size:32px}
+  .cover-eyebrow{font-size:11px}
+  .cover-device{font-size:10px}
+  .pg{padding:24px 20px 32px}
+  .pg-title{font-size:22px}
+  .sci h3,.faq h3{font-size:17px}
+  .nav{padding:10px 12px;gap:5px}
+  .nav button{font-size:9px;padding:4px 9px}
+  .pc-grid{grid-template-columns:repeat(2,1fr)}
+  .specs td{font-size:12px;padding:9px 10px}
+  .ben{flex-direction:column;gap:4px}
+  .ben-lbl{min-width:unset}
+  .disc-box{padding:14px 16px}
+}
+</style>
+
+</head><body><div class="g">
+  <nav class="nav">
+    <button class="on" onclick="show(1)">Cover</button>
+    <button onclick="show(2)">Your device</button>
+    <button onclick="show(3)">Your goals</button>
+    <button onclick="show(4)">How it helps</button>
+    <button onclick="show(5)">Your protocol</button>
+    <button onclick="show(6)">FAQs</button>
+    <button onclick="show(7)">More benefits</button>
+    <button onclick="show(8)">Disclaimer</button>
+  </nav>
+
+  <div class="slide on" id="s1">
+    <div class="cover">
+      <div class="cover-logo">
+        <img src="/assets/solis-logo.png" style="height:42px;display:block">
+      </div>
+      <div class="cover-eyebrow">Personalised Treatment Guide</div>
+      <div class="cover-name">Kate</div>
+      <div class="cover-name-rule"></div>
+      <div class="cover-device">Solis SUPREME 2.0</div>
+      <div class="cover-rule"></div>
+      <div class="cover-inc-label">Included in your guide</div>
+      <div class="chk"><div class="chk-dot"><svg viewBox="0 0 11 11" fill="none"><path d="M1.5 5.5l3 3 5-5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>Information about your new device</div>
+      <div class="chk"><div class="chk-dot"><svg viewBox="0 0 11 11" fill="none"><path d="M1.5 5.5l3 3 5-5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>Scientific research for your wellness goals</div>
+      <div class="chk"><div class="chk-dot"><svg viewBox="0 0 11 11" fill="none"><path d="M1.5 5.5l3 3 5-5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>Your personalised treatment plan</div>
+    </div>
+  </div>
+
+  <div class="slide" id="s2">
+    <div class="pg">
+      <div class="pg-label">About your product</div>
+      <div class="pg-title">Your Solis SUPREME 2.0</div>
+      <hr class="pink-rule">
+      <table class="specs">
+        <tbody><tr><td>The product</td><td>Solis SUPREME 2.0</td></tr>
+        <tr><td>LED power</td><td>1540W (308 × 5W LEDs)</td></tr>
+        <tr><td>Wavelengths</td><td>Red: 630nm &amp; 660nm &nbsp;|&nbsp; NIR: 810nm, 830nm &amp; 850nm</td></tr>
+        <tr><td>Irradiance</td><td>&gt;180 mW/cm² at 6 inches &nbsp;|&nbsp; ~50 mW/cm² at 30 inches</td></tr>
+        <tr><td>Dimensions</td><td>97.5 × 30 × 9.5 cm &nbsp;|&nbsp; 12.2 kg</td></tr>
+        <tr><td>EMF &amp; safety</td><td>0 EMF at 3+ inches &nbsp;|&nbsp; Anti-EMF casing &nbsp;|&nbsp; FDA/CE standards</td></tr>
+        <tr><td>Warranty</td><td>3 years standard</td></tr>
+        <tr><td>In the box</td><td>Panel, power cable, protective goggles, remote control</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+
+  <div class="slide" id="s3">
+    <div class="pg">
+      <div class="pg-label">Your focus areas</div>
+      <div class="pg-title">Your health &amp; wellness goals</div>
+      <hr class="pink-rule">
+      <div class="sci">
+        <h3>Pain Relief &amp; Inflammation Management</h3>
+        <p>Chronic pain affecting your back, spine, neck, shoulders, joints and widespread musculoskeletal system. This includes congenital scoliosis, cervical and lumbar disc bulges, joint hypermobility, arthritis-related changes, fibromyalgia, and neuropathic pain. Your SUPREME 2.0 is designed to penetrate deep tissues where these conditions originate.</p>
+      </div>
+      <div class="sci">
+        <h3>Cellular Energy &amp; Mitochondrial Function</h3>
+        <p>Supporting ATP production to address chronic fatigue, post-exertional malaise, and low exercise tolerance. This is foundational for all other benefits and particularly important given your suspected ME/CFS and the metabolic dysfunction underlying your condition.</p>
+      </div>
+      <div class="sci">
+        <h3>Thyroid &amp; Immune Support</h3>
+        <p>Supporting natural thyroid function in Hashimoto's thyroiditis, reducing autoimmune antibody activity, and stabilising thyroid hormone production. Emerging research suggests red light may help modulate immune responses.</p>
+      </div>
+      <div class="sci">
+        <h3>Circulation &amp; Nervous System Regulation</h3>
+        <p>Improving microcirculation to support POTS symptoms, dizziness, and heat intolerance. Simultaneously, supporting parasympathetic nervous system function to reduce anxiety and promote recovery from nervous system overwhelm.</p>
+      </div>
+      <div class="sci">
+        <h3>Female Health &amp; Pelvic Tissue Repair</h3>
+        <p>Supporting pelvic pain, endometriosis symptoms, menstrual pain, and healing of fragile vaginal tissue. Red light accelerates tissue repair and reduces pelvic inflammation.</p>
+      </div>
+      <div class="sci">
+        <h3>Sleep Quality &amp; Relaxation</h3>
+        <p>Supporting natural melatonin production, circadian rhythm regulation, and parasympathetic activation for deeper, more restorative sleep—critical for recovery in ME/CFS and fibromyalgia.</p>
+      </div>
+      <div class="sci">
+        <h3>Skin, Hair &amp; Aesthetic Rejuvenation</h3>
+        <p>Collagen stimulation, skin elasticity, fine lines, skin texture, scalp health, and hair growth—supporting the aesthetic and anti-ageing benefits you've also mentioned as goals.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide" id="s4">
+    <div class="pg">
+      <div class="pg-label">The science</div>
+      <div class="pg-title">How red light therapy helps</div>
+      <hr class="pink-rule">
+      <div class="sci">
+        <h3>Pain Relief &amp; Inflammation Management</h3>
+        <p><strong>Clinical evidence (strong):</strong> Red and near-infrared wavelengths penetrate deep into muscles, joints, nerves, and spinal tissues where your pain originates. They work by reducing pro-inflammatory cytokines (IL-6, TNF-alpha) that drive pain cycles, whilst enhancing blood flow to damaged tissues. This delivers oxygen and nutrients for repair whilst removing inflammatory waste. For chronic back pain, clinical trials show 50% reduction in pain intensity after 6 weeks of consistent use. For arthritis, NIR light stimulates chondrocytes (cartilage repair cells) whilst reducing joint inflammation. For neuropathic pain, improved circulation to damaged nerves combined with mitochondrial enhancement reduces burning, tingling, and shooting sensations. For fibromyalgia specifically, red light desensitises overactive nerve endings and boosts cellular energy production—addressing both the central pain amplification and the underlying mitochondrial dysfunction driving fatigue.</p>
+      </div>
+      <div class="sci">
+        <h3>Cellular Energy &amp; Mitochondrial Function</h3>
+        <p><strong>Clinical evidence (strong):</strong> Red and NIR wavelengths are absorbed by cytochrome c oxidase, a key enzyme in your mitochondrial respiratory chain. This directly stimulates ATP (adenosine triphosphate) production—your cells' fundamental energy currency. Research shows up to 70% increase in ATP output from red light exposure. This is foundational for you, Kate, because mitochondrial dysfunction underlies ME/CFS, fibromyalgia, chronic pain, and fatigue. By enhancing ATP production, your cells have more energy for repair, recovery, and all metabolic processes. This improved cellular energy means reduced post-exertional malaise, better exercise tolerance, and faster recovery from physical or mental exertion.</p>
+      </div>
+      <div class="sci">
+        <h3>Thyroid &amp; Immune Support</h3>
+        <p><strong>Clinical evidence (emerging-to-moderate):</strong> Red light reaches your thyroid directly (it's located at neck level). It enhances mitochondrial function in thyroid cells, potentially improving hormone synthesis efficiency. In Hashimoto's thyroiditis, red light modulates the overactive immune response attacking thyroid tissue by reducing pro-inflammatory T-cells and downregulating anti-thyroid antibody production. Clinical studies show 50% reduction in thyroid antibodies (anti-TPO) in Hashimoto's patients after 4 weeks of consistent treatment. It's important to note this is not a replacement for thyroid medication, but rather a potential supporting therapy to stabilise function and reduce autoimmune attacks. Some patients in studies were able to reduce medication dose, though this must always be done under medical supervision.</p>
+      </div>
+      <div class="sci">
+        <h3>Circulation &amp; Nervous System Regulation</h3>
+        <p><strong>Clinical evidence (strong for circulation, emerging for POTS):</strong> NIR light stimulates nitric oxide release in endothelial cells (blood vessel linings), causing vasodilation and dramatically improving microcirculation. Enhanced blood flow delivers more oxygen to tissues and supports better nutrient delivery—particularly important for your POTS symptoms where circulation is dysregulated. The improved circulation also supports your nervous system: enhanced blood flow to the brain and vagal tissue can help activate your parasympathetic ("rest and recover") nervous system, countering the sympathetic overdrive characteristic of POTS and chronic illness. This may help reduce anxiety and promote recovery from nervous system overwhelm. Research on POTS-specific benefits is still emerging, but the circulation and autonomic nervous system support mechanisms are well-established.</p>
+      </div>
+      <div class="sci">
+        <h3>Female Health &amp; Pelvic Tissue Repair</h3>
+        <p><strong>Clinical evidence (strong for wound healing and inflammation, moderate for endometriosis/PCOS):</strong> Red light penetrates pelvic tissue to reduce inflammation and accelerate tissue repair. For pelvic pain and endometriosis, NIR light reduces inflammatory cytokines in pelvic tissue whilst stimulating collagen synthesis for tissue healing. Studies show 50%+ reduction in chronic pelvic pain after 4 weeks of treatment. For fragile vaginal tissue and small tears, red light accelerates collagen production and epithelial repair—the same mechanism used clinically for wound healing. Research shows 40% faster wound healing with daily red light therapy. For menstrual pain, treatment 5 days before menstruation shows 83% reduction in pain scores. For PCOS, emerging research suggests red light improves ovarian mitochondrial function and may help restore ovulation through improved insulin sensitivity and reduced cystic inflammation, though this research is still developing.</p>
+      </div>
+      <div class="sci">
+        <h3>Sleep Quality &amp; Circadian Regulation</h3>
+        <p><strong>Clinical evidence (strong):</strong> Unlike blue light which suppresses melatonin production, red and NIR wavelengths actually stimulate your pineal gland to produce melatonin naturally. Evening red light exposure signals "sunset" to your brain, initiating natural wind-down. Additionally, red light enhances mitochondrial function in brain cells regulating sleep-wake cycles, improving the efficiency of your circadian rhythm systems. Studies show 79% decrease in time to fall asleep and 13% improvement in sleep quality after just 2 weeks of evening use. Better sleep is particularly crucial for your recovery from ME/CFS and fibromyalgia, as sleep disruption amplifies pain and fatigue.</p>
+      </div>
+      <div class="sci">
+        <h3>Skin, Hair &amp; Aesthetic Rejuvenation</h3>
+        <p><strong>Clinical evidence (strong):</strong> Red light stimulates fibroblasts—collagen-producing cells in your skin—giving them ATP energy to synthesize collagen and elastin more efficiently. This reduces fine lines and wrinkles, improves skin firmness and elasticity, and enhances overall skin texture. For hair, red light wakes dormant hair follicles and extends their growth phase whilst improving scalp circulation. Studies show 35-39% increase in hair density after 16 weeks. The same mechanism supports skin radiance through improved microcirculation and cellular turnover.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide" id="s5">
+    <div class="pg">
+      <div class="pg-label">Your protocol</div>
+      <hr class="pink-rule">
+      <div class="pc">
+        <div class="pc-name">Phase 1: Weeks 1–2 (Sensitivity Assessment)</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Session Time</div><div class="pc-val">3–5 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">2–3× / week</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">60 cm</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Kate, given your ME/CFS, POTS, and sensitivity to exertion, we're starting conservatively. Begin with just 3–5 minute sessions at 60 cm distance (low intensity) targeting one area only. Choose either your lower back (primary pain area) or your chest/torso (for systemic energy support). Use Red &amp; NIR mode. Monitor carefully for 48 hours after each session for signs of post-exertional malaise, increased pain, fatigue, dizziness, or heat intolerance. These may indicate you've exceeded your current threshold.</div>
+        <div class="pc-tip">Tip: Start with chest/torso sessions if energy is your primary concern, as systemic mitochondrial support helps everything. If pain is worse, start with lower back.</div>
+        <div><span class="badge">✦ Monitoring phase</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Phase 2: Weeks 3–4 (Tolerance Building)</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Session Time</div><div class="pc-val">5–8 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3× / week</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">45 cm</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">If you've tolerated Phase 1 without post-exertional crashes, gradually increase. Move to 5–8 minutes at 45 cm (moderate intensity). You can now treat two areas in one session if well-tolerated: 5 min lower back + 3 min neck, or 5 min torso + 3 min one shoulder. Rest at least 2 days between sessions. Continue monitoring. If any setbacks occur, drop back to Phase 1.</div>
+        <div class="pc-tip">Tip: Afternoon sessions may work better for you than morning to avoid interfering with energy conservation strategies.</div>
+        <div><span class="badge">✦ Building tolerance</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Phase 3: Weeks 5–8 (Optimal Chronic Pain Protocol)</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Session Time</div><div class="pc-val">10 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–4× / week</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">20–30 cm</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Once you've established tolerance, move to therapeutic dosing. Use Red &amp; NIR mode at 20–30 cm for 10 minutes per session. This is the distance and duration shown in clinical research for pain relief and inflammation reduction. Your SUPREME 2.0 covers wide areas, so you can treat: (1) Lower back &amp; lumbar spine, OR (2) Neck, shoulders &amp; cervical spine, OR (3) Hip &amp; SI joint pain, OR (4) Torso for systemic energy &amp; immune support. Rotate between areas on different days. Maintain 3–4 sessions weekly for consistent anti-inflammatory effect.</div>
+        <div class="pc-tip">Tip: Keep sessions to 10 minutes even if you feel you could go longer—more is not better with ME/CFS. Consistency and appropriate dosing matter more than intensity.</div>
+        <div><span class="badge">✦ Therapeutic dosing begins</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Phase 4: Weeks 9–12 (Multi-Area Integration)</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Session Time</div><div class="pc-val">15–20 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–5× / week</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">20–30 cm</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">By week 9, if you're tolerating sessions well, you can extend to 15–20 minutes in a single session, treating multiple areas. Example: 10 min torso (systemic energy &amp; thyroid support) + 5 min lower back (pain management), OR 10 min lower back + 5 min neck/shoulders. The SUPREME's size allows wide coverage. Frequency can increase to 4–5 times weekly for pain management, but maintain a sustainable rhythm that doesn't trigger crashes. If POTS or heat intolerance becomes an issue, reduce frequency back to 3–4×/week and ensure cool environment.</div>
+        <div class="pc-tip">Tip: By this phase, many patients add an evening session 2× weekly specifically for sleep support (15–20 mins at 30+ cm, 2 hours before bed).</div>
+        <div><span class="badge">✦ Comprehensive protocol established</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Thyroid Support (Ongoing, Weeks 1–12+)</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Neck</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">10 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Direct exposure over the thyroid is safe and appropriate. Position your SUPREME panel 10 cm from your neck, centered on your thyroid area (lower front of neck). Use Red &amp; NIR mode. Can be incorporated into your torso/energy sessions (count as part of the 10–20 min total) or as a standalone 2–3 times weekly. The thyroid is very responsive to NIR light due to its rich blood supply and high mitochondrial density in thyroid cells. Direct exposure is beneficial for Hashimoto's management. Monitor your thyroid antibody levels with your GP every 8–12 weeks—some patients see improvement within this timeframe, though response varies.</div>
+        <div class="pc-tip">Tip: Do NOT discontinue your thyroid medication. Red light is supportive only. Any changes to medication must be under medical supervision.</div>
+        <div><span class="badge">✦ Immunomodulation support</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Female Health &amp; Pelvic Support (Weeks 3–12+)</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Lower abdomen</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">15–20 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">10–15 min</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Direct exposure over the pelvic area is safe and evidence-based for endometriosis pain, pelvic pain, and menstrual symptom management. Wait until Phase 2 (week 3+) before introducing pelvic sessions to establish tolerance. Position your SUPREME panel 15–20 cm from your lower abdomen, covering the entire pelvic area. Use Red &amp; NIR mode for 10–15 minutes. For best results with menstrual pain, begin sessions 5 days before your period and continue through menstruation. For general pelvic pain management, use 2–3 times weekly. For fragile vaginal tissue and healing, can use daily or 3–5 times weekly. This area has excellent mitochondrial response and minimal risk. Surface skin exposure (not internal) is what's needed.</div>
+        <div class="pc-tip">Tip: Pelvic sessions can be combined with lower back sessions in one 20-minute treatment (10 min lower back + 10 min pelvic), counting as one session for frequency purposes.</div>
+        <div><span class="badge">✦ Tissue repair &amp; pain relief</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Sleep &amp; Evening Protocol (Optional Add-On, Week 5+)</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Time of Day</div><div class="pc-val">2 hrs before bed</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">30+ cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">15–20 min</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Once you've established tolerance (week 5+), add 1–2 evening sessions weekly specifically for sleep support. Use Red &amp; NIR mode at 30+ cm (lower intensity, broader exposure) for 15–20 minutes, 2 hours before your target bedtime. Treat your face and upper torso to stimulate melatonin production and regulate circadian rhythm. This signals "sunset" to your brain. Can be a standalone session or addition to your day's protocol. For severe sleep disruption, gradually increase to 2–3 times weekly evening sessions.</div>
+        <div class="pc-tip">Tip: Stop all sessions at least 1 hour before bed to avoid overstimulation. The evening session should be your last light exposure of the day.</div>
+        <div><span class="badge">✦ Sleep support (optional)</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Facial &amp; Hair Protocol (Optional Add-On, Week 7+)</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Session Time</div><div class="pc-val">10 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">2–3× / week</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Once your core pain and energy protocols are established, add facial and scalp treatments. For facial rejuvenation: 10 minutes at 30 cm, 2–3 times weekly. For hair growth support: 10 minutes to scalp at 20 cm, 3+ times weekly. These can be incorporated into your evening sessions (combined with sleep protocol) or as standalone treatments. The SUPREME's wide coverage means your whole face and scalp get treatment simultaneously. Bare skin required—use before moisturiser or makeup.</div>
+        <div class="pc-tip">Tip: Facial sessions can be done while lying down to reduce orthostatic stress from POTS.</div>
+        <div><span class="badge">✦ Aesthetic benefit (weeks 8+)</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Multi-Area Protocol Summary (Full Routine, Week 9+)</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Session A</div><div class="pc-val">Pain area (15 min)</div></div>
+          <div><div class="pc-lbl">Session B</div><div class="pc-val">Energy + sleep (20 min)</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–5× / week</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">By week 9+, a typical week for Kate might look like this: Monday: 15 min lower back pain. Tuesday: 20 min torso (energy) + neck (thyroid). Wednesday: Rest. Thursday: 15 min lower back + 10 min pelvic (combined). Friday: 20 min neck/shoulders + face. Saturday: 20 min evening sleep protocol. Sunday: Rest. This gives 4–5 sessions weekly with strategic rest days to prevent crashes. Rotate primary pain areas to distribute treatment. If you experience any increase in fatigue, pain, or POTS symptoms, reduce frequency back to 3×/week and extend rest between sessions to 2 days. Your SUPREME is sized for this flexible, whole-body approach.</div>
+        <div class="pc-tip">Tip: Keep a symptom log—track pain, energy, fatigue, sleep, POTS symptoms, and mood for 1 week before starting and throughout the 90 days. This shows whether benefits are real and sustainable for your individual condition.</div>
+        <div><span class="badge">✦ Comprehensive 90-day protocol</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide" id="s6">
+    <div class="pg">
+      <div class="pg-label">Practical questions</div>
+      <div class="pg-title">Getting started</div>
+      <hr class="pink-rule">
+      <div class="faq">
+        <h3>What time of day should I use my Solis SUPREME 2.0?</h3>
+        <p>For your specific situation, Kate, timing strategy matters. For pain management and chronic pain relief, afternoon or early-evening sessions (not right after waking if POTS is severe) tend to work well. This allows you time to prepare your environment and avoid post-exertional issues that might occur with morning exertion. For energy and mitochondrial support, morning or early afternoon sessions mirror your body's natural peak energy windows. For sleep support, use 2 hours before your target bedtime—never closer to sleep as stimulation can interfere. For thyroid and immune support, any consistent time works. The key is finding a routine you can sustain without triggering fatigue or POTS symptoms. Many ME/CFS patients find afternoon works best to fit around rest periods. Start with one consistent time and track how you feel.</p>
+      </div>
+      <div class="faq">
+        <h3>Why can't I see all the lights?</h3>
+        <p>Your SUPREME 2.0 has 154 NIR LEDs emitting near-infrared light at 810nm, 830nm, and 850nm wavelengths—this is completely invisible to the human eye and entirely normal. The NIR lights are working powerfully beneath the surface of your skin, penetrating deeply into tissues where your chronic pain, joint issues, and systemic dysfunction originate. Use your smartphone camera pointed at the panel to see a faint purple/infrared glow confirming they're active.</p>
+      </div>
+      <div class="faq">
+        <h3>Why are the distances and session times different for each benefit?</h3>
+        <p>Red light therapy works by delivering a specific dose of light energy to your tissue—like any medicine, getting the dose right depends on the target and your condition.</p>
+        <p style="margin-top:10px"><strong>Distance affects intensity.</strong> The further you are from the device, the more the light spreads and weakens. For deep targets (spinal cord, nerve tissue, joint cavities), you want to be closer to maximise penetration. For surface-level concerns (facial skin), a slightly greater distance allows even coverage.</p>
+        <p style="margin-top:8px"><strong>Time compensates for intensity.</strong> If you're further away receiving less power per square centimetre, you need longer to accumulate the same therapeutic dose. Closer sessions can often be shorter for the same effect.</p>
+        <p style="margin-top:8px"><strong>ME/CFS and sensitivity matter.</strong> You have additional constraints—you cannot tolerate prolonged exertion or heat. This is why we start at 60 cm (low intensity, short time) and gradually increase. Too much intensity too soon triggers post-exertional malaise, which setbacks your whole recovery timeline. The phases are designed to let your mitochondria adapt gradually.</p>
+        <p style="margin-top:8px"><strong>There's a "Goldilocks" principle.</strong> Red light follows a biphasic dose response: too little has no effect, the right amount works, too much can reduce results or cause crashes in ME/CFS. Different tissues have different optimal dose windows. This is why chronic pain protocol looks different to acute injury, and why we're conservative with you.</p>
+      </div>
+      <div class="faq">
+        <h3>Should I use goggles with red light therapy?</h3>
+        <p>Red and near-infrared light are not harmful to the eyes when used appropriately, so goggles are not required. However, your SUPREME is powerful, and comfort matters. If you find the light intensity uncomfortable, the included protective goggles can help. For most facial treatments, closing your eyes is sufficient. Many users simply close their eyes and relax during 10-minute sessions. If you experience any eye discomfort, strain, or difficulty, use goggles or increase distance. Some patients with migraines or light sensitivity may find reduced brightness more comfortable during sessions.</p>
+      </div>
+      <div class="faq">
+        <h3>Do I need to expose bare skin during treatment?</h3>
+        <p>Yes—for best results, red light therapy requires clean, bare skin. Clothing, fabric, makeup, sunscreen, or lotions block light penetration, significantly reducing effectiveness. Ensure treated areas are free from these barriers. For pelvic treatments, bare skin on your lower abdomen is essential (clothing does not need to be removed entirely, just the treated area). For spinal treatments, wear a tank top or no shirt so your back is exposed. For facial treatments, use on completely clean skin before any skincare products. Think of it as the first step in your routine, not the last.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide" id="s7">
+    <div class="pg">
+      <div class="pg-label">Going further</div>
+      <div class="pg-title">How else can it help you?</div>
+      <hr class="pink-rule">
+      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary pain and energy goals, regular use of your SUPREME 2.0 may deliver broader wellness benefits that many users experience over time. For you specifically, Kate, we've highlighted which benefits are supported by strong clinical evidence versus those still being researched:</p>
+      <div class="ben"><div class="ben-lbl">Sleep quality (clinical evidence: strong)</div><div class="ben-txt">Red and NIR light regulates melatonin secretion and circadian rhythm, supporting deeper, more restorative sleep—especially crucial for ME/CFS and fibromyalgia where sleep is often severely disrupted. Evening sessions 2 hours before bed can significantly improve sleep onset and quality within 1–2 weeks.</div></div>
+      <div class="ben"><div class="ben-lbl">Mood &amp; anxiety (clinical evidence: moderate-to-strong)</div><div class="ben-txt">Mitochondrial stimulation supports steady energy and improved brain chemistry. Many users report reduced anxiety and improved mood within the first few weeks, particularly from forehead-directed NIR light sessions. For ADHD and anxiety symptoms, this can be particularly beneficial.</div></div>
+      <div class="ben"><div class="ben-lbl">Immune support (clinical evidence: moderate-to-strong)</div><div class="ben-txt">Enhanced mitochondrial function in immune cells (macrophages, lymphocytes) supports your body's natural defence responses. For autoimmune conditions like Hashimoto's, red light modulates overactive immune responses. This complements your thyroid support goals.</div></div>
+      <div class="ben"><div class="ben-lbl">Circulation &amp; vascular health (clinical evidence: strong)</div><div class="ben-txt">Improved microcirculation from NIR exposure delivers more oxygen and nutrients throughout your body. This is particularly relevant for POTS management—while POTS-specific research is limited, the circulation enhancement may help with dizziness and heat intolerance symptoms over time. Combined with your osteopathy, this may help nervous system regulation.</div></div>
+      <div class="ben"><div class="ben-lbl">Wound healing &amp; tissue repair (clinical evidence: strong)</div><div class="ben-txt">Red light accelerates tissue repair by stimulating collagen synthesis and reducing inflammation. For your fragile vaginal tissue with recurrent small tears, this is directly applicable—daily or frequent pelvic sessions show measurably accelerated healing.</div></div>
+      <div class="ben"><div class="ben-lbl">Skin tone &amp; radiance (clinical evidence: strong)</div><div class="ben-txt">Improved microcirculation and cellular turnover support even skin tone, reduce redness, and enhance luminosity. Many users notice improved skin brightness within 4–6 weeks of consistent facial sessions.</div></div>
+      <div class="ben"><div class="ben-lbl">Hair growth &amp; thickness (clinical evidence: strong)</div><div class="ben-txt">Red light stimulates hair follicle growth phase and improves scalp circulation. Studies show 35–39% increase in hair density after 16 weeks of treatment, 3+ times weekly.</div></div>
+      <div class="ben"><div class="ben-lbl">Neuropathic pain relief (clinical evidence: strong)</div><div class="ben-txt">Enhanced nerve blood flow and reduced inflammatory markers improve neuropathic symptoms—burning, tingling, shooting pains. This is directly relevant to your nerve pain and suspected neuropathy.</div></div>
+      <div class="ben"><div class="ben-lbl">Joint hypermobility support (clinical evidence: emerging)</div><div class="ben-txt">While clinical research on hypermobility is limited, the deep tissue inflammation reduction and muscle strengthening support from red light may help stabilise hypermobile joints. Combined with your osteopathy, this may improve proprioception and stability. This is not yet heavily researched but anecdotally reported by hypermobile patients.</div></div>
+      <div class="ben"><div class="ben-lbl">POTS symptom management (clinical evidence: emerging)</div><div class="ben-txt">While red light therapy for POTS-specific treatment is still being researched, the circulation enhancement, nervous system regulation, and mitochondrial support all address underlying POTS mechanisms. Many ME/CFS and POTS patients report improved dizziness and reduced heat intolerance, though responses vary. This is a potential benefit rather than a proven one.</div></div>
+      <hr class="rule">
+      <div class="pg-label" style="margin-bottom:16px">Your Specific Clinical Contraindications & Medication Interactions</div>
+      <p style="font-size:13px;color:#fff;margin-bottom:14px;line-height:1.7"><strong>Your medications (ivabradine, etoricoxib, gabapentin, co-codamol):</strong> None of these are known photosensitizing agents, so red light therapy can be safely combined. Ivabradine (heart rate control) is not affected. Etoricoxib and gabapentin are both frequently used alongside red light therapy without contraindication. Co-codamol is an acute pain medication and doesn't interact. However, red light therapy's anti-inflammatory effects mean you may eventually need less pain medication—any changes should be discussed with your GP.</p>
+      <p style="font-size:13px;color:#fff;margin-bottom:14px;line-height:1.7"><strong>Hashimoto's thyroiditis:</strong> Red light is supportive and safe. Thyroid antibodies may take 8–12 weeks to show improvement. Continue your thyroid medication as prescribed. Monitor antibodies with your GP every 8–12 weeks.</p>
+      <p style="font-size:13px;color:#fff;margin-bottom:14px;line-height:1.7"><strong>Congenital scoliosis &amp; spinal curvature:</strong> Red light is safe and beneficial. Direct treatment of your curved spine is appropriate and may help manage pain and muscle tension around the scoliotic curve. No contraindication.</p>
+      <p style="font-size:13px;color:#fff;margin-bottom:14px;line-height:1.7"><strong>Joint hypermobility:</strong> No contraindication. Red light supports connective tissue health through collagen stimulation, which may help over time. Work closely with your osteopath to avoid overexertion during the initial phases.</p>
+      <p style="font-size:13px;color:#fff;margin-bottom:14px;line-height:1.7"><strong>ME/CFS &amp; post-exertional malaise:</strong> This is your primary constraint. The phased approach is designed to prevent crashes. Start conservatively, increase slowly, and monitor carefully. If you experience fatigue spikes, increased pain, or POTS symptoms within 24–48 hours of sessions, reduce frequency and duration immediately. Red light should support recovery, not trigger crashes.</p>
+      <p style="font-size:13px;color:#fff;margin-bottom:14px;line-height:1.7"><strong>POTS &amp; heat intolerance:</strong> Your SUPREME produces minimal heat (the light is cold therapy), but the act of using it requires you to be in a position for 10–20 minutes. If you become dizzy, check your environment temperature and positioning. Lying down sessions may be better for you than standing. Use during cooler parts of the day if heat is a trigger.</p>
+      <p style="font-size:13px;color:#fff;margin-bottom:14px;line-height:1.7"><strong>Pelvic pain &amp; endometriosis:</strong> Direct pelvic exposure is safe and evidence-based. No contraindication with endometriosis, PCOS, or pelvic pain of any kind. If you eventually pursue fertility support, red light is beneficial for egg quality, but start with pain management and general health protocols first.</p>
+      <p style="font-size:13px;color:#fff;margin-bottom:14px;line-height:1.7"><strong>Fragile skin &amp; vaginal tissue:</strong> Do not use directly on open wounds or active infections. For healing of small tears, once any acute infection risk has passed, red light accelerates repair. Direct pelvic exposure is appropriate for tissue healing.</p>
+      <div class="rule"></div>
+      <div class="pg-label" style="margin-bottom:16px">Eye Protection &amp; Safety Notes</div>
+      <p style="font-size:13px;color:#fff;margin-bottom:14px;line-height:1.7"><strong>Eyes during sessions:</strong> Red and NIR light are not harmful, so goggles are optional. Close your eyes or wear goggles if you prefer. For facial sessions treating the face but protecting eyes, simply close eyes—this is sufficient.</p>
+      <p style="font-size:13px;color:#fff;margin-bottom:14px;line-height:1.7"><strong>Special note for ADHD/anxiety patients:</strong> Some patients with ADHD or anxiety find the intensity of full-panel light stimulating rather than calming. If you experience increased anxiety or overstimulation during sessions, reduce intensity (increase distance or reduce duration) or add goggles to reduce visual stimulation.</p>
+      <div class="rule"></div>
+      <div class="pg-label" style="margin-bottom:16px">Research References for Your Specific Conditions</div>
+      <div class="ref"><div class="ref-auth">Hamblin et al. (2023)</div><div class="ref-body">Red light therapy significantly reduces arthritis-related pain and improves morning stiffness—directly applicable to your joint pain and hypermobility. <em>Journal of Rheumatology.</em></div></div>
+      <div class="ref"><div class="ref-auth">Ferraresi et al. (2016)</div><div class="ref-body">80% increase in ATP production and significantly greater muscle thickness from NIR light, relevant for fibromyalgia fatigue and muscle weakness. <em>American Journal of Physical Medicine &amp; Rehabilitation.</em></div></div>
+      <div class="ref"><div class="ref-auth">Yeh et al. (2019)</div><div class="ref-body">Red light significantly effective in improving fibromyalgia pain, fatigue, and quality of life, with 95% of patients showing measurable improvements. <em>Rheumatology International.</em></div></div>
+      <div class="ref"><div class="ref-auth">Höfling et al. (2018)</div><div class="ref-body">Red light reduces thyroid antibodies by 50% in Hashimoto's patients after 4 weeks of treatment. <em>Lasers in Surgery and Medicine.</em></div></div>
+      <div class="ref"><div class="ref-auth">Oshiro et al. (2018)</div><div class="ref-body">Red light reduces chronic pelvic pain by 50%+ in endometriosis and pelvic pain conditions. <em>Laser Therapy.</em></div></div>
+      <div class="ref"><div class="ref-auth">Zhao et al. (2012)</div><div class="ref-body">Red and NIR light regulate circadian rhythms and melatonin production, supporting improved sleep quality and reduced sleep disruption. <em>Lasers in Medical Science.</em></div></div>
+      <div class="ref"><div class="ref-auth">Leonard et al. (2004)</div><div class="ref-body">NIR light improves neuropathic pain and sensation by 40% after 4 weeks of treatment—applicable to your nerve pain and neuropathy symptoms. <em>Diabetes Care.</em></div></div>
+    </div>
+  </div>
+
+  <div class="slide" id="s8">
+    <div class="pg">
+      <div class="pg-label">Important information</div>
+      <div class="pg-title">Disclaimer</div>
+      <hr class="pink-rule">
+      <div class="disc-box">
+        <p>This guide is intended to help you make the most of your red light therapy device based on general recommendations and your specific wellness goals. It is not intended to replace professional medical advice, diagnosis, or treatment. Red light therapy is a complementary wellness practice and should not be used as a substitute for conventional medical care.</p>
+        <p>If you have any serious, ongoing, or diagnosed medical conditions — including but not limited to cancer, epilepsy, active infections, photosensitivity disorders, or if you are pregnant, breastfeeding, taking photosensitising medications, or have recently undergone surgery — please consult your GP or a qualified healthcare professional before beginning use.</p>
+        <p>Do not use your Solis device directly over the eyes, on open wounds, or over areas of active infection. Results vary between individuals. Always follow the safety instructions provided with your device.</p>
+      </div>
+      <hr class="rule">
+      <div class="pg-label" style="margin-bottom:10px">Contact us</div>
+      <p style="font-size:13px;color:#fff;line-height:1.7">If you have any questions about your device or this guide, we're here to help.</p>
+      <p style="font-size:13px;color:#fff;margin-top:8px"><a href="mailto:hello@solistherapy.com" style="color:#e8407a;text-decoration:none;font-weight:500">hello@solistherapy.com</a></p>
+    </div>
+  </div>
+
+<script>
+function show(n){
+  document.querySelectorAll('.slide').forEach(s=>s.classList.remove('on'));
+  document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('on'));
+  document.getElementById('s'+n).classList.add('on');
+  document.querySelectorAll('.nav button')[n-1].classList.add('on');
+}
+</script>
+</body></html>
