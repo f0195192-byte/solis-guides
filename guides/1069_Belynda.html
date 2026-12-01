@@ -17,7 +17,6 @@
 .slide.on{display:block}
 @keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 
-/* COVER — solid black */
 .cover{background:#0d0d0d;padding:48px 36px 48px;min-height:520px;border-bottom:1px solid #1e1e1e}
 .cover-logo{margin-bottom:52px}
 .cover-eyebrow{font-size:14px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:22px}
@@ -30,29 +29,23 @@
 .chk-dot{width:22px;height:22px;border-radius:50%;background:#e8407a;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .chk-dot svg{width:11px;height:11px}
 
-/* INNER PAGES */
 .pg{background:#0d0d0d;padding:32px 36px 40px}
 .pg-label{font-size:9px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#e8407a;margin-bottom:8px}
 .pg-title{font-family:'Oakes Grotesk',sans-serif;font-size:30px;line-height:1.1;color:#fff;margin-bottom:12px}
 .pink-rule{border:none;border-top:1px solid #e8407a;margin:0 0 22px}
 .rule{border:none;border-top:1px solid #1e1e1e;margin:22px 0}
 
-/* SPEC TABLE */
 .specs{width:100%;border-collapse:collapse;margin-bottom:22px}
 .specs tr:nth-child(odd) td{background:#141414}
 .specs td{padding:11px 12px;font-size:13px;border-bottom:1px solid #1e1e1e;color:#fff}
 .specs td:first-child{font-weight:600;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#fff;width:36%}
 .specs td:last-child{color:#fff}
 
-/* GOALS BOX */
-
-/* SCIENCE */
 .sci{margin-bottom:22px;padding-bottom:22px;border-bottom:1px solid #1e1e1e}
 .sci:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
 .sci h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .sci p{font-size:13px;line-height:1.7;color:#fff}
 
-/* PROTOCOL CARDS */
 .pc{background:#111;border:1px solid #222;border-radius:12px;padding:20px 20px 16px;margin-bottom:14px;position:relative;overflow:hidden}
 .pc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:#e8407a;border-radius:0}
 .pc-name{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#e8407a;margin-bottom:14px}
@@ -64,29 +57,24 @@
 .pc-tip{font-size:12px;color:#e8407a;font-weight:500;margin-top:8px}
 .badge{display:inline-block;background:#1a0810;border:1px solid #3d1022;border-radius:20px;font-size:10px;font-weight:500;color:#e8407a;padding:4px 12px;margin-top:10px}
 
-/* FAQS */
 .faq{margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #1e1e1e}
 .faq:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
 .faq h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .faq p{font-size:13px;line-height:1.7;color:#fff}
 
-/* BENEFITS */
 .ben{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start}
 .ben-lbl{font-size:13px;font-weight:600;color:#e8407a;min-width:126px;padding-top:2px}
 .ben-txt{font-size:13px;line-height:1.7;color:#fff;flex:1}
 
-/* REFS */
 .ref{margin-bottom:14px;padding-left:16px;position:relative}
 .ref::before{content:'•';position:absolute;left:0;top:1px;color:#e8407a;font-size:14px}
 .ref-auth{font-size:13px;font-weight:600;color:#fff}
 .ref-body{font-size:13px;line-height:1.7;color:#fff}
 
-/* DISCLAIMER */
 .disc-box{background:#111;border:1px solid #1e1e1e;border-radius:10px;padding:18px 20px;margin-bottom:24px}
 .disc-box p{font-size:13px;line-height:1.7;color:#fff;margin-bottom:14px}
 .disc-box p:last-child{margin-bottom:0}
 
-/* CLOSING */
 .closing{border-radius:12px;padding:36px 28px;text-align:center;background:linear-gradient(135deg,#8eb4e3,#9b4fbe,#cc3399,#f0508c,#f05a5a)}
 .c-wm{font-size:20px;font-weight:500;letter-spacing:.14em;color:#fff;display:block;margin-bottom:20px}
 .cpill{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:7px 16px;font-size:12px;color:#fff;margin:4px}
@@ -110,7 +98,6 @@
   .disc-box{padding:14px 16px}
 }
 </style>
-
 </head><body><div class="g">
   <nav class="nav">
     <button class="on" onclick="show(1)">Cover</button>
@@ -126,7 +113,7 @@
   <div class="slide on" id="s1">
     <div class="cover">
       <div class="cover-logo">
-        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==" style="height:42px;display:block">
+        <img src="/assets/solis-logo.png" style="height:42px;display:block">
       </div>
       <div class="cover-eyebrow">Personalised Treatment Guide</div>
       <div class="cover-name">Belynda</div>
@@ -164,20 +151,20 @@
       <div class="pg-title">Your health &amp; wellness goals</div>
       <hr class="pink-rule">
       <div class="sci">
-        <h3>Anti-Ageing &amp; Fine Lines</h3>
-        <p>Your primary goal. Focused on stimulating collagen and elastin production, reducing fine lines and wrinkles, and restoring skin firmness and elasticity through targeted red and NIR light exposure.</p>
+        <h3>Anti-Ageing &amp; Skin Rejuvenation</h3>
+        <p>Addressing fine lines and wrinkles through enhanced collagen and elastin production, improving skin firmness and restoring a youthful texture at the cellular level.</p>
       </div>
       <div class="sci">
         <h3>Eczema &amp; Dermatitis</h3>
-        <p>Managing chronic eczema exacerbated by stress-induced autoimmune responses. Red light therapy works to repair your skin barrier, reduce inflammatory flare-ups, calm nerve endings, and support healing—especially important alongside your Rinvoq treatment.</p>
+        <p>Managing inflamed, itchy, or irritated skin by supporting your skin barrier repair, reducing inflammatory responses, and calming overactive nerve endings.</p>
       </div>
       <div class="sci">
-        <h3>Skin Texture &amp; Glow</h3>
-        <p>Improving microcirculation, cellular turnover, and skin radiance through enhanced blood flow and mitochondrial support, resulting in smoother, more luminous complexion.</p>
+        <h3>Skin Texture &amp; Radiance</h3>
+        <p>Improving microcirculation, cellular turnover, and overall luminosity to create a more even-toned, radiant complexion with smoother, healthier-looking surface texture.</p>
       </div>
       <div class="sci">
-        <h3>Hair Growth &amp; Thickness</h3>
-        <p>Addressing female hair thinning by stimulating follicle stem cells, extending the growth phase, and improving scalp blood flow to deliver nutrients needed for stronger, thicker hair growth.</p>
+        <h3>Female Hair Thinning &amp; Hair Strength</h3>
+        <p>Supporting hair follicle regrowth cycles, enhancing nutrient delivery to the scalp, and strengthening existing hair density for fuller, thicker hair growth.</p>
       </div>
     </div>
   </div>
@@ -188,20 +175,20 @@
       <div class="pg-title">How red light therapy helps</div>
       <hr class="pink-rule">
       <div class="sci">
-        <h3>Anti-Ageing &amp; Fine Lines</h3>
-        <p>Red and near-infrared wavelengths penetrate the dermis to stimulate fibroblasts—the cells responsible for producing collagen and elastin. This directly reduces the appearance of fine lines and wrinkles, improves skin firmness, and restores a more youthful texture. Enhanced circulation from NIR exposure delivers more nutrients to skin cells, accelerating the natural repair and renewal cycle.</p>
+        <h3>Anti-Ageing &amp; Skin Rejuvenation</h3>
+        <p>Red and near-infrared wavelengths penetrate deeply into the dermis to activate fibroblasts — the cells responsible for producing collagen and elastin. This direct activation energises these cells at the mitochondrial level, dramatically increasing their capacity to repair damaged collagen fibres and synthesise new ones. Enhanced circulation from NIR exposure delivers more oxygen and nutrients to skin cells, accelerating your skin's natural renewal cycle. The result is visibly smoother skin with measurably reduced wrinkle depth and restored firmness — not temporary plumping, but genuine structural improvement from within.</p>
       </div>
       <div class="sci">
         <h3>Eczema &amp; Dermatitis</h3>
-        <p>Your eczema involves a broken skin barrier and chronic inflammation driven by overactive immune responses. Red light therapy tackles this on multiple fronts: it accelerates skin barrier repair by enhancing collagen synthesis in the epidermis, calms overactive nerve endings to reduce itching and break the scratch cycle, downregulates pro-inflammatory cytokines driving flare-ups, and improves blood flow for faster healing. Clinical research shows fewer flare-ups, reduced inflammation, and significantly improved sleep from less itching—supporting your skin's ability to function properly alongside your Rinvoq treatment.</p>
+        <p>Eczema is fundamentally a broken skin barrier problem combined with hypersensitive inflammation. Red light therapy accelerates skin barrier repair by stimulating collagen synthesis in the outer layers, helping restore your skin's protective "shield" to retain moisture effectively. Simultaneously, it calms overactive nerve endings that perpetuate the relentless itch-scratch cycle, directly reducing itching sensations. The therapy also downregulates pro-inflammatory cytokines driving the inflammatory cascade, reducing flare-ups and creating an environment where your skin can finally function properly again — without steroids or the side effects of conventional treatments.</p>
       </div>
       <div class="sci">
-        <h3>Skin Texture &amp; Glow</h3>
-        <p>By improving microcirculation and accelerating cellular turnover, red light therapy helps to even out skin tone, refine surface texture, and restore natural radiance. The combination of enhanced blood flow delivering nutrients and improved mitochondrial function in skin cells results in a visibly more luminous, smooth complexion over time.</p>
+        <h3>Skin Texture &amp; Radiance</h3>
+        <p>Dull, uneven skin stems from sluggish cellular turnover and poor blood flow to the surface. Red light therapy stimulates angiogenesis — the formation of new blood vessels in your skin — dramatically boosting oxygen and nutrient delivery to every layer. With enhanced microcirculation, your skin cells regenerate faster and more efficiently. Old, pigmented, or damaged cells get cleared away quickly and replaced by fresh ones. The 630nm wavelength particularly reduces inflammatory cytokines that cause redness and uneven tone. The combined effect creates the luminous, smooth, even-toned complexion you're seeking — achieved through enhanced cellular renewal rather than superficial treatments.</p>
       </div>
       <div class="sci">
-        <h3>Hair Growth &amp; Thickness</h3>
-        <p>Hair loss happens when follicles get stuck in the resting phase instead of the growth phase, and when poor circulation means your scalp isn't getting the nutrients it needs. Red light therapy tackles both. It wakes up the stem cells in hair follicles, essentially kickstarting them back into growth mode and extending the active growth phase. It also triggers the release of nitric oxide in scalp cells, which dilates blood vessels and dramatically increases nutrient delivery to each follicle. The result is clinically proven increases in hair density and thicker individual strands without chemicals or side effects.</p>
+        <h3>Female Hair Thinning &amp; Hair Strength</h3>
+        <p>Hair loss in women typically occurs when follicles get stuck in the resting phase instead of actively growing, compounded by poor scalp circulation starving follicles of nutrients. Red light therapy awakens dormant stem cells in your hair follicles, essentially kickstarting them back into active growth mode and extending the growth phase of your hair cycle. It also triggers nitric oxide release in scalp cells, which dilates blood vessels and dramatically increases nutrient delivery to each follicle. Enhanced mitochondrial function in follicle cells gives them more energy for hair protein synthesis. The result is clinically proven increases in hair density, thicker individual strands, and a healthier scalp environment — without chemicals, hormonal disruption, or the side effects of pharmaceutical options. Your body's natural growth mechanisms, optimised.</p>
       </div>
     </div>
   </div>
@@ -211,17 +198,18 @@
       <div class="pg-label">Your protocol</div>
       <hr class="pink-rule">
       <div class="pc">
-        <div class="pc-name">Anti-Ageing &amp; Fine Lines</div>
+        <div class="pc-name">Anti-Ageing &amp; Skin Rejuvenation</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
           <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm</div></div>
-          <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">12 min</div></div>
           <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–4× / week</div></div>
           <div><div class="pc-lbl">Position</div><div class="pc-val">Face</div></div>
+          <div><div class="pc-lbl">Special note</div><div class="pc-val">Full facial coverage</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Sit facing the panel with clean, bare skin. Close your eyes or use the included goggles. The STUDIO 2.0's powerful output means you can treat your entire face from this distance in one session, with no need to adjust position.</div>
-        <div class="pc-tip">Tip: Apply serums or moisturiser immediately after—skin absorbs active ingredients more effectively post-session.</div>
+        <div class="pc-note">Belynda, your STUDIO 2.0 delivers comprehensive facial coverage at this distance. Sit facing the panel with clean, bare skin. Close your eyes or wear the included protective goggles. The panel's size means you get even, full-face illumination — simply stay still and let the light work.</div>
+        <div class="pc-tip">Tip: Apply serums or quality moisturiser immediately after your session. Skin absorbs active ingredients most effectively post-treatment when cellular permeability is enhanced.</div>
         <div><span class="badge">✦ Results visible: 4–6 weeks</span></div>
       </div>
       <div class="pc">
@@ -231,38 +219,42 @@
           <div><div class="pc-lbl">Distance</div><div class="pc-val">20 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
           <div><div class="pc-lbl">Frequency</div><div class="pc-val">3× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Face &amp; neck</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Affected areas</div></div>
+          <div><div class="pc-lbl">Special note</div><div class="pc-val">Keep skin cool</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Keep the light cool by positioning at 20 cm to avoid overheating sensitive eczema-prone skin. Focus on affected areas, but gentle full-face coverage supports overall barrier repair. This complements your Rinvoq treatment by reducing flare-ups and supporting your skin's natural healing capacity.</div>
-        <div class="pc-tip">Tip: Use directly after a cool shower when skin is calm—the STUDIO 2.0 won't aggravate sensitive skin as the light penetrates gently without heat buildup.</div>
+        <div class="pc-note">Position the panel to target your most affected areas — face, hands, or other problem zones. The closer distance keeps the skin comfortably cool whilst delivering therapeutic intensity. Use this 3 times weekly to manage flare-ups and support barrier repair between sessions.</div>
+        <div class="pc-tip">Tip: Use red light therapy as the first step in your skincare routine, before any moisturisers or treatments. This maximises light penetration and barrier support.</div>
         <div><span class="badge">✦ Results visible: 2–4 weeks</span></div>
       </div>
       <div class="pc">
-        <div class="pc-name">Skin Texture &amp; Glow</div>
+        <div class="pc-name">Skin Texture &amp; Radiance</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
           <div><div class="pc-lbl">Distance</div><div class="pc-val">25 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">12 min</div></div>
           <div><div class="pc-lbl">Frequency</div><div class="pc-val">2–3× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Face &amp; décolleté</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Face &amp; décolletage</div></div>
+          <div><div class="pc-lbl">Special note</div><div class="pc-val">Include neck area</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">The STUDIO 2.0 covers your entire face and neck area in a single session. Extend treatment to your décolleté—this area ages visibly but is often neglected. Can be combined with your anti-ageing protocol for comprehensive facial rejuvenation.</div>
+        <div class="pc-note">Your STUDIO 2.0 is large enough to cover your face, neck, and décolletage in one session. This maximises the radiance benefits across all visible skin. The 25 cm distance provides optimal intensity for surface-level improvements in texture and luminosity without excessive heat.</div>
+        <div class="pc-tip">Tip: Consistency is key for radiance. Even 2–3 times weekly delivers visible improvements in tone evenness and luminosity within 4–6 weeks.</div>
         <div><span class="badge">✦ Results visible: 4–6 weeks</span></div>
       </div>
       <div class="pc">
-        <div class="pc-name">Hair Growth &amp; Thickness</div>
+        <div class="pc-name">Female Hair Thinning &amp; Hair Strength</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
           <div><div class="pc-lbl">Distance</div><div class="pc-val">10 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
           <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–4× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Scalp (full coverage)</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Scalp</div></div>
+          <div><div class="pc-lbl">Special note</div><div class="pc-val">Direct scalp contact</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Position the STUDIO 2.0 at 10 cm from your scalp to maximise penetration to follicles. The wide panel covers your entire scalp in one treatment—no need to adjust. This high irradiance at close range is ideal for stimulating dormant follicles and improving scalp circulation.</div>
-        <div class="pc-tip">Tip: Morning sessions are ideal. Red and NIR light mirrors sunrise wavelengths, aligning with your natural circadian rhythm and supporting hormonal balance that influences hair growth.</div>
+        <div class="pc-note">Position the panel close to your scalp, moving it across different areas — crown, temples, sides — to ensure comprehensive scalp coverage. The closer distance maximises intensity for deep follicle stimulation. Part your hair to allow direct light contact with scalp tissue.</div>
+        <div class="pc-tip">Tip: Morning sessions are ideal for hair growth protocols. This aligns with your body's natural renewal cycles and gives follicles the full day to respond to stimulation.</div>
         <div><span class="badge">✦ Results visible: 12–20 weeks</span></div>
       </div>
     </div>
@@ -275,30 +267,30 @@
       <hr class="pink-rule">
       <div class="faq">
         <h3>What time of day should I use my Solis STUDIO 2.0?</h3>
-        <p>Red light therapy can be used at any time of day, but timing enhances specific benefits. For skin and hair goals, morning sessions mirror natural sunrise wavelengths and support your circadian rhythm—particularly important for hormonal balance that influences hair growth. For eczema flare-up management, afternoon or early evening sessions (after stress peaks) can help calm your nervous system and reduce inflammatory responses. Aim for consistency—the best time is the one you'll stick to.</p>
+        <p>Red light therapy can be used at any time, but timing enhances specific benefits. For skin rejuvenation and radiance goals, morning or early afternoon sessions work beautifully — your skin has the full day and night to repair and regenerate from the stimulation. For hair growth, morning sessions align with your body's natural growth cycles. For sleep support, use the panel 1–2 hours before bed when the melatonin-supporting effect is most powerful. For all goals, consistency matters most — the best time is the one you'll stick to reliably.</p>
       </div>
       <div class="faq">
-        <h3>Why can't I see all the lights on my Solis STUDIO 2.0?</h3>
-        <p>Your STUDIO 2.0 has 480 LEDs that emit near-infrared light (810nm, 830nm, 850nm) which is completely invisible to the human eye—this is entirely normal. The NIR lights are working just as powerfully beneath the surface. Point a smartphone camera at the panel to see a faint purple glow confirming they're active.</p>
+        <h3>Why can't I see all the lights?</h3>
+        <p>Your STUDIO 2.0 has 480 LEDs that emit near-infrared light (810nm, 830nm, 850nm) which is completely invisible to the human eye — this is entirely normal and expected. These NIR lights are working just as powerfully beneath the surface, penetrating deep into tissue where visible red light cannot reach. Point a smartphone camera at the panel to see a faint purple or red glow confirming they're active.</p>
       </div>
       <div class="faq">
         <h3>Why are the distances and session times different for each benefit?</h3>
-        <p>Red light therapy works by delivering a specific dose of light energy to your tissue—and like any dose, getting it right depends on the target.</p>
-        <p style="margin-top:10px"><strong>Distance affects intensity.</strong> The further you are from the device, the more the light spreads and weakens. For deeper targets (joints, muscles, gut), you generally want to be closer to maximise penetration. For surface-level concerns (skin, wound healing), a slightly greater distance can actually be more effective as it allows even coverage without oversaturation.</p>
+        <p>Red light therapy works by delivering a specific dose of light energy to your tissue — and like any dose, getting it right depends on the target.</p>
+        <p style="margin-top:10px"><strong>Distance affects intensity.</strong> The further you are from the device, the more the light spreads and weakens. For deeper targets (joints, muscles, hair follicles), you generally want to be closer to maximise penetration. For surface-level concerns (skin, wound healing), a slightly greater distance can actually be more effective as it allows even coverage without oversaturation.</p>
         <p style="margin-top:8px"><strong>Time compensates for intensity.</strong> If you're further away and receiving less power per square centimetre, you need longer to accumulate the same therapeutic dose. Closer sessions can often be shorter for the same effect.</p>
-        <p style="margin-top:8px"><strong>There's also a "Goldilocks" principle at play</strong> — red light therapy follows a biphasic dose response, meaning too little has no effect, the right amount works, and too much can actually reduce results. Different tissues and biological processes have different optimal dose windows, which is why a skin protocol looks different to a joint or recovery protocol.</p>
-        <p style="margin-top:8px">Think of it less like "more is more" and more like a prescription—the goal is to hit the right energy target for that specific benefit, and distance and time are just the two dials you use to get there.</p>
+        <p style="margin-top:8px"><strong>There's also a "Goldilocks" principle at play</strong> — red light therapy follows a biphasic dose response, meaning too little has no effect, the right amount works, and too much can actually reduce results. Different tissues and biological processes have different optimal dose windows, which is why a skin protocol looks different to a hair or recovery protocol.</p>
+        <p style="margin-top:8px">Think of it less like "more is more" and more like a prescription — the goal is to hit the right energy target for that specific benefit, and distance and time are just the two dials you use to get there.</p>
       </div>
       <div class="faq">
         <h3>Should I use goggles with red light therapy?</h3>
-        <p>Goggles are not required—red and near-infrared (NIR) light are not harmful to the eyes when used appropriately. However, there are a few factors to consider:</p>
+        <p>Goggles are not required — red and near-infrared (NIR) light are not harmful to the eyes when used appropriately. However, there are a few factors to consider:</p>
         <p style="margin-top:10px"><strong>Brightness:</strong> The light can be quite intense, especially during facial treatments. If you find it uncomfortable, wearing protective goggles or closing your eyes can help.</p>
         <p style="margin-top:8px"><strong>Prolonged exposure:</strong> While occasional exposure is safe, avoid staring directly into the light diodes for extended periods.</p>
         <p style="margin-top:8px"><strong>Personal preference:</strong> If you're sensitive to light, using goggles can enhance comfort during your sessions.</p>
       </div>
       <div class="faq">
         <h3>Do I need to expose bare skin during treatment?</h3>
-        <p>Yes—for best results, red light therapy should be used on clean, bare skin. Clothing can block light penetration, so ensure the targeted areas are free from lotions, makeup, or sunscreen to allow maximum absorption.</p>
+        <p>Yes — for best results, red light therapy should be used on clean, bare skin. Clothing can block light penetration, so ensure the targeted areas are free from lotions, makeup, or sunscreen to allow maximum absorption.</p>
       </div>
     </div>
   </div>
@@ -309,18 +301,18 @@
       <div class="pg-title">How else can it help you?</div>
       <hr class="pink-rule">
       <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your STUDIO 2.0 may deliver a range of broader wellness benefits that many users notice over time:</p>
-      <div class="ben"><div class="ben-lbl">Sleep quality</div><div class="ben-txt">Red and NIR light can help regulate melatonin secretion and circadian rhythm, supporting deeper, more restorative sleep—especially important for autoimmune health, as sleep quality directly influences immune balance and eczema flare-up frequency.</div></div>
-      <div class="ben"><div class="ben-lbl">Mood &amp; stress resilience</div><div class="ben-txt">Mitochondrial stimulation supports steady energy production throughout the day, while NIR light reduces neuroinflammation. Many users report improved mood, reduced anxiety, and better stress resilience within the first few weeks—critical for managing stress-induced autoimmune flares.</div></div>
-      <div class="ben"><div class="ben-lbl">Energy levels</div><div class="ben-txt">Enhanced mitochondrial ATP production boosts cellular energy, reducing afternoon fatigue and supporting sustained vitality throughout the day, particularly important during autoimmune management.</div></div>
-      <div class="ben"><div class="ben-lbl">Circulation &amp; wound healing</div><div class="ben-txt">Improved microcirculation from NIR exposure delivers more oxygen and nutrients to tissues, supporting faster healing of any eczema-related skin damage or minor wounds.</div></div>
-      <div class="ben"><div class="ben-lbl">Autoimmune symptom relief</div><div class="ben-txt">Red light therapy reduces systemic inflammatory cytokines and enhances mitochondrial function in immune cells, potentially supporting better immune balance alongside your Rinvoq treatment—helping reduce flare-ups and overall symptom burden.</div></div>
+      <div class="ben"><div class="ben-lbl">Sleep quality</div><div class="ben-txt">Red and NIR light can help regulate melatonin secretion and circadian rhythm, supporting deeper, more restorative sleep — especially when used in the morning or early evening.</div></div>
+      <div class="ben"><div class="ben-lbl">Wound healing</div><div class="ben-txt">Red light accelerates tissue repair by stimulating collagen synthesis and reducing inflammation, helping minor cuts, scrapes, or age spots heal faster and with less visible scarring.</div></div>
+      <div class="ben"><div class="ben-lbl">Circulation</div><div class="ben-txt">Improved microcirculation from NIR exposure delivers more oxygen and nutrients to tissues throughout the body, supporting recovery, vitality, and overall cellular health.</div></div>
+      <div class="ben"><div class="ben-lbl">Joint comfort</div><div class="ben-txt">Enhanced blood flow and reduced inflammation in joints support mobility and comfort, particularly valuable for age-related joint changes.</div></div>
+      <div class="ben"><div class="ben-lbl">Mood &amp; energy</div><div class="ben-txt">Mitochondrial stimulation supports steady energy production throughout the day, and many users report improved mood and reduced afternoon fatigue within the first few weeks.</div></div>
       <hr class="rule">
       <div class="pg-label" style="margin-bottom:16px">Research</div>
       <div class="ref"><div class="ref-auth">Wunsch &amp; Matuschka (2014)</div><div class="ref-body">A controlled trial confirming that red and NIR light significantly reduce wrinkles and improve skin smoothness by stimulating collagen and elastin production. <em>Photomedicine and Laser Surgery.</em></div></div>
-      <div class="ref"><div class="ref-auth">Lanzafame et al. (2013)</div><div class="ref-body">Demonstrates a 35–39% increase in hair counts after 16 weeks of treatment, confirming red light therapy's effectiveness for female hair growth and density. <em>Lasers in Surgery and Medicine.</em></div></div>
-      <div class="ref"><div class="ref-auth">Kyoto University (2013)</div><div class="ref-body">Shows 47% reduction in eczema severity scores (SCORAD) and significantly decreased leathery skin patches, supporting its use for atopic dermatitis management. <em>Lasers in Medical Science.</em></div></div>
-      <div class="ref"><div class="ref-auth">Lasers in Surgery and Medicine (2018)</div><div class="ref-body">Demonstrates that thyroid antibodies were reduced by half in patients with autoimmune thyroiditis, suggesting red light's potential in modulating autoimmune responses. <em>Lasers in Surgery and Medicine.</em></div></div>
-      <div class="ref"><div class="ref-auth">Zhao et al. (2012)</div><div class="ref-body">Demonstrates that red and NIR light exposure can help regulate circadian rhythms and melatonin production, supporting deeper sleep and immune system recovery. <em>Lasers in Medical Science.</em></div></div>
+      <div class="ref"><div class="ref-auth">Avci et al. (2013)</div><div class="ref-body">Demonstrates how red and NIR light therapy enhances collagen and elastin production, improving skin tone, reducing fine lines, and smoothing texture. <em>Seminars in Cutaneous Medicine and Surgery.</em></div></div>
+      <div class="ref"><div class="ref-auth">Barolet &amp; Boucher (2008)</div><div class="ref-body">Shows visible improvements in skin elasticity and reduced photodamage after consistent LED therapy, supporting its use for anti-ageing. <em>Photomedicine and Laser Surgery.</em></div></div>
+      <div class="ref"><div class="ref-auth">Lanzafame et al. (2013)</div><div class="ref-body">Demonstrates clinically proven increases in hair density and thickness in women receiving consistent red light therapy treatment. <em>Lasers in Surgery and Medicine.</em></div></div>
+      <div class="ref"><div class="ref-auth">Kyoto University (2013)</div><div class="ref-body">Demonstrates that red light therapy significantly reduces eczema severity and improves skin barrier function in patients with atopic dermatitis. <em>Journal of Dermatology.</em></div></div>
     </div>
   </div>
 
@@ -331,7 +323,7 @@
       <hr class="pink-rule">
       <div class="disc-box">
         <p>This guide is intended to help you make the most of your red light therapy device based on general recommendations and your specific wellness goals. It is not intended to replace professional medical advice, diagnosis, or treatment. Red light therapy is a complementary wellness practice and should not be used as a substitute for conventional medical care.</p>
-        <p>If you have any serious, ongoing, or diagnosed medical conditions—including but not limited to cancer, epilepsy, active infections, photosensitivity disorders, or if you are pregnant, breastfeeding, taking photosensitising medications, or have recently undergone surgery—please consult your GP or a qualified healthcare professional before beginning use.</p>
+        <p>If you have any serious, ongoing, or diagnosed medical conditions — including but not limited to cancer, epilepsy, active infections, photosensitivity disorders, or if you are pregnant, breastfeeding, taking photosensitising medications, or have recently undergone surgery — please consult your GP or a qualified healthcare professional before beginning use.</p>
         <p>Do not use your Solis device directly over the eyes, on open wounds, or over areas of active infection. Results vary between individuals. Always follow the safety instructions provided with your device.</p>
       </div>
       <hr class="rule">
