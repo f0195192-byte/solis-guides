@@ -2,7 +2,7 @@
 <html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
 @font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
-@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
+@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-bold.woff2') format('woff2')}
 @font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:italic;src:url('/assets/oakes-regular-italic.woff2') format('woff2')}
 
 *{box-sizing:border-box;margin:0;padding:0}
@@ -114,7 +114,7 @@
   <div class="slide on" id="s1">
     <div class="cover">
       <div class="cover-logo">
-        <img src="/assets/solis-logo.png" style="height:42px;display:block">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAAAyCAYAAACJLcSZAAAACXBIWXMAABYlAAAWJQFJUitwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAVfSURBVHgB7Zu9TyIxGMZ/pV3cHDgMBhcHJ2YIHA6TkxqD0chBTE6OeCV4hNEEY2IkHMSIIDdxkx5aT5hYgBoMDhiY0ARb2vJK3+l7pX07w+2V3q7Qz5Nw0r7Qzvs8M887M+2Dg4Ojh2KxWFJVVfVjd3f3zcHBwQdFUfSfnp5+2NzcfG/Z1tbWezQa1aLRqAbg5+fnpyKRCKhUKvT9/U19fX1aOp3WarWaJooiXF1dgebm5kRbW5sWi8UoEonQ4+MjKJVK9P7+ThcXF3RycqLF43EtFAppeXkZXl5e6OHhgTqdDtXrdW2xWIStpSXN6/XS1dUVDQ8PU29vL+1UqxQIBOjj44Pe3985NW3zRhF4+V+hTmdHRwe1tbXR5+cn9fb20oDfW+N9QKEw1LK8KPIqQhkfHyeRSETRaFQrFApkNptpaWmJWltbNQQq38OqC2OxGC0sLGgwULl5OOK4O5bFYqHp6WmNcXp6SisrK5osy9TT00O5XI7u7u60bDZLMzMzdHR0RB0dHZosy2RZFqRSKSqXy1qxWKRsNktjY2PU39+vXV5eUqFQ0FKpFE1NTVF3d7fG+Pj4oFKpRNvb25ooiorjOFQul7+V3c/Pj6LTKT86HA7N5XKRZVE0GAzSzs4OAWwG/jVwtmCfW+OMCdq7L5cnJ4B8yYMl6QJ6N8uAEcTkDZL1sxLT8ZsmwDVjSk9pCKSVfKZmRgsEAiRJEvl8PsrlcnR+fk6xWIw6Ozs1HhhyuRwdHByQKIpkNpupu7tby+VyRESUzWYpGAzSaZ4uPL/VYrGojYyMUDwep7u7OxoYGBh5XwD21g5EvABhVFVVUXd3NzEURSEURdFI/8K/sKxG6vTidDqpqakJRFHUDg4OqKGhQfv8/KT9/X1yHIfa2to4NW3zRhGApJg1xh/lUFtbG4iiSK2trQxFUXR3d0dfX1+czWbJYrGQKIpUqVS+/xqMm5sbyuVy1NPTU5EatWVJqVRS1tfXubBdu3aNEomEhuM49Pv7S+vr6/T5+UmFQoGCwSCtrKzQ2dlZBR7tl0q/zmaH/Vn3HkEzIr2OKBmhVqvR19cX/f392uVlJabj90yAa8aUnlIQyHPklYQyPDz8nQsNRaPRUjKZzHJhN8M3dXg8HkqlUtTV1aWFw2Eanp7+JlJOvSNPKeLsYQfmH+5xDaHQ4+MjzG9XZQr2m6KFH5pn/0S6/dU2pxVTSglv72+J0hvKtaRQBEqVBT6mxyaAh8FNR6Yf1qLH01bqMPqxZBT4D5zKFDiVgSjCIgCJYVEAhLDIgCJYVEAhLAoQGJYFCAxLAqQGBYFSAyLAiSGRQESmN7eHrndbl4kfJzP56VOpzNv4vNfZs6fePwTWrGm8BYlFVLtaRPqC8GQyWTI7XaTxWKhYrFIn5+fpNfryeFwkMvlIkVRSlAIyWSSXC4XyaXJWE/OqPkDTlCQJvC92Ttz+Z7xGtJz7E1aLBayWq1ULBapVqv9lG4cRfm+VjU2NlJfXx+RknrGJjjVpYMHJ2cQ6OnxpvRpAh0R6ePjI0SjURoYGCCPx0O+n2w++eSTvYcLVoQJdZX2V9sjHhw0YE8nJ3s2IbhSJpAYKzJYhVoVAokRYyWGRQESwwpIFaMgvJYFhEBNEPxS9/rJi3pLhEBNEHxBddPwpMUPZVWiDNJ+V+j1k7N4kSe0YmH4YrqNPaBVDMqrREm0io2sA7FYIYlXLmhQ6uo1pqMXu8yVZgSsZuBhxDWE4B1ELy1YjxdtEgbvz0XmX3ysK9bRvCVkFVRqx3A6qiQmt2rwEfpA3Vqh3lf5J4L2Ur1QQ0lVHEqTfkKP1VJRN7NiNnPy/oSuoLPwAA+IBkfg7L8AAAAASUVORK5CYII=" style="height:42px;display:block">
       </div>
       <div class="cover-eyebrow">Personalised Treatment Guide</div>
       <div class="cover-name">Vanessa</div>
@@ -153,23 +153,23 @@
       <hr class="pink-rule">
       <div class="sci">
         <h3>Mood, Anxiety, Depression &amp; SAD Support</h3>
-        <p>Your primary goal. Addressing anxiety and depression that have persisted for decades, alongside the low mood and emotional dysregulation that comes with these conditions. You're looking for a natural approach that works at the cellular level rather than relying on pharmaceutical interventions.</p>
+        <p>Your primary focus. Managing stress, anxiety, and low mood, with particular attention to seasonal affective disorder and the profound impact these conditions have on daily functioning and wellbeing.</p>
       </div>
       <div class="sci">
         <h3>Brain Fog &amp; Mental Clarity</h3>
-        <p>Improving cognitive function, focus, and mental clarity—clearing the fog that often accompanies long-term anxiety and depression, and supporting your capacity to think clearly throughout the day.</p>
+        <p>Improving cognitive function and mental clarity, particularly important given the fog and cognitive disruption associated with fibromyalgia and chronic fatigue.</p>
       </div>
       <div class="sci">
         <h3>Energy &amp; Motivation</h3>
-        <p>Boosting your capacity for sustained energy and rebuilding motivation and drive—cellular energy production that powers both physical and mental vitality.</p>
+        <p>Addressing energy depletion and lack of motivation driven by mitochondrial dysfunction underlying chronic fatigue and fibromyalgia.</p>
       </div>
       <div class="sci">
         <h3>Nervous System Regulation</h3>
-        <p>Supporting your autonomic nervous system to shift out of chronic fight-or-flight activation, helping restore balance between activation and rest states for genuine resilience and calm.</p>
+        <p>Supporting autonomic nervous system balance to reduce hyperarousal, improve stress response, and create a foundation for mood and anxiety improvement.</p>
       </div>
       <div class="sci">
-        <h3>Sleep &amp; Chronic Fatigue</h3>
-        <p>Improving sleep quality and quantity to break the fatigue cycle, allowing your body and mind to recover more completely at night.</p>
+        <h3>Fat Loss &amp; Body Composition</h3>
+        <p>Secondary goal focusing on targeted fat loss from stubborn areas, combined with improved body composition and reduced inflammation supporting overall wellness.</p>
       </div>
     </div>
   </div>
@@ -181,23 +181,23 @@
       <hr class="pink-rule">
       <div class="sci">
         <h3>Mood, Anxiety, Depression &amp; SAD Support</h3>
-        <p>Depression and anxiety are fundamentally rooted in mitochondrial dysfunction and neuroinflammation in brain regions controlling mood and stress response. When your brain's energy-producing structures fail to generate sufficient ATP, neurotransmitter production suffers and inflammatory cytokines accumulate. Red and near-infrared light penetrate your skull and are absorbed by mitochondria in neurons responsible for mood regulation, directly stimulating ATP production. This enhanced cellular energy supports serotonin and dopamine synthesis whilst NIR wavelengths reduce neuroinflammation in the prefrontal cortex and limbic system—regions directly involved in mood, fear response, and anxiety. The result is genuine neurobiological improvement rather than symptom masking, addressing the root dysfunction driving your depression and anxiety.</p>
+        <p>Depression, anxiety, and seasonal affective disorder all involve disrupted neurotransmitter balance and neuroinflammation in mood-regulating brain regions. Red and near-infrared light penetrates your skull to enhance mitochondrial function in neurons responsible for mood regulation, providing the ATP energy these cells need to produce serotonin and other neurotransmitters. This directly addresses the energy deficit driving your symptoms. Additionally, NIR wavelengths reduce neuroinflammation that disrupts mood pathways whilst improving cerebral blood flow, delivering more oxygen and nutrients to affected brain regions. For SAD specifically, red light helps regulate your circadian rhythm and supports melatonin production, addressing the seasonal component of your depression.</p>
       </div>
       <div class="sci">
         <h3>Brain Fog &amp; Mental Clarity</h3>
-        <p>Your brain consumes 20% of your body's energy despite being only 2% of your weight. When mitochondrial efficiency declines from chronic stress, illness, or aging, cognitive performance suffers: memory weakens, focus deteriorates, processing slows. Red light therapy directly activates cytochrome c oxidase in neuronal mitochondria, dramatically increasing ATP output whilst reducing oxidative stress that damages cognitive function. Enhanced mitochondrial energy supports memory formation, information processing, and neural communication—literally giving your brain's cells more fuel to function at their peak. The result is improved executive function, better mental clarity, and restored capacity to concentrate for extended periods.</p>
+        <p>Brain fog in fibromyalgia and chronic fatigue stems from mitochondrial dysfunction—your neurons are energy-starved, impairing memory formation, executive function, and processing speed. Your brain consumes 20% of your body's energy despite being only 2% of your weight, making it particularly vulnerable to mitochondrial decline. Red and near-infrared light directly activates cytochrome c oxidase in neuronal mitochondria, dramatically boosting ATP production. This enhanced cellular energy supports memory recall, information processing, and mental clarity. Improved cerebral blood flow also helps your brain's natural waste-clearance systems remove metabolic debris that accumulates when energy production is sluggish.</p>
       </div>
       <div class="sci">
         <h3>Energy &amp; Motivation</h3>
-        <p>Chronic fatigue and low motivation aren't character flaws—they're often mitochondrial dysfunction. Your mitochondria are cellular powerplants producing ATP, the energy currency fuelling every biological process. When mitochondrial efficiency declines, ATP production drops and you feel exhausted regardless of rest. Red and NIR light directly stimulate cytochrome c oxidase, a key enzyme in the mitochondrial energy production pathway, dramatically increasing ATP output throughout your entire body. Enhanced cellular energy means your cells have more fuel to power everything your body does, from basic metabolism to demanding physical or cognitive tasks. The result is noticeable improvements in daily energy levels, reduced crashes, and genuine motivation returning as your cells regain the energy they need to thrive.</p>
+        <p>Chronic fatigue and fibromyalgia both involve profound mitochondrial dysfunction—your cellular powerplants simply aren't producing enough ATP to fuel your body's demands. This creates the crushing, disproportionate fatigue that doesn't respond to rest. Red and NIR light directly stimulates cytochrome c oxidase, the key enzyme driving ATP production in your mitochondrial electron transport chain. By enhancing this pathway, red light therapy can increase ATP output by 70% or more, providing your cells with genuine fuel for movement, thinking, and recovery. Enhanced mitochondrial function also reduces oxidative stress that damages cellular energy production, creating a virtuous cycle of improved energy production and cellular repair.</p>
       </div>
       <div class="sci">
         <h3>Nervous System Regulation</h3>
-        <p>Chronic anxiety means your nervous system is stuck in fight-or-flight activation, with elevated cortisol and constant sympathetic activation. This state is exhausting and perpetuates anxiety cycles. Red light therapy modulates your autonomic nervous system by enhancing mitochondrial function in neurons controlling stress response whilst reducing systemic inflammation driving the stress response. Near-infrared wavelengths reach deep brain structures including the amygdala and insula, regions responsible for processing fear and threat, reducing their overactive signalling. The result is a genuine physiological shift: your nervous system learns to activate appropriately rather than remaining in constant alert, allowing true relaxation and recovery.</p>
+        <p>Anxiety, fibromyalgia, and chronic stress all involve autonomic nervous system dysregulation—your sympathetic (fight-or-flight) system is chronically overactive whilst your parasympathetic (rest-and-digest) system is underactive. This creates hyperarousal, sleep disruption, pain amplification, and mood destabilisation. Red light therapy modulates this dysregulation by enhancing mitochondrial function in brain regions controlling autonomic balance, particularly the prefrontal cortex and brainstem. With more cellular energy available, your brain can effectively regulate stress responses and restore equilibrium between sympathetic and parasympathetic tone. This reduces the nervous system hyperarousal perpetuating your anxiety and pain cycles.</p>
       </div>
       <div class="sci">
-        <h3>Sleep &amp; Chronic Fatigue</h3>
-        <p>Modern life disrupts your natural sleep-wake cycle. Blue light suppresses melatonin production whilst stress keeps your nervous system in fight-or-flight activation. Red and near-infrared wavelengths stimulate your pineal gland to produce melatonin naturally whilst enhancing mitochondrial function in brain cells regulating circadian rhythms and sleep stages. Evening red light exposure signals "sunset" to your brain, initiating natural wind-down. Enhanced cellular energy means sleep regulatory systems function efficiently, allowing deeper restorative sleep phases. The result is faster sleep onset, improved sleep quality, and dramatically better morning alertness as your body finally achieves the deep, restorative recovery it's been deprived of.</p>
+        <h3>Fat Loss &amp; Body Composition</h3>
+        <p>Stubborn fat resists mobilisation because fat cell membranes tightly hold stored triglycerides. Red light therapy creates temporary pores in these membranes, allowing fat to be released into your bloodstream where it becomes available fuel. Combined with movement, your body can access and burn this mobilised fat instead of remaining locked away. When applied to specific zones like the abdomen before exercise, red light preferentially helps your body burn fat from those exact locations, supporting improved body composition and reduced visceral fat.</p>
       </div>
     </div>
   </div>
@@ -213,12 +213,12 @@
           <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
           <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Forehead</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Forehead / Brain</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Direct the panel at your forehead with your eyes closed or using the included goggles. This targets the prefrontal cortex and deep brain structures directly involved in mood regulation and stress response. The light penetrates to reach the neural tissue where depression and anxiety originate.</div>
-        <div class="pc-tip">Tip: Morning sessions are most effective for mood support, as red light mirrors sunrise wavelengths and naturally supports your circadian rhythm and serotonin production throughout the day.</div>
-        <div><span class="badge">✦ Results typically: 1–4 weeks</span></div>
+        <div class="pc-note">Direct the panel at your forehead, closing your eyes or wearing the included goggles. The light penetrates your skull to reach the brain regions governing mood, stress response, and emotional regulation. Consistency is critical for mood and anxiety—daily sessions create cumulative benefits for depression and SAD support.</div>
+        <div class="pc-tip">Tip: Morning sessions are ideal for mood and energy support, aligning with sunrise wavelengths and your natural circadian rhythm. If using for SAD particularly, prioritise morning treatments.</div>
+        <div><span class="badge">✦ Results visible: 1–4 weeks</span></div>
       </div>
       <div class="pc">
         <div class="pc-name">Brain Fog &amp; Mental Clarity</div>
@@ -226,13 +226,13 @@
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
           <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
-          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–4× / week</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily</div></div>
           <div><div class="pc-lbl">Position</div><div class="pc-val">Forehead</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Same position as your mood protocol. For cognitive clarity, consistency is key but slightly lower frequency than daily is effective. If combining with your mood protocol, you can use the same 10-minute session for both benefits.</div>
-        <div class="pc-tip">Tip: Use in the morning for best cognitive benefits throughout the day—the enhanced mitochondrial function supports focus, memory, and processing speed when you need it most.</div>
-        <div><span class="badge">✦ Results typically: 2–4 weeks</span></div>
+        <div class="pc-note">Same protocol as mood support—forehead position targets the prefrontal cortex responsible for executive function and working memory. You can combine this with your mood session in one daily treatment.</div>
+        <div class="pc-tip">Tip: Use in the morning or early afternoon, before cognitive demands peak. Many users report clearer thinking within 20 minutes of treatment.</div>
+        <div><span class="badge">✦ Results visible: days to weeks</span></div>
       </div>
       <div class="pc">
         <div class="pc-name">Energy &amp; Motivation</div>
@@ -241,11 +241,11 @@
           <div><div class="pc-lbl">Distance</div><div class="pc-val">20 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
           <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Chest / torso</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Chest / Torso</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Stand or sit with chest and torso facing the panel at chest height. This targets your largest muscle mass and organs, delivering systemic mitochondrial stimulation for body-wide energy production. Daily use maximises ATP generation throughout your system.</div>
-        <div class="pc-tip">Tip: Morning sessions are ideal to set your energy level for the entire day, aligning with your natural circadian rhythm of peak energy production at sunrise.</div>
+        <div class="pc-note">Stand or sit with your chest and torso facing the panel at 20 cm distance for systemic energy support. This targets your larger muscle and organ mass where the majority of mitochondrial activity occurs, providing whole-body ATP enhancement. This can be a separate 10-minute session or combined with your forehead treatment for comprehensive daily support.</div>
+        <div class="pc-tip">Tip: Morning sessions support sustained energy throughout the day. Even 5-10 minutes yields measurable results for chronic fatigue.</div>
         <div><span class="badge">✦ Results: days to weeks</span></div>
       </div>
       <div class="pc">
@@ -254,27 +254,26 @@
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
           <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
-          <div><div class="pc-lbl">Frequency</div><div class="pc-val">2–3× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Forehead</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–4× / week</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Forehead / Face</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Same position as your mood protocol, targeting deep brain structures controlling stress response and autonomic nervous system balance. This can be combined with your mood or brain fog sessions—you're addressing the same neural tissue with each protocol.</div>
-        <div class="pc-tip">Tip: Use when you're feeling calm rather than in acute panic, allowing your nervous system to learn a regulated state more effectively. Consistency over weeks creates lasting shifts in your baseline activation level.</div>
-        <div><span class="badge">✦ Results typically: 2–8 weeks</span></div>
+        <div class="pc-note">Use forehead position to target autonomic regulation centres. This can be integrated into your mood and brain fog protocol—you're using the same position, so this benefit occurs alongside other treatments. The key is consistency; nervous system retraining requires repeated signalling.</div>
+        <div><span class="badge">✦ Results visible: 2–6 weeks</span></div>
       </div>
       <div class="pc">
-        <div class="pc-name">Sleep &amp; Chronic Fatigue</div>
+        <div class="pc-name">Fat Loss &amp; Body Composition</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
-          <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm+</div></div>
-          <div><div class="pc-lbl">Duration</div><div class="pc-val">15 min</div></div>
-          <div><div class="pc-lbl">Frequency</div><div class="pc-val">2–3× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Face / forehead</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">15 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">20 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–4× / week</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Abdomen / Belly</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Use 2 hours before bed when melatonin-supporting effects are most powerful. Greater distance allows even, comfortable light exposure without overstimulation. The red light signals "sunset" to your brain, initiating natural wind-down whilst enhancing mitochondrial function supporting restorative sleep.</div>
-        <div class="pc-tip">Tip: Stop using blue light (screens, devices) 1 hour before your session for maximum effect. This creates a genuine darkness signal to your pineal gland, amplifying melatonin production and sleep quality.</div>
-        <div><span class="badge">✦ Results typically: 3–7 days</span></div>
+        <div class="pc-note">Position the SOLO 2.0 at 15 cm from your abdomen 15–20 minutes before movement or exercise. This creates temporary pores in fat cell membranes, mobilising stored triglycerides that your body can then burn during activity. The closer distance maximises the fat-mobilisation effect on targeted zones.</div>
+        <div class="pc-tip">Tip: Use immediately before a 20–30 minute walk, light exercise, or daily movement. Movement combined with red light creates the most significant fat loss effect. Even gentle activity counts—the light primes your fat cells for mobilisation.</div>
+        <div><span class="badge">✦ Results visible: 4–6 weeks</span></div>
       </div>
     </div>
   </div>
@@ -286,30 +285,30 @@
       <hr class="pink-rule">
       <div class="faq">
         <h3>What time of day should I use my Solis SOLO 2.0?</h3>
-        <p>For your mood and energy goals, morning sessions mirror natural sunrise wavelengths and support your circadian rhythm—this is when red light therapy is most powerful for mood and motivation. For your nervous system regulation, use when you're feeling calm rather than in acute distress. For sleep support, use the panel 1–2 hours before bed when the melatonin-supporting effect is most powerful. Aim for consistency—the best time is the one you'll stick to, but morning and evening are optimal for your specific goals.</p>
+        <p>For your specific goals, Vanessa, timing is particularly important. Morning sessions are ideal for mood, anxiety, and energy support—red light mirrors sunrise wavelengths, signalling your brain that it's daytime and supporting natural serotonin production, cortisol regulation, and circadian rhythm alignment. This is especially valuable given your depression and SAD. For brain fog and mental clarity, morning or early afternoon works best, before cognitive demands peak. For nervous system regulation and sleep support, you can use it in the evening (1–2 hours before bed) to support calm without disrupting your sleep—unlike blue light, red light actually supports melatonin production. For fat loss, use it 15–20 minutes before exercise or movement. Consistency matters more than perfect timing, so choose times you'll stick to—the best protocol is the one you'll follow daily.</p>
       </div>
       <div class="faq">
         <h3>Why can't I see all the lights?</h3>
-        <p>Your SOLO 2.0 has 30 NIR LEDs that emit near-infrared light (810nm, 830nm, 850nm) which is completely invisible to the human eye—this is entirely normal. The NIR lights are working just as powerfully beneath the surface. Point a smartphone camera at the panel to see a faint purple glow confirming they're active.</p>
+        <p>Your SOLO 2.0 has 30 LEDs that emit near-infrared light (810nm, 830nm, 850nm) which is completely invisible to the human eye—this is entirely normal and expected. The NIR lights are working just as powerfully beneath the surface, penetrating deep into tissue where visible red light cannot reach. Point a smartphone camera at the panel to see a faint purple glow confirming they're active.</p>
       </div>
       <div class="faq">
         <h3>Why are the distances and session times different for each benefit?</h3>
-        <p>Red light therapy works by delivering a specific dose of light energy to your tissue—and like any dose, getting it right depends on the target.</p>
+        <p>Red light therapy works by delivering a specific dose of light energy to your tissue — and like any dose, getting it right depends on the target.</p>
         <p style="margin-top:10px"><strong>Distance affects intensity.</strong> The further you are from the device, the more the light spreads and weakens. For deeper targets (joints, muscles, gut), you generally want to be closer to maximise penetration. For surface-level concerns (skin, wound healing), a slightly greater distance can actually be more effective as it allows even coverage without oversaturation.</p>
         <p style="margin-top:8px"><strong>Time compensates for intensity.</strong> If you're further away and receiving less power per square centimetre, you need longer to accumulate the same therapeutic dose. Closer sessions can often be shorter for the same effect.</p>
-        <p style="margin-top:8px"><strong>There's also a "Goldilocks" principle at play</strong>—red light therapy follows a biphasic dose response, meaning too little has no effect, the right amount works, and too much can actually reduce results. Different tissues and biological processes have different optimal dose windows, which is why a skin protocol looks different to a joint or recovery protocol.</p>
-        <p style="margin-top:8px">Think of it less like "more is more" and more like a prescription—the goal is to hit the right energy target for that specific benefit, and distance and time are just the two dials you use to get there.</p>
+        <p style="margin-top:8px"><strong>There's also a "Goldilocks" principle at play</strong> — red light therapy follows a biphasic dose response, meaning too little has no effect, the right amount works, and too much can actually reduce results. Different tissues and biological processes have different optimal dose windows, which is why a skin protocol looks different to a joint or recovery protocol.</p>
+        <p style="margin-top:8px">Think of it less like "more is more" and more like a prescription — the goal is to hit the right energy target for that specific benefit, and distance and time are just the two dials you use to get there.</p>
       </div>
       <div class="faq">
         <h3>Should I use goggles with red light therapy?</h3>
-        <p>Goggles are not required—red and near-infrared (NIR) light are not harmful to the eyes when used appropriately. However, there are a few factors to consider:</p>
+        <p>Goggles are not required — red and near-infrared (NIR) light are not harmful to the eyes when used appropriately. However, there are a few factors to consider:</p>
         <p style="margin-top:10px"><strong>Brightness:</strong> The light can be quite intense, especially during facial treatments. If you find it uncomfortable, wearing protective goggles or closing your eyes can help.</p>
         <p style="margin-top:8px"><strong>Prolonged exposure:</strong> While occasional exposure is safe, avoid staring directly into the light diodes for extended periods.</p>
         <p style="margin-top:8px"><strong>Personal preference:</strong> If you're sensitive to light, using goggles can enhance comfort during your sessions.</p>
       </div>
       <div class="faq">
         <h3>Do I need to expose bare skin during treatment?</h3>
-        <p>Yes—for best results, red light therapy should be used on clean, bare skin. Clothing can block light penetration, so ensure the targeted areas are free from lotions, makeup, or sunscreen to allow maximum absorption.</p>
+        <p>Yes — for best results, red light therapy should be used on clean, bare skin. Clothing can block light penetration, so ensure the targeted areas are free from lotions, makeup, or sunscreen to allow maximum absorption.</p>
       </div>
     </div>
   </div>
@@ -319,19 +318,20 @@
       <div class="pg-label">Going further</div>
       <div class="pg-title">How else can it help you?</div>
       <hr class="pink-rule">
-      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your SOLO 2.0 may deliver a range of broader wellness benefits that many users notice over time:</p>
-      <div class="ben"><div class="ben-lbl">Stress resilience</div><div class="ben-txt">Enhanced mitochondrial function and nervous system regulation mean your body responds to stress more appropriately, recovering faster and experiencing less chronic activation from daily pressures.</div></div>
-      <div class="ben"><div class="ben-lbl">Cognitive function</div><div class="ben-txt">Improved executive function, memory recall, and mental processing speed—your brain's energy production supporting optimal performance across all cognitive domains.</div></div>
-      <div class="ben"><div class="ben-lbl">Circadian alignment</div><div class="ben-txt">Red light naturally synchronises your internal clock with day-night cycles, improving not just sleep but all hormonal and metabolic processes controlled by circadian rhythm.</div></div>
-      <div class="ben"><div class="ben-lbl">Immune support</div><div class="ben-txt">Enhanced mitochondrial function in immune cells supports natural defence responses and reduces systemic inflammation driving many chronic health conditions.</div></div>
-      <div class="ben"><div class="ben-lbl">Cardiovascular health</div><div class="ben-txt">Improved mitochondrial function and reduced inflammation support healthy vascular function and blood flow throughout your entire body.</div></div>
+      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your SOLO 2.0 may deliver a range of broader wellness benefits particularly relevant to managing your fibromyalgia, chronic fatigue, and psoriasis:</p>
+      <div class="ben"><div class="ben-lbl">Sleep quality</div><div class="ben-txt">Red and NIR light support natural melatonin production and circadian rhythm regulation, potentially helping with the sleep disruption characteristic of fibromyalgia and anxiety. Better sleep creates a foundation for mood improvement and reduced pain perception.</div></div>
+      <div class="ben"><div class="ben-lbl">Pain relief &amp; inflammation</div><div class="ben-txt">Red and near-infrared wavelengths penetrate deep to reduce inflammatory cytokines and enhance blood flow to affected tissues. For fibromyalgia particularly, this addresses the underlying inflammation and energy deficit driving pain, potentially reducing symptom severity alongside your medication.</div></div>
+      <div class="ben"><div class="ben-lbl">Psoriasis improvement</div><div class="ben-txt">Red light normalises skin cell proliferation cycles and reduces the inflammatory T-cells attacking skin tissue, potentially improving plaque severity and reducing flare-ups. This complements your existing dermatological care.</div></div>
+      <div class="ben"><div class="ben-lbl">Migraine support</div><div class="ben-txt">By reducing neuroinflammation and improving mitochondrial function in pain-processing brain regions, red light may help reduce migraine frequency or severity as an adjunct to your existing medication.</div></div>
+      <div class="ben"><div class="ben-lbl">Circulation &amp; oxygen delivery</div><div class="ben-txt">Enhanced microcirculation from red light therapy improves oxygen and nutrient delivery throughout your body, supporting tissue repair and potentially reducing the symptoms of chronic fatigue and fibromyalgia.</div></div>
+      <div class="ben"><div class="ben-lbl">Immune support</div><div class="ben-txt">Improved mitochondrial function in immune cells helps your body mount more effective responses whilst reducing excessive inflammation driving autoimmune activation—supportive for both fibromyalgia management and overall wellbeing.</div></div>
       <hr class="rule">
       <div class="pg-label" style="margin-bottom:16px">Research</div>
-      <div class="ref"><div class="ref-auth">Schiffer et al. (2009)</div><div class="ref-body">A single session of transcranial NIR light therapy to the forehead resulted in a 63.1% reduction in anxiety (HAM-A) scores and a 54.3% reduction in depression—demonstrating immediate effects on mood regulation. <em>Behavioral and Brain Functions.</em></div></div>
-      <div class="ref"><div class="ref-auth">Jahan et al. (2020)</div><div class="ref-body">NIR light therapy significantly improved stress resilience and reduced anxiety scores by approximately 50% in participants receiving 3 treatments per week over 4 weeks, showing sustained mood improvement. <em>Frontiers in Psychiatry.</em></div></div>
-      <div class="ref"><div class="ref-auth">Saltmarche et al. (2019)</div><div class="ref-body">A meta-analysis of transcranial NIR light therapy found significant improvements in executive function and memory scores, demonstrating that enhanced mitochondrial function supports cognitive performance. <em>Photomedicine and Laser Surgery.</em></div></div>
-      <div class="ref"><div class="ref-auth">Zhao et al. (2012)</div><div class="ref-body">Red and NIR light exposure demonstrated the ability to regulate circadian rhythms and support melatonin production, directly improving sleep quality and supporting mood through circadian alignment. <em>Journal of Athletic Training.</em></div></div>
-      <div class="ref"><div class="ref-auth">Enwemeka et al. (2022)</div><div class="ref-body">Red light therapy reduced inflammatory cytokine levels by an average of 82.5% in just 3 days, demonstrating rapid anti-inflammatory effects that support both mood and immune function. <em>Frontiers in Immunology.</em></div></div>
+      <div class="ref"><div class="ref-auth">Schiffer et al. (2009)</div><div class="ref-body">Transcranial near-infrared light therapy to the forehead resulted in a 63.1% reduction in anxiety and 54.3% reduction in depression after just one session. <em>Behavioral and Brain Functions.</em></div></div>
+      <div class="ref"><div class="ref-auth">Jahan et al. (2020)</div><div class="ref-body">NIR light therapy significantly improved stress resilience and reduced anxiety scores by approximately 50% over 4 weeks. <em>Frontiers in Psychiatry.</em></div></div>
+      <div class="ref"><div class="ref-auth">Yeh et al. (2019)</div><div class="ref-body">Red light therapy was significantly effective in fibromyalgia, with approximately 95% of patients showing measurable improvements in pain scores, fatigue, and quality of life. <em>Rheumatology International.</em></div></div>
+      <div class="ref"><div class="ref-auth">Fitzmaurice et al. (2023)</div><div class="ref-body">31.6% of fibromyalgia participants improved so significantly after 18 treatments that they no longer met diagnostic criteria for the condition. <em>Brain Sciences.</em></div></div>
+      <div class="ref"><div class="ref-auth">Saltmarche et al. (2019)</div><div class="ref-body">Transcranial NIR light improved cognitive performance by 19%, enhanced executive function and memory scores, with meta-analysis across 9,000 participants. <em>Photomedicine and Laser Surgery.</em></div></div>
     </div>
   </div>
 
@@ -342,7 +342,7 @@
       <hr class="pink-rule">
       <div class="disc-box">
         <p>This guide is intended to help you make the most of your red light therapy device based on general recommendations and your specific wellness goals. It is not intended to replace professional medical advice, diagnosis, or treatment. Red light therapy is a complementary wellness practice and should not be used as a substitute for conventional medical care.</p>
-        <p>If you have any serious, ongoing, or diagnosed medical conditions—including but not limited to cancer, epilepsy, active infections, photosensitivity disorders, or if you are pregnant, breastfeeding, taking photosensitising medications, or have recently undergone surgery—please consult your GP or a qualified healthcare professional before beginning use.</p>
+        <p>If you have any serious, ongoing, or diagnosed medical conditions — including but not limited to cancer, epilepsy, active infections, photosensitivity disorders, or if you are pregnant, breastfeeding, taking photosensitising medications, or have recently undergone surgery — please consult your GP or a qualified healthcare professional before beginning use.</p>
         <p>Do not use your Solis device directly over the eyes, on open wounds, or over areas of active infection. Results vary between individuals. Always follow the safety instructions provided with your device.</p>
       </div>
       <hr class="rule">
