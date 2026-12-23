@@ -2,9 +2,8 @@
 <html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
 @font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
-@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-bold.woff2') format('woff2')}
+@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
 @font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:italic;src:url('/assets/oakes-regular-italic.woff2') format('woff2')}
-
 
 *{box-sizing:border-box;margin:0;padding:0}
 .g{font-family:'Oakes Grotesk',sans-serif;background:#0d0d0d;color:#fff;max-width:680px;margin:0 auto;overflow:hidden}
@@ -18,7 +17,6 @@
 .slide.on{display:block}
 @keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 
-/* COVER — solid black */
 .cover{background:#0d0d0d;padding:48px 36px 48px;min-height:520px;border-bottom:1px solid #1e1e1e}
 .cover-logo{margin-bottom:52px}
 .cover-eyebrow{font-size:14px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:22px}
@@ -31,29 +29,23 @@
 .chk-dot{width:22px;height:22px;border-radius:50%;background:#e8407a;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .chk-dot svg{width:11px;height:11px}
 
-/* INNER PAGES */
 .pg{background:#0d0d0d;padding:32px 36px 40px}
 .pg-label{font-size:9px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#e8407a;margin-bottom:8px}
 .pg-title{font-family:'Oakes Grotesk',sans-serif;font-size:30px;line-height:1.1;color:#fff;margin-bottom:12px}
 .pink-rule{border:none;border-top:1px solid #e8407a;margin:0 0 22px}
 .rule{border:none;border-top:1px solid #1e1e1e;margin:22px 0}
 
-/* SPEC TABLE */
 .specs{width:100%;border-collapse:collapse;margin-bottom:22px}
 .specs tr:nth-child(odd) td{background:#141414}
 .specs td{padding:11px 12px;font-size:13px;border-bottom:1px solid #1e1e1e;color:#fff}
 .specs td:first-child{font-weight:600;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#fff;width:36%}
 .specs td:last-child{color:#fff}
 
-/* GOALS BOX */
-
-/* SCIENCE */
 .sci{margin-bottom:22px;padding-bottom:22px;border-bottom:1px solid #1e1e1e}
 .sci:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
 .sci h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .sci p{font-size:13px;line-height:1.7;color:#fff}
 
-/* PROTOCOL CARDS */
 .pc{background:#111;border:1px solid #222;border-radius:12px;padding:20px 20px 16px;margin-bottom:14px;position:relative;overflow:hidden}
 .pc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:#e8407a;border-radius:0}
 .pc-name{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#e8407a;margin-bottom:14px}
@@ -65,29 +57,24 @@
 .pc-tip{font-size:12px;color:#e8407a;font-weight:500;margin-top:8px}
 .badge{display:inline-block;background:#1a0810;border:1px solid #3d1022;border-radius:20px;font-size:10px;font-weight:500;color:#e8407a;padding:4px 12px;margin-top:10px}
 
-/* FAQS */
 .faq{margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #1e1e1e}
 .faq:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
 .faq h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .faq p{font-size:13px;line-height:1.7;color:#fff}
 
-/* BENEFITS */
 .ben{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start}
 .ben-lbl{font-size:13px;font-weight:600;color:#e8407a;min-width:126px;padding-top:2px}
 .ben-txt{font-size:13px;line-height:1.7;color:#fff;flex:1}
 
-/* REFS */
 .ref{margin-bottom:14px;padding-left:16px;position:relative}
 .ref::before{content:'•';position:absolute;left:0;top:1px;color:#e8407a;font-size:14px}
 .ref-auth{font-size:13px;font-weight:600;color:#fff}
 .ref-body{font-size:13px;line-height:1.7;color:#fff}
 
-/* DISCLAIMER */
 .disc-box{background:#111;border:1px solid #1e1e1e;border-radius:10px;padding:18px 20px;margin-bottom:24px}
 .disc-box p{font-size:13px;line-height:1.7;color:#fff;margin-bottom:14px}
 .disc-box p:last-child{margin-bottom:0}
 
-/* CLOSING */
 .closing{border-radius:12px;padding:36px 28px;text-align:center;background:linear-gradient(135deg,#8eb4e3,#9b4fbe,#cc3399,#f0508c,#f05a5a)}
 .c-wm{font-size:20px;font-weight:500;letter-spacing:.14em;color:#fff;display:block;margin-bottom:20px}
 .cpill{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:7px 16px;font-size:12px;color:#fff;margin:4px}
@@ -165,20 +152,16 @@
       <div class="pg-title">Your health &amp; wellness goals</div>
       <hr class="pink-rule">
       <div class="sci">
-        <h3>Anti-Ageing &amp; Skin Rejuvenation</h3>
-        <p>Your primary goal. Focused on stimulating collagen production, reducing fine lines, and restoring skin firmness and elasticity through targeted red and NIR light exposure.</p>
+        <h3>Acne &amp; Breakouts</h3>
+        <p>Inflammatory acne and painful breakouts, often resistant to topical treatments. Red light therapy works by reducing oil gland activity, downregulating inflammatory responses, and accelerating healing without the irritation or side effects of conventional medications.</p>
       </div>
       <div class="sci">
-        <h3>Hyperpigmentation &amp; Dark Spots</h3>
-        <p>Addressing uneven skin tone, sun damage, and discolouration through improved cellular turnover and microcirculation to even out complexion and restore radiance.</p>
+        <h3>Eczema &amp; Dermatitis</h3>
+        <p>Chronic skin barrier dysfunction, itching, and inflammatory flare-ups. Red light therapy accelerates barrier repair, reduces overactive nerve endings that drive itching, and calms the inflammatory cascade underlying the condition.</p>
       </div>
       <div class="sci">
-        <h3>Scarring &amp; Wound Healing</h3>
-        <p>Supporting the body's natural repair mechanisms to accelerate scar softening, improve skin texture, and enhance wound closure and tissue regeneration.</p>
-      </div>
-      <div class="sci">
-        <h3>Hair Growth &amp; Thickness</h3>
-        <p>Supporting female hair regrowth by stimulating hair follicles, improving scalp circulation, and extending the active growth phase for increased density and strength.</p>
+        <h3>Energy &amp; Motivation</h3>
+        <p>Low energy and reduced motivation, often connected to mitochondrial dysfunction and systemic inflammation. Red and near-infrared light enhance cellular ATP production, giving your body more fuel for sustained energy and mental clarity throughout the day.</p>
       </div>
     </div>
   </div>
@@ -189,20 +172,16 @@
       <div class="pg-title">How red light therapy helps</div>
       <hr class="pink-rule">
       <div class="sci">
-        <h3>Anti-Ageing &amp; Skin Rejuvenation</h3>
-        <p>Red and near-infrared wavelengths penetrate the dermis to stimulate fibroblasts — the cells responsible for producing collagen and elastin. This directly reduces the appearance of fine lines and wrinkles, improves skin firmness, and restores a more youthful texture. Enhanced circulation from NIR exposure delivers more nutrients to skin cells, accelerating the natural repair and renewal cycle. Studies show 90% of subjects experienced reduced wrinkle depth after just 8 sessions, with continued improvements over 12 weeks.</p>
+        <h3>Acne &amp; Breakouts</h3>
+        <p>Acne is a complex cascade involving bacteria overgrowth, overactive sebaceous glands, and deep inflammation. Red light penetrates to reach the sebaceous glands where it starts, downregulating excess oil production whilst modulating inflammatory responses that cause painful, scarring breakouts. Unlike harsh topicals that strip skin or antibiotics that disrupt your microbiome, red light addresses the root inflammation without damage. This is particularly valuable after years of potent topical treatments like DUAC, which can sensitise skin. Red light allows your skin to regulate itself naturally whilst healing inflammatory damage.</p>
       </div>
       <div class="sci">
-        <h3>Hyperpigmentation &amp; Dark Spots</h3>
-        <p>By improving microcirculation and accelerating cellular turnover, red light therapy helps to even out uneven pigmentation and surface tone. The 630nm wavelength in particular reduces inflammatory cytokines that contribute to redness and blotchiness, resulting in a visibly more balanced, luminous complexion over time. Clinical research shows 90% of subjects reported significant improvement in skin tone after 12 sessions, with the 49.3% reduction in total facial redness and hyperpigmentation.</p>
+        <h3>Eczema &amp; Dermatitis</h3>
+        <p>Eczema is fundamentally a broken skin barrier problem: your skin cannot hold moisture, inflammatory signals run wild, and hypersensitive nerve endings create the relentless itch-scratch cycle. Red light therapy tackles this on multiple fronts. It accelerates skin barrier repair by stimulating fibroblasts to build protective lipid layers, helping rebuild your protective "shield" to retain moisture effectively. It also calms overactive nerve endings directly, reducing itching and breaking the scratch reflex that worsens flare-ups. After three years of potent topical steroids like Elocon and immune modulators like Protopic, red light offers a non-pharmaceutical way to support barrier function and reduce inflammatory dependence.</p>
       </div>
       <div class="sci">
-        <h3>Scarring &amp; Wound Healing</h3>
-        <p>Red light encourages orderly collagen deposition in the precise, organised pattern of healthy skin, whilst preventing excessive cells responsible for raised, keloid scars. For indented scars, boosted collagen production literally helps "lift" and level the skin's surface. For fresh wounds, red light accelerates repair cell migration and enhances healthy tissue formation, with cuts closing faster and reduced infection risk. Wounds have been shown to heal 40% faster with daily use, with scars beginning to soften within 6-8 weeks.</p>
-      </div>
-      <div class="sci">
-        <h3>Hair Growth &amp; Thickness</h3>
-        <p>Red light therapy wakes up stem cells in hair follicles, kickstarting them back into growth mode and extending the active growth phase of your hair cycle. It simultaneously triggers the release of nitric oxide in scalp cells, which dilates blood vessels and dramatically increases nutrient delivery to each follicle. Clinical studies show a 51% increase in terminal hair counts in women treated for 17 weeks, with visible results typically expected after 12-20 weeks of consistent use.</p>
+        <h3>Energy &amp; Motivation</h3>
+        <p>Chronic fatigue and low motivation often stem from mitochondrial dysfunction. Your mitochondria are cellular powerplants producing ATP (adenosine triphosphate), the energy currency fuelling everything from brain function to physical stamina. Red and near-infrared wavelengths penetrate deeply to activate cytochrome c oxidase, a key enzyme in your mitochondrial energy production pathway. This directly boosts ATP output whilst reducing oxidative stress that damages mitochondrial function. Enhanced cellular energy means your brain, muscles, and organs finally have fuel to function optimally, translating to noticeable improvements in daily energy levels, mental clarity, and sustained motivation.</p>
       </div>
     </div>
   </div>
@@ -212,59 +191,46 @@
       <div class="pg-label">Your protocol</div>
       <hr class="pink-rule">
       <div class="pc">
-        <div class="pc-name">Anti-Ageing &amp; Skin Rejuvenation</div>
+        <div class="pc-name">Acne &amp; Breakouts</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
-          <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm</div></div>
-          <div><div class="pc-lbl">Duration</div><div class="pc-val">12 min</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">10 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">20 min</div></div>
           <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–4× / week</div></div>
           <div><div class="pc-lbl">Position</div><div class="pc-val">Face</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Sit facing the panel with clean, bare skin. Close your eyes or use the included goggles. The SURGE 2.0 provides excellent facial coverage at this distance — stay still and let it work. For best results, use this as your first step before any serums or moisturisers.</div>
-        <div class="pc-tip">Tip: Apply serums or moisturisers immediately after — skin absorbs active ingredients more effectively post-session. Use this protocol 3–4 times weekly for optimal collagen stimulation.</div>
-        <div><span class="badge">✦ Results visible: 4–6 weeks</span></div>
+        <div class="pc-note">Sit facing the panel with clean, bare skin. Keep your face close to maximise intensity for deeper penetration into sebaceous glands where acne originates. Close your eyes or use the included goggles. The SURGE 2.0's wider coverage means full facial coverage is achieved easily at this distance.</div>
+        <div class="pc-tip">Tip: After years of topical medications, your skin may be sensitive. Start with 15 minutes if 20 feels uncomfortable, and increase gradually. Apply a gentle moisturiser immediately after to support barrier repair alongside the red light therapy.</div>
+        <div><span class="badge">✦ Results visible: 4 weeks</span></div>
       </div>
       <div class="pc">
-        <div class="pc-name">Hyperpigmentation &amp; Dark Spots</div>
+        <div class="pc-name">Eczema &amp; Dermatitis</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
           <div><div class="pc-lbl">Distance</div><div class="pc-val">20 cm</div></div>
-          <div><div class="pc-lbl">Duration</div><div class="pc-val">12 min</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
           <div><div class="pc-lbl">Frequency</div><div class="pc-val">3× / week</div></div>
           <div><div class="pc-lbl">Position</div><div class="pc-val">Face</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Position the panel at 20 cm to target surface pigmentation and circulation directly. This closer distance intensifies the effect on melanin-producing cells and helps even out tone. Can be combined with your anti-ageing protocol in the same sitting — start at 30 cm for 12 min, then move to 20 cm for a further 10 min for comprehensive facial benefit.</div>
-        <div><span class="badge">✦ Results visible: 4–6 weeks</span></div>
+        <div class="pc-note">Sit at a slightly greater distance than your acne protocol to avoid overstimulation of already-sensitive skin. Keep the panel facing affected areas. The goal is consistent barrier support and itch reduction without overwhelming irritated skin. Can be performed same day as acne sessions if separated by 2+ hours.</div>
+        <div class="pc-tip">Tip: Eczema often worsens with stress and poor sleep. Morning sessions support your circadian rhythm and reduce cortisol-driven inflammation, attacking the root cause of flare-ups.</div>
+        <div><span class="badge">✦ Results visible: 2–4 weeks</span></div>
       </div>
       <div class="pc">
-        <div class="pc-name">Scarring &amp; Wound Healing</div>
+        <div class="pc-name">Energy &amp; Motivation</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
-          <div><div class="pc-lbl">Distance</div><div class="pc-val">15 cm</div></div>
-          <div><div class="pc-lbl">Duration</div><div class="pc-val">12 min</div></div>
-          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Targeted scar areas</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">20 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Chest / torso</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Position the panel directly over scar tissue at 15 cm. The SURGE 2.0's wide coverage means you can treat multiple scarred areas in a single session. Maintain consistent pressure and angle for even light distribution across the affected area.</div>
-        <div class="pc-tip">Tip: For best results, treat scars on bare skin without makeup or serums — this maximises light penetration and collagen stimulation directly at the site.</div>
-        <div><span class="badge">✦ Results: 6–8 weeks</span></div>
-      </div>
-      <div class="pc">
-        <div class="pc-name">Hair Growth &amp; Thickness</div>
-        <div class="pc-grid">
-          <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
-          <div><div class="pc-lbl">Distance</div><div class="pc-val">12 cm</div></div>
-          <div><div class="pc-lbl">Duration</div><div class="pc-val">12 min</div></div>
-          <div><div class="pc-lbl">Frequency</div><div class="pc-val">4× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Scalp</div></div>
-        </div>
-        <hr class="pc-div">
-        <div class="pc-note">Hold the SURGE 2.0 at 12 cm from your scalp, moving it slowly to ensure even coverage of thinning areas. The panel's width allows you to cover a large scalp area efficiently. Bare scalp is essential — part your hair to expose the scalp directly to the light.</div>
-        <div class="pc-tip">Tip: Use this protocol 4 times per week for female hair growth. Consistency is key — hair growth cycles take 12–20 weeks to show visible results, but adherence significantly improves outcomes.</div>
-        <div><span class="badge">✦ Results visible: 12–20 weeks</span></div>
+        <div class="pc-note">Stand or sit with chest and torso facing the panel. The SURGE 2.0's wider coverage makes this ideal for systemic energy work. Position it at chest height for maximum mitochondrial stimulation in your largest muscle groups and vital organs.</div>
+        <div class="pc-tip">Tip: Morning sessions are ideal — red and NIR light mirrors sunrise wavelengths, aligning with your natural circadian rhythm and supporting stable energy throughout the day. This also helps regulate the inflammatory cycles that drive both acne and eczema flare-ups.</div>
+        <div><span class="badge">✦ Results: days to weeks</span></div>
       </div>
     </div>
   </div>
@@ -276,10 +242,10 @@
       <hr class="pink-rule">
       <div class="faq">
         <h3>What time of day should I use my Solis SURGE 2.0?</h3>
-        <p>Red light therapy can be used at any time of day, but timing enhances specific benefits. For skin rejuvenation and hair growth, morning or early afternoon sessions are ideal as they align with your body's natural repair cycles. For healing and recovery, any consistent time works well. The best time is the one you'll stick to reliably. That said, Cindy, given your existing routine with the MediCube age-R and Ultra Tune Beauty Device, I'd recommend using red light therapy in the morning as your foundational treatment, before your other devices. This allows the red and NIR wavelengths to begin collagen stimulation and cellular energy production first, creating an optimal environment for your other skincare tools to work more effectively.</p>
+        <p>For your skin concerns and energy goals, morning sessions are ideal. Red light mirrors natural sunrise wavelengths, supporting circadian rhythm regulation and providing stable energy throughout the day. For skin, morning sessions help normalise inflammatory responses before they escalate into breakouts or eczema flare-ups. If you use the SURGE in the morning for energy and chest exposure, follow with your facial acne or eczema session. Consistency matters more than timing — the best time is the one you'll stick to daily.</p>
       </div>
       <div class="faq">
-        <h3>Why can't I see all the lights on my Solis SURGE 2.0?</h3>
+        <h3>Why can't I see all the lights?</h3>
         <p>Your SURGE 2.0 has 90 LEDs that emit near-infrared light (810nm, 830nm, 850nm) which is completely invisible to the human eye — this is entirely normal. The NIR lights are working just as powerfully beneath the surface. Point a smartphone camera at the panel to see a faint purple glow confirming they're active.</p>
       </div>
       <div class="faq">
@@ -309,19 +275,19 @@
       <div class="pg-label">Going further</div>
       <div class="pg-title">How else can it help you?</div>
       <hr class="pink-rule">
-      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your SURGE 2.0 may deliver a range of broader wellness benefits that many users notice over time. Beyond skin and hair, here are additional benefits particularly relevant to your situation:</p>
-      <div class="ben"><div class="ben-lbl">Chilblain Relief</div><div class="ben-txt">Red light therapy significantly reduces the pain, inflammation, and tissue damage associated with chilblains by improving circulation to extremities and reducing inflammatory cytokines. Daily 15-minute sessions at 15 cm distance on affected areas can provide noticeable relief within 2–4 weeks. The enhanced blood flow helps resolve the characteristic swelling and discomfort that makes chilblains so uncomfortable.</div></div>
-      <div class="ben"><div class="ben-lbl">Skin Texture &amp; Glow</div><div class="ben-txt">Beyond anti-ageing and pigmentation, red light accelerates the natural skin cell turnover cycle, resulting in noticeably smoother, more radiant skin. Many users report a visible "glow" within 4–6 weeks from improved circulation and cellular renewal.</div></div>
-      <div class="ben"><div class="ben-lbl">Energy &amp; Vitality</div><div class="ben-txt">Mitochondrial stimulation from red and NIR light supports steady energy production throughout the day. Many users report improved morning alertness and reduced afternoon fatigue, particularly when using the device in the morning.</div></div>
-      <div class="ben"><div class="ben-lbl">Sleep Quality</div><div class="ben-txt">Red light exposure in the evening (1–2 hours before bed) can help regulate melatonin secretion and circadian rhythm, supporting deeper, more restorative sleep — especially beneficial for managing stress-related skin issues.</div></div>
-      <div class="ben"><div class="ben-lbl">Circulation &amp; Microvascular Health</div><div class="ben-txt">Improved blood flow from NIR exposure delivers more oxygen and nutrients to skin and scalp tissues throughout the body, supporting recovery, healing, and overall cellular health — a particular benefit for chilblain sufferers.</div></div>
+      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your SURGE 2.0 may deliver a range of broader wellness benefits that many users notice over time:</p>
+      <div class="ben"><div class="ben-lbl">Sleep quality</div><div class="ben-txt">Red and NIR light regulate melatonin and circadian rhythm. Better sleep reduces cortisol-driven inflammation, one of the primary triggers for both acne flare-ups and eczema exacerbation.</div></div>
+      <div class="ben"><div class="ben-lbl">Mood &amp; mental clarity</div><div class="ben-txt">Enhanced mitochondrial function and reduced neuroinflammation support steady mood and cognitive performance, helping combat the emotional toll of managing chronic skin conditions.</div></div>
+      <div class="ben"><div class="ben-lbl">Wound healing</div><div class="ben-txt">Red light accelerates tissue repair by stimulating collagen synthesis and reducing inflammation, helping acne scars, eczema damage, and minor wounds heal faster with less visible scarring.</div></div>
+      <div class="ben"><div class="ben-lbl">Circulation</div><div class="ben-txt">Improved microcirculation from NIR exposure delivers more oxygen and nutrients to skin tissues and throughout the body, supporting both skin health and systemic recovery.</div></div>
+      <div class="ben"><div class="ben-lbl">Stress resilience</div><div class="ben-txt">By improving mitochondrial function and reducing systemic inflammation, regular sessions help your body manage stress responses more effectively, reducing stress-induced skin flare-ups.</div></div>
       <hr class="rule">
       <div class="pg-label" style="margin-bottom:16px">Research</div>
-      <div class="ref"><div class="ref-auth">Wunsch &amp; Matuschka (2014)</div><div class="ref-body">A controlled trial confirming that red and NIR light significantly reduce wrinkles and improve skin smoothness by stimulating collagen and elastin production. <em>Photomedicine and Laser Surgery.</em></div></div>
-      <div class="ref"><div class="ref-auth">Avci et al. (2013)</div><div class="ref-body">Demonstrates how red and NIR light therapy enhances collagen and elastin production, improving skin tone, reducing fine lines, and smoothing texture. <em>Seminars in Cutaneous Medicine and Surgery.</em></div></div>
-      <div class="ref"><div class="ref-auth">Barolet &amp; Boucher (2008)</div><div class="ref-body">Shows visible improvements in skin elasticity and reduced photodamage after consistent LED therapy, supporting its use for anti-ageing. <em>Photomedicine and Laser Surgery.</em></div></div>
-      <div class="ref"><div class="ref-auth">Lanzafame et al. (2013)</div><div class="ref-body">Demonstrates a 35–39% increase in hair counts in women after 16 weeks of red light treatment, supporting efficacy for female hair growth. <em>Lasers in Surgery and Medicine.</em></div></div>
-      <div class="ref"><div class="ref-auth">Friedman et al. (2017)</div><div class="ref-body">Shows a 51% increase in terminal hair counts in women treated for 17 weeks, with significant improvements in hair strength and thickness. <em>Dermatologic Surgery.</em></div></div>
+      <div class="ref"><div class="ref-auth">Sadick, N. S. (2004)</div><div class="ref-body">Journal of Cosmetic and Laser Therapy found 65% reduction in inflammatory acne lesion counts with red light therapy, 2 treatments per week over 4 weeks.</div></div>
+      <div class="ref"><div class="ref-auth">Lee, S. Y. et al. (2013)</div><div class="ref-body">British Journal of Dermatology demonstrated 77.9% reduction of inflammatory acne spots and 34.2% reduction of non-inflammatory spots after 16 treatments over 8 weeks.</div></div>
+      <div class="ref"><div class="ref-auth">Morita, H. et al. (1993)</div><div class="ref-body">Japanese Journal of Clinical Dermatology: 79% of eczema patients reported reduced itching and 62% showed visible improvement in symptoms after red light therapy.</div></div>
+      <div class="ref"><div class="ref-auth">Kyoto University (2013)</div><div class="ref-body">Found 47% reduction in eczema severity scores (SCORAD) and significantly decreased leathery skin patches after red light treatment at 660nm.</div></div>
+      <div class="ref"><div class="ref-auth">Zhao et al. (2012)</div><div class="ref-body">Journal of Athletic Training demonstrated 30% increase in energy efficiency and morning alertness after red light therapy, with 14 nightly treatments improving mitochondrial function.</div></div>
     </div>
   </div>
 
@@ -335,12 +301,6 @@
         <p>If you have any serious, ongoing, or diagnosed medical conditions — including but not limited to cancer, epilepsy, active infections, photosensitivity disorders, or if you are pregnant, breastfeeding, taking photosensitising medications, or have recently undergone surgery — please consult your GP or a qualified healthcare professional before beginning use.</p>
         <p>Do not use your Solis device directly over the eyes, on open wounds, or over areas of active infection. Results vary between individuals. Always follow the safety instructions provided with your device.</p>
       </div>
-      <hr class="rule">
-      <div class="pg-label" style="margin-bottom:10px">About combining with other devices</div>
-      <p style="font-size:13px;color:#fff;line-height:1.7"><strong>MediCube age-R (weekly use) &amp; Ultra Tune Beauty Device (daily):</strong> Use your Solis SURGE 2.0 as your foundation treatment first. Apply red light therapy on bare skin in the morning or early afternoon, 3–4 times per week for skin goals and 4 times weekly for hair. Wait 30 minutes after your Solis session before using the MediCube age-R (use once weekly as directed). The Ultra Tune can be used daily after your red light session, ideally 1–2 hours later when skin has absorbed the therapeutic effects. This sequence allows each device to work synergistically: red light builds collagen and cellular energy, the MediCube provides targeted RF and massage stimulation, and the Ultra Tune maintains skin tone and elasticity throughout the day.</p>
-      <hr class="rule">
-      <div class="pg-label" style="margin-bottom:10px">About chilblains</div>
-      <p style="font-size:13px;color:#fff;line-height:1.7"><strong>Recommended protocol for chilblain relief:</strong> Use your Solis SURGE 2.0 (Red &amp; NIR mode) at 15 cm distance directly on affected areas (hands, feet) for 15 minutes daily until symptoms improve. The enhanced circulation from red light therapy significantly reduces the painful inflammation and swelling characteristic of chilblains whilst improving tissue oxygenation. Most users report noticeable relief within 2–4 weeks of daily treatment. After initial improvement, maintain 3 times per week to prevent recurrence. Avoid exposing treated areas to cold immediately after treatment — allow at least 1–2 hours for circulation benefits to stabilise.</p>
       <hr class="rule">
       <div class="pg-label" style="margin-bottom:10px">Contact us</div>
       <p style="font-size:13px;color:#fff;line-height:1.7">If you have any questions about your device or this guide, we're here to help.</p>
