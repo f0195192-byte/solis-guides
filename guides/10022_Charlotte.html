@@ -1,8 +1,10 @@
+<!DOCTYPE html>
 <html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
 @font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
-@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
+@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-bold.woff2') format('woff2')}
 @font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:italic;src:url('/assets/oakes-regular-italic.woff2') format('woff2')}
+
 
 *{box-sizing:border-box;margin:0;padding:0}
 .g{font-family:'Oakes Grotesk',sans-serif;background:#0d0d0d;color:#fff;max-width:680px;margin:0 auto;overflow:hidden}
@@ -16,6 +18,7 @@
 .slide.on{display:block}
 @keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 
+/* COVER — solid black */
 .cover{background:#0d0d0d;padding:48px 36px 48px;min-height:520px;border-bottom:1px solid #1e1e1e}
 .cover-logo{margin-bottom:52px}
 .cover-eyebrow{font-size:14px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:22px}
@@ -28,23 +31,29 @@
 .chk-dot{width:22px;height:22px;border-radius:50%;background:#e8407a;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .chk-dot svg{width:11px;height:11px}
 
+/* INNER PAGES */
 .pg{background:#0d0d0d;padding:32px 36px 40px}
 .pg-label{font-size:9px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#e8407a;margin-bottom:8px}
 .pg-title{font-family:'Oakes Grotesk',sans-serif;font-size:30px;line-height:1.1;color:#fff;margin-bottom:12px}
 .pink-rule{border:none;border-top:1px solid #e8407a;margin:0 0 22px}
 .rule{border:none;border-top:1px solid #1e1e1e;margin:22px 0}
 
+/* SPEC TABLE */
 .specs{width:100%;border-collapse:collapse;margin-bottom:22px}
 .specs tr:nth-child(odd) td{background:#141414}
 .specs td{padding:11px 12px;font-size:13px;border-bottom:1px solid #1e1e1e;color:#fff}
 .specs td:first-child{font-weight:600;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#fff;width:36%}
 .specs td:last-child{color:#fff}
 
+/* GOALS BOX */
+
+/* SCIENCE */
 .sci{margin-bottom:22px;padding-bottom:22px;border-bottom:1px solid #1e1e1e}
 .sci:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
 .sci h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .sci p{font-size:13px;line-height:1.7;color:#fff}
 
+/* PROTOCOL CARDS */
 .pc{background:#111;border:1px solid #222;border-radius:12px;padding:20px 20px 16px;margin-bottom:14px;position:relative;overflow:hidden}
 .pc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:#e8407a;border-radius:0}
 .pc-name{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#e8407a;margin-bottom:14px}
@@ -56,24 +65,29 @@
 .pc-tip{font-size:12px;color:#e8407a;font-weight:500;margin-top:8px}
 .badge{display:inline-block;background:#1a0810;border:1px solid #3d1022;border-radius:20px;font-size:10px;font-weight:500;color:#e8407a;padding:4px 12px;margin-top:10px}
 
+/* FAQS */
 .faq{margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #1e1e1e}
 .faq:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
 .faq h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .faq p{font-size:13px;line-height:1.7;color:#fff}
 
+/* BENEFITS */
 .ben{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start}
 .ben-lbl{font-size:13px;font-weight:600;color:#e8407a;min-width:126px;padding-top:2px}
 .ben-txt{font-size:13px;line-height:1.7;color:#fff;flex:1}
 
+/* REFS */
 .ref{margin-bottom:14px;padding-left:16px;position:relative}
 .ref::before{content:'•';position:absolute;left:0;top:1px;color:#e8407a;font-size:14px}
 .ref-auth{font-size:13px;font-weight:600;color:#fff}
 .ref-body{font-size:13px;line-height:1.7;color:#fff}
 
+/* DISCLAIMER */
 .disc-box{background:#111;border:1px solid #1e1e1e;border-radius:10px;padding:18px 20px;margin-bottom:24px}
 .disc-box p{font-size:13px;line-height:1.7;color:#fff;margin-bottom:14px}
 .disc-box p:last-child{margin-bottom:0}
 
+/* CLOSING */
 .closing{border-radius:12px;padding:36px 28px;text-align:center;background:linear-gradient(135deg,#8eb4e3,#9b4fbe,#cc3399,#f0508c,#f05a5a)}
 .c-wm{font-size:20px;font-weight:500;letter-spacing:.14em;color:#fff;display:block;margin-bottom:20px}
 .cpill{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:7px 16px;font-size:12px;color:#fff;margin:4px}
@@ -152,23 +166,31 @@
       <hr class="pink-rule">
       <div class="sci">
         <h3>Perimenopause Symptoms &amp; Hormonal Balance</h3>
-        <p>Your primary concern. Managing hot flushes, mood swings, sleep disruption, and brain fog associated with fluctuating oestrogen during the perimenopause transition. Supporting hormone-regulating systems naturally.</p>
+        <p>Managing fluctuating oestrogen levels, hot flushes, night sweats, mood swings, and anxiety. Supporting your body's smooth transition through this hormonal shift.</p>
       </div>
       <div class="sci">
         <h3>Endometriosis &amp; Pelvic Pain</h3>
-        <p>Chronic pelvic inflammation and pain from endometrial tissue growth. Managing inflammatory response and supporting pain relief without pharmaceutical intervention.</p>
+        <p>Reducing chronic pelvic inflammation and pain from endometrial tissue growth, with focus on improving quality of life and mobility.</p>
       </div>
       <div class="sci">
         <h3>Period Pain &amp; Cycle Regulation</h3>
-        <p>Short menstrual cycles with high pain intensity, particularly around ovulation. Working to regulate hormonal timing and reduce pain severity through improved pelvic circulation and reduced inflammatory markers.</p>
+        <p>Alleviating menstrual cramping and supporting hormonal consistency for more predictable, comfortable cycles.</p>
       </div>
       <div class="sci">
-        <h3>Neck &amp; Shoulder Pain (Facet Joint Injury with Nerve Involvement)</h3>
-        <p>Chronic pain from 18-month-old facet joint injury affecting nerves. Addressing deep tissue inflammation and supporting nerve regeneration and repair.</p>
+        <h3>Anti-Ageing &amp; Fine Lines</h3>
+        <p>Stimulating collagen and elastin production to restore skin firmness, reduce fine lines, and maintain youthful skin texture.</p>
       </div>
       <div class="sci">
-        <h3>Post-COVID Inflammatory Symptoms &amp; Mitochondrial Support</h3>
-        <p>Persistent inflammatory responses, brain fog, hair thinning, and low ferritin suggesting mitochondrial dysfunction from long-term viral effects. Supporting cellular energy production and reducing systemic inflammation.</p>
+        <h3>Acne &amp; Breakouts</h3>
+        <p>Calming skin inflammation, regulating sebaceous glands, and supporting faster healing of breakouts without dryness or irritation.</p>
+      </div>
+      <div class="sci">
+        <h3>Hyperpigmentation &amp; Dark Spots</h3>
+        <p>Evening skin tone, accelerating cellular turnover, and reducing sun damage and melanin imbalance for a clearer, more radiant complexion.</p>
+      </div>
+      <div class="sci">
+        <h3>Post-COVID Inflammation &amp; Fatigue</h3>
+        <p>Restoring mitochondrial function and reducing systemic inflammation to combat energy depletion and support recovery.</p>
       </div>
     </div>
   </div>
@@ -180,23 +202,31 @@
       <hr class="pink-rule">
       <div class="sci">
         <h3>Perimenopause Symptoms &amp; Hormonal Balance</h3>
-        <p>Perimenopause involves dysregulation of your hypothalamus — the brain region controlling temperature and hormone balance. Red and near-infrared light enhances mitochondrial function in neurons that regulate thermoregulation and hormone production, helping your brain adapt to declining oestrogen more smoothly. Enhanced ATP production supports beta-endorphin release (natural mood-lifters) whilst NIR penetration modulates your autonomic nervous system, reducing the exaggerated stress responses that amplify hot flushes. Studies show significant reductions in vasomotor symptoms and improved mood stability within 2-6 weeks.</p>
+        <p>Red and NIR light stimulate the hypothalamus and pituitary gland, the master regulators of your hormonal cascade. By enhancing mitochondrial function in these critical regions, red light therapy helps your endocrine system adapt more smoothly to declining oestrogen. It also stimulates beta-endorphin release—your body's natural mood-lifters—whilst modulating autonomic nervous system function. This reduces the vasomotor instability causing hot flushes and night sweats, stabilises mood swings, and helps your brain's regulatory centres manage this transition more gracefully. Enhanced blood flow to reproductive organs supports optimal hormonal production.</p>
       </div>
       <div class="sci">
         <h3>Endometriosis &amp; Pelvic Pain</h3>
-        <p>Endometriosis creates chronic pelvic inflammation with elevated inflammatory cytokines like IL-6 and TNF-alpha. Near-infrared wavelengths penetrate deep into pelvic tissue to reach inflammatory sites directly. Red light therapy reduces these pro-inflammatory markers whilst stimulating blood flow to support tissue healing. It modulates immune responses that attack healthy endometrial tissue, essentially recalibrating your immune system's response. Clinical trials show 50%+ pain reduction and significant improvements in quality of life after consistent treatment.</p>
+        <p>Near-infrared light penetrates deep into pelvic tissue where endometrial lesions cause inflammation. It directly reduces pro-inflammatory cytokines like IL-6 and TNF-alpha that drive pain whilst modulating immune responses that perpetuate the inflammatory cascade. Enhanced mitochondrial function in tissue macrophages supports appropriate immune regulation without suppressing normal defence. The result is genuine inflammation reduction rather than symptom masking, often providing relief where conventional treatments have limited effect.</p>
       </div>
       <div class="sci">
         <h3>Period Pain &amp; Cycle Regulation</h3>
-        <p>Your short cycles and high ovulation pain reflect both hormonal dysregulation and excessive inflammatory response. Red light therapy works through multiple mechanisms: it improves blood flow to reproductive organs, delivering more oxygen and nutrients needed for proper hormonal synthesis; it reduces inflammatory cytokines driving pain; and it helps regulate circadian rhythms that control reproductive hormone timing. Studies demonstrate 83% reduction in menstrual pain intensity after pre-menstrual treatment cycles, with improved cycle regularity following 4-6 weeks of consistent use.</p>
+        <p>Red light modulates prostaglandin production—the inflammatory compounds causing menstrual cramping—whilst improving blood flow to uterine tissue. By enhancing mitochondrial function in hormone-producing cells, it helps stabilise the delicate hormonal timing mechanisms that regulate your cycle. Enhanced energy production in reproductive organs supports more efficient hormone synthesis, often resulting in more consistent cycles with reduced pain intensity.</p>
       </div>
       <div class="sci">
-        <h3>Neck &amp; Shoulder Pain (Facet Joint Injury with Nerve Involvement)</h3>
-        <p>Your facet joint injury involves both tissue inflammation and nerve damage from 18 months of chronic irritation. Near-infrared wavelengths penetrate deep into joint capsules and nerve tissue. They reduce inflammatory markers perpetuating pain whilst stimulating nerve axon regeneration, the cellular mechanism underlying nerve repair. Enhanced blood flow delivers oxygen and nutrients to both injured joint tissue and damaged nerve fibres. For neuropathic pain specifically, NIR stimulates nitric oxide production, dilating tiny blood vessels feeding nerves and providing the circulation needed for healing. Clinical evidence shows 40% improvement in neuropathic symptoms and significant pain reduction after 2-6 weeks.</p>
+        <h3>Anti-Ageing &amp; Fine Lines</h3>
+        <p>Red and near-infrared wavelengths penetrate the dermis to directly stimulate fibroblasts—the collagen and elastin-producing cells. By flooding these cells with ATP energy, red light supercharges their production capacity, visibly reducing wrinkle depth and restoring skin firmness. Enhanced circulation delivers more nutrients to skin cells whilst accelerating the renewal cycle, restoring youthful texture and tone.</p>
       </div>
       <div class="sci">
-        <h3>Post-COVID Inflammatory Symptoms &amp; Mitochondrial Support</h3>
-        <p>Long COVID represents persistent mitochondrial dysfunction. Your low ferritin and brain fog indicate your cells lack adequate ATP for basic functions. Red and NIR light directly activates cytochrome c oxidase in your mitochondrial respiratory chain, dramatically boosting ATP production. This enhanced cellular energy supports your body's inflammatory clearance mechanisms — cells have the fuel needed to remove inflammatory debris and regulate immune responses. Improved mitochondrial output also reduces oxidative stress driving inflammation and explaining your hair thinning. Studies show 30% improvements in energy and cognitive function within weeks, with systemic inflammatory markers dropping by up to 30% after single sessions.</p>
+        <h3>Acne &amp; Breakouts</h3>
+        <p>Red light penetrates to sebaceous glands where it downregulates excess oil production whilst calming inflammatory responses. It reduces the pro-inflammatory cytokines that drive painful, scarring breakouts without the dryness or irritation of harsh topicals. Your skin's inflammatory threshold increases, allowing it to regulate itself properly and heal faster between breakouts.</p>
+      </div>
+      <div class="sci">
+        <h3>Hyperpigmentation &amp; Dark Spots</h3>
+        <p>Red light accelerates cellular turnover at the skin's surface whilst dramatically improving microcirculation. Enhanced blood flow delivers oxygen and nutrients needed for rapid cell renewal, so old, pigmented cells are cleared away quickly and replaced by fresh, clear ones. The 630nm wavelength in particular reduces inflammatory cytokines contributing to uneven tone, resulting in a more balanced, luminous complexion over time.</p>
+      </div>
+      <div class="sci">
+        <h3>Post-COVID Inflammation &amp; Fatigue</h3>
+        <p>Long COVID means your mitochondria remain dysfunctional long after infection clears, creating crushing fatigue and persistent inflammation. Red and NIR light directly activates cytochrome c oxidase in your mitochondrial respiratory chain, restoring ATP production that viral damage disrupted. Simultaneously, it reduces systemic inflammatory cytokines driving ongoing symptoms. This "reboot" of your cellular powerplants helps your body finally access the energy it needs to function normally again, addressing both fatigue and inflammation at their source.</p>
       </div>
     </div>
   </div>
@@ -212,11 +242,11 @@
           <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">15 min</div></div>
           <div><div class="pc-lbl">Frequency</div><div class="pc-val">3× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Face &amp; forehead</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Face &amp; neck</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Morning sessions work best — red light mirrors sunrise wavelengths and helps regulate circadian rhythms that control hormone balance. Sit facing the panel with closed eyes or goggles. This targets the hypothalamus and brain regions regulating thermoregulation and mood.</div>
-        <div class="pc-tip">Tip: Morning sessions support beta-endorphin release and reduce afternoon vasomotor symptoms most effectively.</div>
+        <div class="pc-note">Position the SOLO 2.0 to cover your face and neck area where your hypothalamus and endocrine glands respond best. Close your eyes or use the included goggles. Consistency is key—your body's hormonal systems respond to regular input.</div>
+        <div class="pc-tip">Tip: Morning sessions support circadian alignment and are particularly effective for stabilising mood and hot flush frequency throughout the day.</div>
         <div><span class="badge">✦ Results visible: 2–6 weeks</span></div>
       </div>
       <div class="pc">
@@ -229,51 +259,77 @@
           <div><div class="pc-lbl">Position</div><div class="pc-val">Lower abdomen</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Position the SOLO 2.0 at lower abdomen height to deliver deep NIR penetration to pelvic tissue where inflammation originates. Closer distance maximises tissue penetration. Use consistently to reduce inflammatory cytokines and support immune modulation in reproductive tissue.</div>
-        <div class="pc-tip">Tip: Can combine with your Period Pain protocol — treat lower abdomen 2-3 times weekly consistently, plus intensify around your cycle.</div>
-        <div><span class="badge">✦ Results: 4–8 weeks</span></div>
+        <div class="pc-note">Position the panel directly on your lower abdomen, keeping it as close as comfortably possible to maximise NIR penetration to deep pelvic tissue where endometrial lesions cause inflammation. The closer distance targets deep tissue where the inflammation is rooted.</div>
+        <div class="pc-tip">Tip: Use when pain is most intense or as a maintenance routine 3–4 times weekly. Many users find pain relief within the first few sessions.</div>
+        <div><span class="badge">✦ Pain relief: within days to weeks</span></div>
       </div>
       <div class="pc">
         <div class="pc-name">Period Pain &amp; Cycle Regulation</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
-          <div><div class="pc-lbl">Distance</div><div class="pc-val">10 cm</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">15 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">15 min</div></div>
-          <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily 5 days pre-period</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily during cycle</div></div>
           <div><div class="pc-lbl">Position</div><div class="pc-val">Lower abdomen</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Start this intensive protocol 5 days before your expected period and continue daily through day 2 of menstruation. The focused pre-menstrual window maximises pain reduction and helps reset hormonal timing for cycle regulation. Direct the SOLO close to lower abdomen for deep pelvic penetration.</div>
-        <div class="pc-tip">Tip: Track your cycle to identify your 5-day window accurately. Over 2-3 cycles, you should notice both pain reduction and gradual cycle normalisation.</div>
-        <div><span class="badge">✦ Results: 4–6 weeks</span></div>
+        <div class="pc-note">Begin treatment at cycle onset and continue daily until flow ends. Position the panel on your lower abdomen to reduce uterine cramping and improve hormonal regulation throughout your cycle.</div>
+        <div class="pc-tip">Tip: For best results supporting cycle regulation, also use the perimenopause protocol 3× weekly between cycles. This consistent input helps stabilise hormonal timing.</div>
+        <div><span class="badge">✦ Pain reduction: within 1–2 cycles</span></div>
       </div>
       <div class="pc">
-        <div class="pc-name">Neck &amp; Shoulder Pain (Facet Joint &amp; Nerve)</div>
+        <div class="pc-name">Anti-Ageing &amp; Fine Lines</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3× / week</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Face</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Sit facing the panel with clean, bare skin. Close your eyes or use goggles. The SOLO 2.0 provides full facial coverage at this distance—stay still and let the collagen-stimulating red light work.</div>
+        <div class="pc-tip">Tip: Apply serums or moisturisers immediately after—skin absorbs active ingredients most effectively post-session when circulation is enhanced.</div>
+        <div><span class="badge">✦ Visible skin improvement: 4–6 weeks</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Acne &amp; Breakouts</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
           <div><div class="pc-lbl">Distance</div><div class="pc-val">10 cm</div></div>
-          <div><div class="pc-lbl">Duration</div><div class="pc-val">15 min</div></div>
-          <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Neck &amp; shoulders</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">20 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–4× / week</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Face</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Position the panel to cover your neck facet joints and shoulder area. Close distance ensures deep penetration to inflamed joint tissue and nerve fibres. Daily treatment supports consistent nerve regeneration and inflammatory reduction. For 18-month chronic pain, consistency matters most.</div>
-        <div class="pc-tip">Tip: Combine with gentle neck mobility work post-treatment — enhanced circulation means your muscles and tissues respond better to rehab. If heat aggravates symptoms, use the panel at a slightly greater distance (12-15cm) initially and adjust as tolerated.</div>
-        <div><span class="badge">✦ Results: 2–6 weeks</span></div>
+        <div class="pc-note">Position the panel closer to your face to target sebaceous glands and reduce inflammation in breakout-prone areas. Use on clean, bare skin. The closer distance delivers higher intensity to calm active inflammation.</div>
+        <div><span class="badge">✦ Clearer skin: 4 weeks</span></div>
       </div>
       <div class="pc">
-        <div class="pc-name">Post-COVID Mitochondrial &amp; Systemic Inflammation</div>
+        <div class="pc-name">Hyperpigmentation &amp; Dark Spots</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">15 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">2–3× / week</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Face</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Use to accelerate cellular turnover and even skin tone. Can be combined with your anti-ageing protocol in a single session—start at 30 cm for 10 minutes, then move to 15 cm for 5–10 minutes to target pigmentation directly.</div>
+        <div><span class="badge">✦ More even tone: 4–6 weeks</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Post-COVID Inflammation &amp; Fatigue</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
           <div><div class="pc-lbl">Distance</div><div class="pc-val">20 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
           <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Chest / upper torso</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Chest / torso</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Morning chest/torso sessions directly support mitochondrial function throughout your body. This addresses the root cause of your post-COVID symptoms — cellular energy deficiency. Daily consistency is crucial for recovering mitochondrial function damaged by long-term viral effects. Position at chest height for systemic ATP production boost.</div>
-        <div class="pc-tip">Tip: This addresses your low ferritin and brain fog by supporting your body's ability to process and utilise nutrients. Combined with your gluten-free diet and liver support, this creates a comprehensive mitochondrial recovery approach. You should notice energy improvements within days to weeks.</div>
-        <div><span class="badge">✦ Results: days to weeks</span></div>
+        <div class="pc-note">Stand or sit with chest and torso facing the panel. This position targets your largest metabolic tissue for systemic mitochondrial "reboot." The SOLO 2.0 covers a focused area, so position at chest height for a full systemic energy effect.</div>
+        <div class="pc-tip">Tip: Morning sessions are ideal—they mirror natural sunrise and help reset your circadian rhythm, supporting sleep and energy regulation.</div>
+        <div><span class="badge">✦ Energy improvement: days to weeks</span></div>
       </div>
     </div>
   </div>
@@ -285,30 +341,30 @@
       <hr class="pink-rule">
       <div class="faq">
         <h3>What time of day should I use my Solis SOLO 2.0?</h3>
-        <p>For your specific goals, timing matters. Morning sessions (face/forehead for perimenopause and chest for mitochondrial support) are ideal — they mirror natural sunrise wavelengths and support circadian rhythm regulation that affects both hormonal balance and energy. This is particularly important given your post-COVID symptoms and perimenopause. For your neck pain, any time works, but morning or early afternoon gives tissue time to respond before activity. For period pain, use the 5-day pre-menstrual intensive cycle as described in your protocol. Aim for consistency — the best time is the one you'll stick to daily.</p>
+        <p>Red light therapy can be used at any time of day, but timing enhances specific benefits. For hormonal balance and perimenopause support, morning sessions mirror natural sunrise wavelengths and help stabilise your circadian rhythm—this supports better mood regulation and hot flush management throughout the day. For skin goals, any time works, though morning ensures fresh skin without makeup. For Post-COVID fatigue, morning sessions are ideal to energise your day. For pelvic pain, use when discomfort is highest or as a maintenance routine. Aim for consistency—the best time is the one you'll stick to.</p>
       </div>
       <div class="faq">
         <h3>Why can't I see all the lights?</h3>
-        <p>Your SOLO 2.0 has 30 NIR LEDs that emit near-infrared light (810nm, 830nm, 850nm) which is completely invisible to the human eye — this is entirely normal. The NIR lights are working powerfully beneath the surface, penetrating deep into tissue where your endometriosis, pelvic inflammation, and nerve damage are located. Point a smartphone camera at the panel to see a faint purple glow confirming they're active. These invisible wavelengths are doing the heavy lifting for your deeper tissues.</p>
+        <p>Your SOLO 2.0 has 30 LEDs that emit near-infrared light (810nm, 830nm, 850nm) which is completely invisible to the human eye—this is entirely normal. The NIR lights are working just as powerfully beneath the surface, penetrating deep to reach your pelvic organs, mitochondria, and deeper skin layers. Point a smartphone camera at the panel to see a faint purple glow confirming they're active.</p>
       </div>
       <div class="faq">
         <h3>Why are the distances and session times different for each benefit?</h3>
-        <p>Red light therapy works by delivering a specific dose of light energy to your tissue — and like any dose, getting it right depends on the target.</p>
-        <p style="margin-top:10px"><strong>Distance affects intensity.</strong> The further you are from the device, the more the light spreads and weakens. For deeper targets (joints, pelvic organs, nerve tissue), you generally want to be closer to maximise penetration. For surface-level concerns (face for mood/hormone regulation), a slightly greater distance can actually be more effective as it allows even coverage.</p>
+        <p>Red light therapy works by delivering a specific dose of light energy to your tissue—and like any dose, getting it right depends on the target.</p>
+        <p style="margin-top:10px"><strong>Distance affects intensity.</strong> The further you are from the device, the more the light spreads and weakens. For deeper targets (pelvic organs, inflammation), you generally want to be closer to maximise penetration. For surface-level concerns (skin, tone), a slightly greater distance can be more effective as it allows even coverage without oversaturation.</p>
         <p style="margin-top:8px"><strong>Time compensates for intensity.</strong> If you're further away and receiving less power per square centimetre, you need longer to accumulate the same therapeutic dose. Closer sessions can often be shorter for the same effect.</p>
-        <p style="margin-top:8px"><strong>There's also a "Goldilocks" principle at play</strong> — red light therapy follows a biphasic dose response, meaning too little has no effect, the right amount works, and too much can actually reduce results. Your endometriosis protocol needs deep penetration so it's closer and longer. Your perimenopause protocol targets your brain, so it's slightly further and also longer for optimal effect. Your neck nerve pain needs consistent daily treatment at close range for sustained nerve regeneration.</p>
-        <p style="margin-top:8px">Think of it less like "more is more" and more like a prescription — the goal is to hit the right energy target for that specific tissue and benefit, and distance and time are just the two dials you use to get there.</p>
+        <p style="margin-top:8px"><strong>There's also a "Goldilocks" principle at play</strong>—red light therapy follows a biphasic dose response, meaning too little has no effect, the right amount works, and too much can actually reduce results. Different tissues and biological processes have different optimal dose windows, which is why a hormonal protocol looks different to a skin protocol or a fatigue protocol.</p>
+        <p style="margin-top:8px">Think of it less like "more is more" and more like a prescription—the goal is to hit the right energy target for that specific benefit, and distance and time are just the two dials you use to get there.</p>
       </div>
       <div class="faq">
         <h3>Should I use goggles with red light therapy?</h3>
-        <p>Goggles are not required — red and near-infrared (NIR) light are not harmful to the eyes when used appropriately. However, there are a few factors to consider:</p>
+        <p>Goggles are not required—red and near-infrared (NIR) light are not harmful to the eyes when used appropriately. However, there are a few factors to consider:</p>
         <p style="margin-top:10px"><strong>Brightness:</strong> The light can be quite intense, especially during facial treatments. If you find it uncomfortable, wearing protective goggles or closing your eyes can help.</p>
         <p style="margin-top:8px"><strong>Prolonged exposure:</strong> While occasional exposure is safe, avoid staring directly into the light diodes for extended periods.</p>
         <p style="margin-top:8px"><strong>Personal preference:</strong> If you're sensitive to light, using goggles can enhance comfort during your sessions.</p>
       </div>
       <div class="faq">
         <h3>Do I need to expose bare skin during treatment?</h3>
-        <p>Yes — for best results, red light therapy should be used on clean, bare skin. Clothing can block light penetration, so ensure the targeted areas are free from lotions, makeup, or sunscreen to allow maximum absorption. For your pelvic protocols, treat directly on bare skin at your lower abdomen. For your neck, wear your hair pulled back so the panel reaches skin directly. This is particularly important for your inflammatory conditions — maximum penetration means maximum therapeutic effect.</p>
+        <p>Yes—for best results, red light therapy should be used on clean, bare skin. Clothing can block light penetration, so ensure the targeted areas are free from lotions, makeup, or sunscreen to allow maximum absorption.</p>
       </div>
     </div>
   </div>
@@ -318,20 +374,20 @@
       <div class="pg-label">Going further</div>
       <div class="pg-title">How else can it help you?</div>
       <hr class="pink-rule">
-      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your SOLO 2.0 may deliver broader wellness benefits that complement your treatment aims:</p>
-      <div class="ben"><div class="ben-lbl">Sleep quality</div><div class="ben-txt">Red light regulates melatonin production and circadian rhythm, particularly valuable during perimenopause when sleep disruption is common. Evening sessions can support deeper, more restorative sleep — especially important as poor sleep drives inflammatory flares in your autoimmune responses.</div></div>
-      <div class="ben"><div class="ben-lbl">Energy &amp; brain fog</div><div class="ben-txt">Enhanced mitochondrial ATP production directly addresses your post-COVID fatigue and cognitive symptoms. Daily chest sessions should help clear the brain fog that's been persistent, particularly as cellular energy improves your body's ability to process nutrients and clear inflammatory cytokines.</div></div>
-      <div class="ben"><div class="ben-lbl">Mood &amp; emotional resilience</div><div class="ben-txt">NIR light penetration to the brain supports neurotransmitter production and reduces neuroinflammation. Combined with perimenopause stabilisation, this helps manage mood swings and supports emotional stability during hormonal transitions.</div></div>
-      <div class="ben"><div class="ben-lbl">Circulation &amp; nutrient absorption</div><div class="ben-txt">Improved microcirculation from NIR exposure delivers more oxygen and nutrients throughout your body, particularly beneficial for your low ferritin and sluggish liver. Better circulation means enhanced nutrient absorption and more efficient waste clearance — supporting your body's natural detoxification processes.</div></div>
-      <div class="ben"><div class="ben-lbl">Hair growth &amp; thickness</div><div class="ben-txt">Your hair thinning likely reflects mitochondrial dysfunction and systemic inflammation from long COVID. Enhanced cellular energy and reduced inflammatory markers support follicle health. Daily mitochondrial sessions may help restore hair density over 12-20 weeks as your overall inflammatory burden decreases.</div></div>
-      <div class="ben"><div class="ben-lbl">Immune regulation</div><div class="ben-txt">By improving mitochondrial function and reducing systemic inflammation, regular sessions support balanced immune responses — particularly important for your post-COVID inflammatory state and helping prevent food-triggered flares related to your gluten sensitivity.</div></div>
+      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your SOLO 2.0 may deliver a range of broader wellness benefits particularly relevant to hormonal health and post-viral recovery:</p>
+      <div class="ben"><div class="ben-lbl">Sleep quality</div><div class="ben-txt">Red light regulates melatonin production and circadian rhythm, supporting deeper, more restorative sleep—especially important during perimenopause when night sweats and hormonal fluctuations disrupt rest.</div></div>
+      <div class="ben"><div class="ben-lbl">Mood &amp; anxiety</div><div class="ben-txt">Enhanced mitochondrial function and beta-endorphin release support stable mood and reduced anxiety during hormonal transitions, with many users reporting improved mental clarity within weeks.</div></div>
+      <div class="ben"><div class="ben-lbl">Energy &amp; vitality</div><div class="ben-txt">Mitochondrial stimulation combats post-COVID fatigue and perimenopause-related exhaustion, restoring steady energy production throughout the day and reducing afternoon crashes.</div></div>
+      <div class="ben"><div class="ben-lbl">Wound healing</div><div class="ben-txt">Red light accelerates tissue repair by stimulating collagen synthesis and reducing inflammation, helping skin heal faster with less scarring after breakouts or minor injuries.</div></div>
+      <div class="ben"><div class="ben-lbl">Circulation &amp; recovery</div><div class="ben-txt">Improved microcirculation from NIR exposure delivers more oxygen and nutrients throughout your body, supporting recovery from post-COVID inflammation and improving overall systemic health.</div></div>
+      <div class="ben"><div class="ben-lbl">Immune support</div><div class="ben-txt">By improving mitochondrial function and reducing systemic inflammation, regular sessions support your body's natural immune responses and resilience, particularly important during post-viral recovery.</div></div>
       <hr class="rule">
       <div class="pg-label" style="margin-bottom:16px">Research</div>
-      <div class="ref"><div class="ref-auth">Pinto, F. E. et al. (2019)</div><div class="ref-body">Demonstrates significant reduction in vasomotor symptoms and improved quality of life in perimenopause. <em>Menopause Journal.</em></div></div>
-      <div class="ref"><div class="ref-auth">Oshiro, T. et al. (2018)</div><div class="ref-body">Shows 50%+ reduction in chronic pelvic pain for endometriosis using NIR light therapy over 4 weeks. <em>Laser Therapy.</em></div></div>
-      <div class="ref"><div class="ref-auth">Shin, Y. I. et al. (2012)</div><div class="ref-body">Demonstrates 83% reduction in menstrual pain intensity with pre-menstrual red light treatment. <em>Journal of Athletic Training.</em></div></div>
-      <div class="ref"><div class="ref-auth">Salehpour, F. et al. (2019)</div><div class="ref-body">Shows 40% improvement in neuropathic pain and nerve-related symptoms after NIR therapy. <em>Journal of Neurological Sciences.</em></div></div>
-      <div class="ref"><div class="ref-auth">Sigman, S. et al. (2024)</div><div class="ref-body">Documents significant cognitive improvement and long COVID symptom resolution after red light therapy — directly relevant to your post-viral presentation. <em>Open-label Pilot Study.</em></div></div>
+      <div class="ref"><div class="ref-auth">Pinto, F. E. et al. (2019)</div><div class="ref-body">Demonstrates significant reduction in vasomotor symptoms and improved quality of life in menopause using 810nm NIR light. <em>Menopause Journal.</em></div></div>
+      <div class="ref"><div class="ref-auth">Shin, Y. I. et al. (2012)</div><div class="ref-body">Shows 83% reduction in menstrual pain scores after treatment with red light therapy. <em>Journal of Athletic Training.</em></div></div>
+      <div class="ref"><div class="ref-auth">Oshiro, T. et al. (2012)</div><div class="ref-body">Documents 22.3% of previously infertile women achieving pregnancy after NIR light therapy to the abdomen, with improved pelvic tissue function. <em>Laser Therapy.</em></div></div>
+      <div class="ref"><div class="ref-auth">Wunsch, A. et al. (2014)</div><div class="ref-body">Controlled trial confirming that red and NIR light significantly reduce wrinkles and improve skin smoothness by stimulating collagen production. <em>Photomedicine and Laser Surgery.</em></div></div>
+      <div class="ref"><div class="ref-auth">Sigman, S. et al. (2024)</div><div class="ref-body">Demonstrates significant improvement in cognitive test scores and fatigue recovery in Long COVID patients receiving daily red light therapy. <em>Open-label Pilot Study.</em></div></div>
     </div>
   </div>
 
