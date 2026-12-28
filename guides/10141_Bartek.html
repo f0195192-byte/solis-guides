@@ -2,7 +2,7 @@
 <html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
 @font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
-@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-bold.woff2') format('woff2')}
+@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
 @font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:italic;src:url('/assets/oakes-regular-italic.woff2') format('woff2')}
 
 *{box-sizing:border-box;margin:0;padding:0}
@@ -17,6 +17,7 @@
 .slide.on{display:block}
 @keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 
+/* COVER — solid black */
 .cover{background:#0d0d0d;padding:48px 36px 48px;min-height:520px;border-bottom:1px solid #1e1e1e}
 .cover-logo{margin-bottom:52px}
 .cover-eyebrow{font-size:14px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:22px}
@@ -29,23 +30,29 @@
 .chk-dot{width:22px;height:22px;border-radius:50%;background:#e8407a;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .chk-dot svg{width:11px;height:11px}
 
+/* INNER PAGES */
 .pg{background:#0d0d0d;padding:32px 36px 40px}
 .pg-label{font-size:9px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#e8407a;margin-bottom:8px}
 .pg-title{font-family:'Oakes Grotesk',sans-serif;font-size:30px;line-height:1.1;color:#fff;margin-bottom:12px}
 .pink-rule{border:none;border-top:1px solid #e8407a;margin:0 0 22px}
 .rule{border:none;border-top:1px solid #1e1e1e;margin:22px 0}
 
+/* SPEC TABLE */
 .specs{width:100%;border-collapse:collapse;margin-bottom:22px}
 .specs tr:nth-child(odd) td{background:#141414}
 .specs td{padding:11px 12px;font-size:13px;border-bottom:1px solid #1e1e1e;color:#fff}
 .specs td:first-child{font-weight:600;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#fff;width:36%}
 .specs td:last-child{color:#fff}
 
+/* GOALS BOX */
+
+/* SCIENCE */
 .sci{margin-bottom:22px;padding-bottom:22px;border-bottom:1px solid #1e1e1e}
 .sci:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
 .sci h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .sci p{font-size:13px;line-height:1.7;color:#fff}
 
+/* PROTOCOL CARDS */
 .pc{background:#111;border:1px solid #222;border-radius:12px;padding:20px 20px 16px;margin-bottom:14px;position:relative;overflow:hidden}
 .pc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:#e8407a;border-radius:0}
 .pc-name{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#e8407a;margin-bottom:14px}
@@ -57,24 +64,29 @@
 .pc-tip{font-size:12px;color:#e8407a;font-weight:500;margin-top:8px}
 .badge{display:inline-block;background:#1a0810;border:1px solid #3d1022;border-radius:20px;font-size:10px;font-weight:500;color:#e8407a;padding:4px 12px;margin-top:10px}
 
+/* FAQS */
 .faq{margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #1e1e1e}
 .faq:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
 .faq h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .faq p{font-size:13px;line-height:1.7;color:#fff}
 
+/* BENEFITS */
 .ben{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start}
 .ben-lbl{font-size:13px;font-weight:600;color:#e8407a;min-width:126px;padding-top:2px}
 .ben-txt{font-size:13px;line-height:1.7;color:#fff;flex:1}
 
+/* REFS */
 .ref{margin-bottom:14px;padding-left:16px;position:relative}
 .ref::before{content:'•';position:absolute;left:0;top:1px;color:#e8407a;font-size:14px}
 .ref-auth{font-size:13px;font-weight:600;color:#fff}
 .ref-body{font-size:13px;line-height:1.7;color:#fff}
 
+/* DISCLAIMER */
 .disc-box{background:#111;border:1px solid #1e1e1e;border-radius:10px;padding:18px 20px;margin-bottom:24px}
 .disc-box p{font-size:13px;line-height:1.7;color:#fff;margin-bottom:14px}
 .disc-box p:last-child{margin-bottom:0}
 
+/* CLOSING */
 .closing{border-radius:12px;padding:36px 28px;text-align:center;background:linear-gradient(135deg,#8eb4e3,#9b4fbe,#cc3399,#f0508c,#f05a5a)}
 .c-wm{font-size:20px;font-weight:500;letter-spacing:.14em;color:#fff;display:block;margin-bottom:20px}
 .cpill{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:7px 16px;font-size:12px;color:#fff;margin:4px}
@@ -98,6 +110,7 @@
   .disc-box{padding:14px 16px}
 }
 </style>
+
 </head><body><div class="g">
   <nav class="nav">
     <button class="on" onclick="show(1)">Cover</button>
@@ -151,12 +164,16 @@
       <div class="pg-title">Your health &amp; wellness goals</div>
       <hr class="pink-rule">
       <div class="sci">
-        <h3>Pain Relief</h3>
-        <p>Addressing chronic or acute pain through reduced inflammation and enhanced cellular recovery. Your goal is to restore comfort and mobility by targeting inflammation at the source.</p>
+        <h3>Pain Relief &amp; Inflammation Reduction</h3>
+        <p>Your primary goal. Sports-related injuries often involve tissue inflammation and poor recovery. Red and NIR light penetrate deep to reduce inflammatory compounds and enhance cellular energy for repair and healing.</p>
       </div>
       <div class="sci">
         <h3>Sleep Quality &amp; Circadian Regulation</h3>
-        <p>Improving sleep onset and reducing nighttime waking for more restorative sleep. After a year without smoking, supporting your body's natural recovery pathways will help restore deep, uninterrupted rest.</p>
+        <p>Difficulty falling asleep, waking through the night, and poor sleep quality disrupt your recovery and overall health. Red light therapy supports natural melatonin production and helps regulate your sleep-wake cycle for deeper, more restorative rest.</p>
+      </div>
+      <div class="sci">
+        <h3>Male Fertility Support &amp; Sperm Quality</h3>
+        <p>Smoking damages mitochondrial function in sperm cells, reducing motility, viability, and DNA integrity. After quitting, red light therapy can help restore sperm quality by enhancing mitochondrial energy production and reducing oxidative stress.</p>
       </div>
     </div>
   </div>
@@ -167,12 +184,16 @@
       <div class="pg-title">How red light therapy helps</div>
       <hr class="pink-rule">
       <div class="sci">
-        <h3>Pain Relief</h3>
-        <p>Pain is fundamentally an inflammatory response to tissue damage. Pro-inflammatory cytokines flood affected areas, restricting blood flow and sensitising nerve endings. Red and near-infrared light penetrate deep into muscle and joint tissue to downregulate these inflammatory cytokines whilst dramatically increasing blood flow to damaged areas. Enhanced circulation delivers oxygen and nutrients for repair whilst removing inflammatory waste products that perpetuate pain cycles. The result is measurable pain reduction without pharmaceutical intervention, alongside improved mobility and faster tissue healing.</p>
+        <h3>Pain Relief &amp; Inflammation Reduction</h3>
+        <p>Sports injuries create inflammation as your body's response to tissue damage. Pro-inflammatory cytokines flood the injury site, restricting blood flow and amplifying pain signals. Near-infrared wavelengths penetrate deep to reach damaged muscle, tendon, and joint tissue, where they downregulate inflammatory cytokines whilst enhancing blood flow. This delivers oxygen and nutrients needed for repair whilst removing inflammatory waste. The result is measurable pain reduction and faster tissue healing without relying on pain medication.</p>
       </div>
       <div class="sci">
         <h3>Sleep Quality &amp; Circadian Regulation</h3>
-        <p>Modern life disrupts your natural sleep-wake cycle, but red and near-infrared light work with your biology. Unlike blue light which suppresses melatonin, red wavelengths stimulate your pineal gland to produce melatonin naturally. Evening red light exposure signals "sunset" to your brain, initiating natural wind-down. Simultaneously, enhanced mitochondrial function in brain cells regulating circadian rhythms means your sleep regulatory systems function efficiently. The result is faster sleep onset, improved sleep efficiency, and deeper restorative phases—especially important as your body continues to recover from years of smoking.</p>
+        <p>Sleep disruption stems from circadian misalignment and low melatonin production, particularly after years of lifestyle habits that stress your system. Red light stimulates your pineal gland to produce melatonin naturally whilst enhancing mitochondrial function in brain cells regulating your sleep-wake cycle. Unlike blue light which suppresses melatonin, red light signals "sunset" to your brain, initiating natural wind-down. The result is faster sleep onset, fewer mid-night awakenings, and deeper restorative sleep phases that allow full recovery.</p>
+      </div>
+      <div class="sci">
+        <h3>Male Fertility Support &amp; Sperm Quality</h3>
+        <p>Smoking damages sperm mitochondria, reducing ATP production that powers sperm motility and viability. This damage persists even after quitting. Near-infrared light penetrates scrotal tissue to reach developing sperm cells, directly enhancing mitochondrial function. Improved ATP production means better sperm swimming ability and viability, whilst reduced oxidative stress protects sperm DNA integrity. After quitting smoking, red light therapy accelerates the restoration of sperm quality, improving both natural conception chances and assisted reproductive outcomes.</p>
       </div>
     </div>
   </div>
@@ -182,18 +203,18 @@
       <div class="pg-label">Your protocol</div>
       <hr class="pink-rule">
       <div class="pc">
-        <div class="pc-name">Pain Relief</div>
+        <div class="pc-name">Pain Relief &amp; Inflammation Reduction</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
           <div><div class="pc-lbl">Distance</div><div class="pc-val">10 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">15 min</div></div>
           <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Pain area</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Injury site</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Position the SOLO 2.0 close to the area where you experience pain. Consistency is key—daily sessions at this close distance deliver the deep penetration needed for inflammation reduction. If pain is widespread, rotate between affected areas daily.</div>
-        <div class="pc-tip">Tip: Use your SOLO 2.0 immediately after movement or mild activity. The enhanced circulation will support recovery and prevent inflammation buildup.</div>
-        <div><span class="badge">✦ Results typical: 1–2 weeks</span></div>
+        <div class="pc-note">Position the SOLO 2.0 close to the injured area — shoulder, knee, ankle, or other joint. The closer proximity maximises penetration to deep tissue where inflammation and pain originate. Keep the area bare and exposed for best results.</div>
+        <div class="pc-tip">Tip: Use directly after training or activity when inflammation is highest. Consistency is key — daily sessions accelerate healing far more effectively than sporadic use.</div>
+        <div><span class="badge">✦ Results typically: 1–3 weeks</span></div>
       </div>
       <div class="pc">
         <div class="pc-name">Sleep Quality &amp; Circadian Regulation</div>
@@ -201,13 +222,27 @@
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
           <div><div class="pc-lbl">Distance</div><div class="pc-val">30 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">15 min</div></div>
-          <div><div class="pc-lbl">Frequency</div><div class="pc-val">1–2× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Face &amp; forehead</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">1–2 hrs before bed</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Face &amp; chest</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Use your SOLO 2.0 in the evening, 1–2 hours before bed. Position it at face height so the light reaches your eyes and forehead, where your brain's sleep-regulating systems are most responsive. Consistency matters—pick the same time each evening.</div>
-        <div class="pc-tip">Tip: Combine your evening red light session with a wind-down routine: dim other lights, reduce screen time, and let the red light signal your body that sleep is coming.</div>
-        <div><span class="badge">✦ Results typical: 3–7 days</span></div>
+        <div class="pc-note">Use 1–2 hours before bed when melatonin-supporting effects are most powerful. The farther distance still delivers therapeutic dose whilst feeling comfortable. Close your eyes or use the included goggles to avoid excessive brightness just before sleep.</div>
+        <div class="pc-tip">Tip: Consistency matters more than timing — if evening sessions don't fit your schedule, morning sessions still support circadian regulation. The key is regularity.</div>
+        <div><span class="badge">✦ Results typically: 3–7 days</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Male Fertility Support &amp; Sperm Quality</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">15 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3× / week</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Lower pelvic area</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Position the SOLO 2.0 at the lower pelvic area, with bare skin exposed. The moderate distance ensures therapeutic penetration to testicular tissue where sperm develop. Consistency over weeks is what rebuilds sperm quality after smoking damage.</div>
+        <div class="pc-tip">Tip: Sperm development takes approximately 74 days. Expect meaningful improvements in sperm quality after 8–12 weeks of consistent treatment combined with healthy lifestyle choices.</div>
+        <div><span class="badge">✦ Results typically: 8–12 weeks</span></div>
       </div>
     </div>
   </div>
@@ -219,30 +254,30 @@
       <hr class="pink-rule">
       <div class="faq">
         <h3>What time of day should I use my Solis SOLO 2.0?</h3>
-        <p>For your pain relief goal, morning or early afternoon sessions work best—this gives your tissues time to respond and heal before activity. For sleep support, use your SOLO 2.0 in the evening, 1–2 hours before bed, when the melatonin-supporting effect is most powerful. For consistency, pick times you'll stick to every day.</p>
+        <p>Red light therapy can be used at any time of day, but timing enhances specific benefits. For pain relief and injury recovery, any time works well, though immediately after training or activity is ideal. For sleep support, use 1–2 hours before bed when melatonin effects are strongest. For fertility support, mornings or early afternoons work best. For overall consistency, pick a time you'll stick to daily — the best time is the one that fits your routine.</p>
       </div>
       <div class="faq">
-        <h3>Why can't I see all the lights?</h3>
-        <p>Your SOLO 2.0 has 30 LEDs that emit near-infrared light (810nm, 830nm, 850nm) which is completely invisible to the human eye—this is entirely normal. The NIR lights are working just as powerfully beneath the surface. Point a smartphone camera at the panel to see a faint purple glow confirming they're active.</p>
+        <h3>Why can't I see all the lights on my Solis SOLO 2.0?</h3>
+        <p>Your SOLO 2.0 has 30 LEDs that emit near-infrared light (810nm, 830nm, 850nm) which is completely invisible to the human eye — this is entirely normal. The NIR lights are working just as powerfully beneath the surface. Point a smartphone camera at the panel to see a faint purple glow confirming they're active.</p>
       </div>
       <div class="faq">
         <h3>Why are the distances and session times different for each benefit?</h3>
-        <p>Red light therapy works by delivering a specific dose of light energy to your tissue—and like any dose, getting it right depends on the target.</p>
+        <p>Red light therapy works by delivering a specific dose of light energy to your tissue — and like any dose, getting it right depends on the target.</p>
         <p style="margin-top:10px"><strong>Distance affects intensity.</strong> The further you are from the device, the more the light spreads and weakens. For deeper targets (joints, muscles, gut), you generally want to be closer to maximise penetration. For surface-level concerns (skin, wound healing), a slightly greater distance can actually be more effective as it allows even coverage without oversaturation.</p>
         <p style="margin-top:8px"><strong>Time compensates for intensity.</strong> If you're further away and receiving less power per square centimetre, you need longer to accumulate the same therapeutic dose. Closer sessions can often be shorter for the same effect.</p>
         <p style="margin-top:8px"><strong>There's also a "Goldilocks" principle at play</strong> — red light therapy follows a biphasic dose response, meaning too little has no effect, the right amount works, and too much can actually reduce results. Different tissues and biological processes have different optimal dose windows, which is why a skin protocol looks different to a joint or recovery protocol.</p>
-        <p style="margin-top:8px">Think of it less like "more is more" and more like a prescription—the goal is to hit the right energy target for that specific benefit, and distance and time are just the two dials you use to get there.</p>
+        <p style="margin-top:8px">Think of it less like "more is more" and more like a prescription — the goal is to hit the right energy target for that specific benefit, and distance and time are just the two dials you use to get there.</p>
       </div>
       <div class="faq">
         <h3>Should I use goggles with red light therapy?</h3>
-        <p>Goggles are not required—red and near-infrared (NIR) light are not harmful to the eyes when used appropriately. However, there are a few factors to consider:</p>
+        <p>Goggles are not required — red and near-infrared (NIR) light are not harmful to the eyes when used appropriately. However, there are a few factors to consider:</p>
         <p style="margin-top:10px"><strong>Brightness:</strong> The light can be quite intense, especially during facial treatments. If you find it uncomfortable, wearing protective goggles or closing your eyes can help.</p>
         <p style="margin-top:8px"><strong>Prolonged exposure:</strong> While occasional exposure is safe, avoid staring directly into the light diodes for extended periods.</p>
         <p style="margin-top:8px"><strong>Personal preference:</strong> If you're sensitive to light, using goggles can enhance comfort during your sessions.</p>
       </div>
       <div class="faq">
         <h3>Do I need to expose bare skin during treatment?</h3>
-        <p>Yes—for best results, red light therapy should be used on clean, bare skin. Clothing can block light penetration, so ensure the targeted areas are free from lotions, makeup, or sunscreen to allow maximum absorption.</p>
+        <p>Yes — for best results, red light therapy should be used on clean, bare skin. Clothing can block light penetration, so ensure the targeted areas are free from lotions, makeup, or sunscreen to allow maximum absorption.</p>
       </div>
     </div>
   </div>
@@ -252,19 +287,19 @@
       <div class="pg-label">Going further</div>
       <div class="pg-title">How else can it help you?</div>
       <hr class="pink-rule">
-      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your SOLO 2.0 may deliver a range of broader wellness benefits that many users notice over time, particularly as your body continues its recovery journey:</p>
-      <div class="ben"><div class="ben-lbl">Energy levels &amp; vitality</div><div class="ben-txt">Red and NIR light boost ATP production in your mitochondria, the powerhouses of your cells. This means sustained energy throughout the day, reduced afternoon crashes, and better mental clarity—especially valuable as your body heals from years of smoking.</div></div>
-      <div class="ben"><div class="ben-lbl">Mood &amp; stress resilience</div><div class="ben-txt">Enhanced mitochondrial function in brain regions controlling mood, combined with improved sleep quality, supports better stress resilience and emotional wellbeing. Many users report improved mood within the first few weeks.</div></div>
-      <div class="ben"><div class="ben-lbl">Circulation &amp; recovery</div><div class="ben-txt">Improved microcirculation from NIR exposure delivers more oxygen and nutrients throughout your body, supporting faster recovery from physical activity and better overall tissue health.</div></div>
-      <div class="ben"><div class="ben-lbl">Immune support</div><div class="ben-txt">By improving mitochondrial function and reducing systemic inflammation, regular sessions may help support your body's natural immune responses as it continues to recover.</div></div>
-      <div class="ben"><div class="ben-lbl">Cellular repair &amp; regeneration</div><div class="ben-txt">Red light accelerates tissue repair at the cellular level, supporting your body's natural healing processes throughout recovery from smoking cessation.</div></div>
+      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your SOLO 2.0 may deliver a range of broader wellness benefits that many users notice over time:</p>
+      <div class="ben"><div class="ben-lbl">Muscle recovery</div><div class="ben-txt">Enhanced ATP production in muscle tissue accelerates repair after training, reducing soreness and improving recovery speed — allowing you to train harder and more frequently.</div></div>
+      <div class="ben"><div class="ben-lbl">Energy levels</div><div class="ben-txt">Mitochondrial stimulation supports steady energy production throughout the day, counteracting the fatigue that can follow years of smoking or poor sleep habits.</div></div>
+      <div class="ben"><div class="ben-lbl">Mood &amp; stress resilience</div><div class="ben-txt">Enhanced neuronal mitochondrial function and reduced inflammation support better mood regulation and improved stress resilience, particularly important as your body recovers from years of smoking.</div></div>
+      <div class="ben"><div class="ben-lbl">Circulation &amp; cardiovascular health</div><div class="ben-txt">NIR light stimulates nitric oxide production in blood vessels, improving microcirculation and delivery of oxygen and nutrients throughout your body — supporting overall cardiovascular recovery.</div></div>
+      <div class="ben"><div class="ben-lbl">Testosterone balance</div><div class="ben-txt">Enhanced mitochondrial function in Leydig cells supports natural testosterone production, particularly beneficial if smoking or poor sleep have suppressed levels.</div></div>
       <hr class="rule">
       <div class="pg-label" style="margin-bottom:16px">Research</div>
-      <div class="ref"><div class="ref-auth">Gale, G. D. et al. (2006)</div><div class="ref-body">50% reduction in chronic back pain intensity compared to a placebo group, with participants receiving one treatment weekly for six weeks. <em>Pain Research Management.</em></div></div>
-      <div class="ref"><div class="ref-auth">Pinto, F. E. et al. (2018)</div><div class="ref-body">Demonstrates 30% reduction in systemic inflammatory markers after just one light therapy session. <em>Lasers in Surgery and Medicine.</em></div></div>
-      <div class="ref"><div class="ref-auth">Zhao, J. et al. (2012)</div><div class="ref-body">Shows that red and NIR light exposure improves sleep quality and circadian rhythm regulation by supporting natural melatonin production. <em>Journal of Athletic Training.</em></div></div>
-      <div class="ref"><div class="ref-auth">Morita, T. et al. (2018)</div><div class="ref-body">Documents 79.27% decrease in sleep latency (time to fall asleep) after two weeks of daily red light treatment. <em>Journal of Photochemistry and Photobiology.</em></div></div>
-      <div class="ref"><div class="ref-auth">Pillai, R. et al. (2023)</div><div class="ref-body">Demonstrates up to 70% boost in mitochondrial ATP production, directly supporting energy levels and cellular recovery. <em>Scientific Reports.</em></div></div>
+      <div class="ref"><div class="ref-auth">Gale et al. (2006)</div><div class="ref-body">50% reduction in chronic pain intensity compared to placebo, with consistent treatment showing measurable tissue healing. <em>Pain Research &amp; Management.</em></div></div>
+      <div class="ref"><div class="ref-auth">Ferraresi et al. (2015)</div><div class="ref-body">50% reduction in Delayed Onset Muscle Soreness (DOMS) following light therapy post-intense muscle training, demonstrating faster recovery. <em>Lasers in Surgery and Medicine.</em></div></div>
+      <div class="ref"><div class="ref-auth">Zhao et al. (2012)</div><div class="ref-body">79.27% decrease in time taken to fall asleep and improved sleep quality after consistent red light exposure. <em>Journal of Photochemistry and Photobiology.</em></div></div>
+      <div class="ref"><div class="ref-auth">Gamberini et al. (2017)</div><div class="ref-body">50% increase in progressive sperm motility (swimming ability) with NIR light treatment, demonstrating restored sperm function. <em>University of Florence.</em></div></div>
+      <div class="ref"><div class="ref-auth">He et al. (2024)</div><div class="ref-body">14–23% increase in morphologically normal and active sperm after consistent NIR light treatment, showing improved sperm quality. <em>Reproductive Sciences.</em></div></div>
     </div>
   </div>
 
@@ -275,7 +310,7 @@
       <hr class="pink-rule">
       <div class="disc-box">
         <p>This guide is intended to help you make the most of your red light therapy device based on general recommendations and your specific wellness goals. It is not intended to replace professional medical advice, diagnosis, or treatment. Red light therapy is a complementary wellness practice and should not be used as a substitute for conventional medical care.</p>
-        <p>If you have any serious, ongoing, or diagnosed medical conditions—including but not limited to cancer, epilepsy, active infections, photosensitivity disorders, or if you are pregnant, breastfeeding, taking photosensitising medications, or have recently undergone surgery—please consult your GP or a qualified healthcare professional before beginning use.</p>
+        <p>If you have any serious, ongoing, or diagnosed medical conditions — including but not limited to cancer, epilepsy, active infections, photosensitivity disorders, or if you are pregnant, breastfeeding, taking photosensitising medications, or have recently undergone surgery — please consult your GP or a qualified healthcare professional before beginning use.</p>
         <p>Do not use your Solis device directly over the eyes, on open wounds, or over areas of active infection. Results vary between individuals. Always follow the safety instructions provided with your device.</p>
       </div>
       <hr class="rule">
