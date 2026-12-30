@@ -2,8 +2,9 @@
 <html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
 @font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
-@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-regular.woff2') format('woff2')}
+@font-face{font-family:'Oakes Grotesk';font-weight:700;font-style:normal;src:url('/assets/oakes-bold.woff2') format('woff2')}
 @font-face{font-family:'Oakes Grotesk';font-weight:400;font-style:italic;src:url('/assets/oakes-regular-italic.woff2') format('woff2')}
+
 
 *{box-sizing:border-box;margin:0;padding:0}
 .g{font-family:'Oakes Grotesk',sans-serif;background:#0d0d0d;color:#fff;max-width:680px;margin:0 auto;overflow:hidden}
@@ -17,6 +18,7 @@
 .slide.on{display:block}
 @keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 
+/* COVER — solid black */
 .cover{background:#0d0d0d;padding:48px 36px 48px;min-height:520px;border-bottom:1px solid #1e1e1e}
 .cover-logo{margin-bottom:52px}
 .cover-eyebrow{font-size:14px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:22px}
@@ -29,23 +31,29 @@
 .chk-dot{width:22px;height:22px;border-radius:50%;background:#e8407a;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .chk-dot svg{width:11px;height:11px}
 
+/* INNER PAGES */
 .pg{background:#0d0d0d;padding:32px 36px 40px}
 .pg-label{font-size:9px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#e8407a;margin-bottom:8px}
 .pg-title{font-family:'Oakes Grotesk',sans-serif;font-size:30px;line-height:1.1;color:#fff;margin-bottom:12px}
 .pink-rule{border:none;border-top:1px solid #e8407a;margin:0 0 22px}
 .rule{border:none;border-top:1px solid #1e1e1e;margin:22px 0}
 
+/* SPEC TABLE */
 .specs{width:100%;border-collapse:collapse;margin-bottom:22px}
 .specs tr:nth-child(odd) td{background:#141414}
 .specs td{padding:11px 12px;font-size:13px;border-bottom:1px solid #1e1e1e;color:#fff}
 .specs td:first-child{font-weight:600;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#fff;width:36%}
 .specs td:last-child{color:#fff}
 
+/* GOALS BOX */
+
+/* SCIENCE */
 .sci{margin-bottom:22px;padding-bottom:22px;border-bottom:1px solid #1e1e1e}
 .sci:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
 .sci h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .sci p{font-size:13px;line-height:1.7;color:#fff}
 
+/* PROTOCOL CARDS */
 .pc{background:#111;border:1px solid #222;border-radius:12px;padding:20px 20px 16px;margin-bottom:14px;position:relative;overflow:hidden}
 .pc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:#e8407a;border-radius:0}
 .pc-name{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#e8407a;margin-bottom:14px}
@@ -57,24 +65,29 @@
 .pc-tip{font-size:12px;color:#e8407a;font-weight:500;margin-top:8px}
 .badge{display:inline-block;background:#1a0810;border:1px solid #3d1022;border-radius:20px;font-size:10px;font-weight:500;color:#e8407a;padding:4px 12px;margin-top:10px}
 
+/* FAQS */
 .faq{margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #1e1e1e}
 .faq:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
 .faq h3{font-family:'Oakes Grotesk',sans-serif;font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .faq p{font-size:13px;line-height:1.7;color:#fff}
 
+/* BENEFITS */
 .ben{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start}
 .ben-lbl{font-size:13px;font-weight:600;color:#e8407a;min-width:126px;padding-top:2px}
 .ben-txt{font-size:13px;line-height:1.7;color:#fff;flex:1}
 
+/* REFS */
 .ref{margin-bottom:14px;padding-left:16px;position:relative}
 .ref::before{content:'•';position:absolute;left:0;top:1px;color:#e8407a;font-size:14px}
 .ref-auth{font-size:13px;font-weight:600;color:#fff}
 .ref-body{font-size:13px;line-height:1.7;color:#fff}
 
+/* DISCLAIMER */
 .disc-box{background:#111;border:1px solid #1e1e1e;border-radius:10px;padding:18px 20px;margin-bottom:24px}
 .disc-box p{font-size:13px;line-height:1.7;color:#fff;margin-bottom:14px}
 .disc-box p:last-child{margin-bottom:0}
 
+/* CLOSING */
 .closing{border-radius:12px;padding:36px 28px;text-align:center;background:linear-gradient(135deg,#8eb4e3,#9b4fbe,#cc3399,#f0508c,#f05a5a)}
 .c-wm{font-size:20px;font-weight:500;letter-spacing:.14em;color:#fff;display:block;margin-bottom:20px}
 .cpill{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:7px 16px;font-size:12px;color:#fff;margin:4px}
@@ -152,16 +165,16 @@
       <div class="pg-title">Your health &amp; wellness goals</div>
       <hr class="pink-rule">
       <div class="sci">
-        <h3>Acne &amp; Breakouts</h3>
-        <p>Inflammatory acne and painful breakouts, often resistant to topical treatments. Red light therapy works by reducing oil gland activity, downregulating inflammatory responses, and accelerating healing without the irritation or side effects of conventional medications.</p>
+        <h3>Pain Relief — Back &amp; Spine Pain</h3>
+        <p>Chronic lower back and spinal pain, often from poor posture, tension, or age-related wear. This involves inflammation in the deep tissues and reduced blood flow contributing to stiffness and discomfort.</p>
       </div>
       <div class="sci">
-        <h3>Eczema &amp; Dermatitis</h3>
-        <p>Chronic skin barrier dysfunction, itching, and inflammatory flare-ups. Red light therapy accelerates barrier repair, reduces overactive nerve endings that drive itching, and calms the inflammatory cascade underlying the condition.</p>
+        <h3>Pain Relief — Shoulder &amp; Neck Pain</h3>
+        <p>Upper body tension, neck stiffness, and shoulder discomfort from desk work, strain, or muscular tension. Often exacerbated by poor posture and reduced circulation to affected areas.</p>
       </div>
       <div class="sci">
-        <h3>Energy &amp; Motivation</h3>
-        <p>Low energy and reduced motivation, often connected to mitochondrial dysfunction and systemic inflammation. Red and near-infrared light enhance cellular ATP production, giving your body more fuel for sustained energy and mental clarity throughout the day.</p>
+        <h3>Testosterone &amp; Energy</h3>
+        <p>Supporting natural testosterone production and sustained energy levels, particularly important as you enter your 50s. Maintaining vitality, strength, and overall male health.</p>
       </div>
     </div>
   </div>
@@ -172,16 +185,16 @@
       <div class="pg-title">How red light therapy helps</div>
       <hr class="pink-rule">
       <div class="sci">
-        <h3>Acne &amp; Breakouts</h3>
-        <p>Acne is a complex cascade involving bacteria overgrowth, overactive sebaceous glands, and deep inflammation. Red light penetrates to reach the sebaceous glands where it starts, downregulating excess oil production whilst modulating inflammatory responses that cause painful, scarring breakouts. Unlike harsh topicals that strip skin or antibiotics that disrupt your microbiome, red light addresses the root inflammation without damage. This is particularly valuable after years of potent topical treatments like DUAC, which can sensitise skin. Red light allows your skin to regulate itself naturally whilst healing inflammatory damage.</p>
+        <h3>Pain Relief — Back &amp; Spine Pain</h3>
+        <p>Back and spinal pain originates from inflammation, reduced blood flow, and muscle tension deep within the spine and surrounding tissues. Near-infrared wavelengths penetrate deep into these layers, downregulating pro-inflammatory cytokines responsible for pain whilst enhancing circulation to deliver oxygen and nutrients for tissue repair. Enhanced ATP production in deep muscle and spinal tissues gives cells energy to rebuild and heal. The result is measurable pain reduction without pharmaceutical intervention.</p>
       </div>
       <div class="sci">
-        <h3>Eczema &amp; Dermatitis</h3>
-        <p>Eczema is fundamentally a broken skin barrier problem: your skin cannot hold moisture, inflammatory signals run wild, and hypersensitive nerve endings create the relentless itch-scratch cycle. Red light therapy tackles this on multiple fronts. It accelerates skin barrier repair by stimulating fibroblasts to build protective lipid layers, helping rebuild your protective "shield" to retain moisture effectively. It also calms overactive nerve endings directly, reducing itching and breaking the scratch reflex that worsens flare-ups. After three years of potent topical steroids like Elocon and immune modulators like Protopic, red light offers a non-pharmaceutical way to support barrier function and reduce inflammatory dependence.</p>
+        <h3>Pain Relief — Shoulder &amp; Neck Pain</h3>
+        <p>Neck and shoulder pain typically stem from muscular tension and reduced microcirculation starving tissue of oxygen. Red light therapy reduces inflammation whilst triggering nitric oxide release that dilates blood vessels feeding strained tissues. This enhanced circulation delivers nutrients whilst removing inflammatory waste that perpetuates pain cycles. Improved muscle ATP production also reduces fatigue and tension accumulation from desk work and poor posture.</p>
       </div>
       <div class="sci">
-        <h3>Energy &amp; Motivation</h3>
-        <p>Chronic fatigue and low motivation often stem from mitochondrial dysfunction. Your mitochondria are cellular powerplants producing ATP (adenosine triphosphate), the energy currency fuelling everything from brain function to physical stamina. Red and near-infrared wavelengths penetrate deeply to activate cytochrome c oxidase, a key enzyme in your mitochondrial energy production pathway. This directly boosts ATP output whilst reducing oxidative stress that damages mitochondrial function. Enhanced cellular energy means your brain, muscles, and organs finally have fuel to function optimally, translating to noticeable improvements in daily energy levels, mental clarity, and sustained motivation.</p>
+        <h3>Testosterone &amp; Energy</h3>
+        <p>Testosterone production in your testes requires substantial ATP energy from Leydig cells. As men age, mitochondrial dysfunction naturally declines hormone synthesis. Near-infrared light penetrates testicular tissue to enhance mitochondrial function, boosting ATP production and providing energy for testosterone synthesis. Simultaneously, improved mitochondrial efficiency throughout your body increases cellular energy production, combating age-related fatigue whilst supporting vitality and strength.</p>
       </div>
     </div>
   </div>
@@ -191,46 +204,46 @@
       <div class="pg-label">Your protocol</div>
       <hr class="pink-rule">
       <div class="pc">
-        <div class="pc-name">Acne &amp; Breakouts</div>
+        <div class="pc-name">Pain Relief — Back &amp; Spine Pain</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
           <div><div class="pc-lbl">Distance</div><div class="pc-val">10 cm</div></div>
-          <div><div class="pc-lbl">Duration</div><div class="pc-val">20 min</div></div>
-          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–4× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Face</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">15 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Lower back</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Sit facing the panel with clean, bare skin. Keep your face close to maximise intensity for deeper penetration into sebaceous glands where acne originates. Close your eyes or use the included goggles. The SURGE 2.0's wider coverage means full facial coverage is achieved easily at this distance.</div>
-        <div class="pc-tip">Tip: After years of topical medications, your skin may be sensitive. Start with 15 minutes if 20 feels uncomfortable, and increase gradually. Apply a gentle moisturiser immediately after to support barrier repair alongside the red light therapy.</div>
-        <div><span class="badge">✦ Results visible: 4 weeks</span></div>
+        <div class="pc-note">Position the SURGE 2.0 close to your lower back — sit facing away from the panel or stand with it at waist height behind you. The SURGE's wide format covers your entire lower back and spinal area in one session, ensuring deep tissue penetration reaches inflamed areas.</div>
+        <div class="pc-tip">Tip: Use daily for best results, particularly first thing in the morning to reduce stiffness and pain throughout your day.</div>
+        <div><span class="badge">✦ Results improve: 2–4 weeks</span></div>
       </div>
       <div class="pc">
-        <div class="pc-name">Eczema &amp; Dermatitis</div>
+        <div class="pc-name">Pain Relief — Shoulder &amp; Neck Pain</div>
         <div class="pc-grid">
           <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
-          <div><div class="pc-lbl">Distance</div><div class="pc-val">20 cm</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">10 cm</div></div>
+          <div><div class="pc-lbl">Duration</div><div class="pc-val">12 min</div></div>
+          <div><div class="pc-lbl">Frequency</div><div class="pc-val">3–4× / week</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Shoulders &amp; neck</div></div>
+        </div>
+        <hr class="pc-div">
+        <div class="pc-note">Sit or stand facing the panel at close distance, positioning it at shoulder height. The wide SURGE panel covers both shoulders and neck simultaneously. Can be combined with your back sessions — treat lower back first, then reposition at shoulder height for upper body coverage.</div>
+        <div class="pc-tip">Tip: Evening sessions work well after desk work or activity that creates tension — the light helps break pain cycles before bed.</div>
+        <div><span class="badge">✦ Results improve: 2–4 weeks</span></div>
+      </div>
+      <div class="pc">
+        <div class="pc-name">Testosterone &amp; Energy</div>
+        <div class="pc-grid">
+          <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
+          <div><div class="pc-lbl">Distance</div><div class="pc-val">15 cm</div></div>
           <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
           <div><div class="pc-lbl">Frequency</div><div class="pc-val">3× / week</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Face</div></div>
+          <div><div class="pc-lbl">Position</div><div class="pc-val">Lower pelvic area</div></div>
         </div>
         <hr class="pc-div">
-        <div class="pc-note">Sit at a slightly greater distance than your acne protocol to avoid overstimulation of already-sensitive skin. Keep the panel facing affected areas. The goal is consistent barrier support and itch reduction without overwhelming irritated skin. Can be performed same day as acne sessions if separated by 2+ hours.</div>
-        <div class="pc-tip">Tip: Eczema often worsens with stress and poor sleep. Morning sessions support your circadian rhythm and reduce cortisol-driven inflammation, attacking the root cause of flare-ups.</div>
-        <div><span class="badge">✦ Results visible: 2–4 weeks</span></div>
-      </div>
-      <div class="pc">
-        <div class="pc-name">Energy &amp; Motivation</div>
-        <div class="pc-grid">
-          <div><div class="pc-lbl">Mode</div><div class="pc-val">Red &amp; NIR</div></div>
-          <div><div class="pc-lbl">Distance</div><div class="pc-val">20 cm</div></div>
-          <div><div class="pc-lbl">Duration</div><div class="pc-val">10 min</div></div>
-          <div><div class="pc-lbl">Frequency</div><div class="pc-val">Daily</div></div>
-          <div><div class="pc-lbl">Position</div><div class="pc-val">Chest / torso</div></div>
-        </div>
-        <hr class="pc-div">
-        <div class="pc-note">Stand or sit with chest and torso facing the panel. The SURGE 2.0's wider coverage makes this ideal for systemic energy work. Position it at chest height for maximum mitochondrial stimulation in your largest muscle groups and vital organs.</div>
-        <div class="pc-tip">Tip: Morning sessions are ideal — red and NIR light mirrors sunrise wavelengths, aligning with your natural circadian rhythm and supporting stable energy throughout the day. This also helps regulate the inflammatory cycles that drive both acne and eczema flare-ups.</div>
-        <div><span class="badge">✦ Results: days to weeks</span></div>
+        <div class="pc-note">Position the SURGE at lower pelvic area, approximately 15 cm distance. The wide format ensures optimal coverage of testicular tissue for testosterone support. Combined with your pain relief sessions, this can be done immediately following your back treatment for efficiency.</div>
+        <div class="pc-tip">Tip: Morning sessions align with natural circadian rhythms and may enhance energy throughout the day. This protocol works synergistically with your pain relief routine.</div>
+        <div><span class="badge">✦ Results: weeks to months</span></div>
       </div>
     </div>
   </div>
@@ -242,7 +255,7 @@
       <hr class="pink-rule">
       <div class="faq">
         <h3>What time of day should I use my Solis SURGE 2.0?</h3>
-        <p>For your skin concerns and energy goals, morning sessions are ideal. Red light mirrors natural sunrise wavelengths, supporting circadian rhythm regulation and providing stable energy throughout the day. For skin, morning sessions help normalise inflammatory responses before they escalate into breakouts or eczema flare-ups. If you use the SURGE in the morning for energy and chest exposure, follow with your facial acne or eczema session. Consistency matters more than timing — the best time is the one you'll stick to daily.</p>
+        <p>For your pain relief and testosterone goals, morning sessions are ideal. Early morning use addresses pain stiffness from sleep and aligns testosterone support with your natural circadian rhythm. For pain management, using the panel first thing in the morning gives your tissues time to respond throughout the day, reducing afternoon and evening discomfort. You can also use evening sessions if morning doesn't fit your schedule — consistency matters more than specific timing.</p>
       </div>
       <div class="faq">
         <h3>Why can't I see all the lights?</h3>
@@ -275,19 +288,20 @@
       <div class="pg-label">Going further</div>
       <div class="pg-title">How else can it help you?</div>
       <hr class="pink-rule">
-      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your SURGE 2.0 may deliver a range of broader wellness benefits that many users notice over time:</p>
-      <div class="ben"><div class="ben-lbl">Sleep quality</div><div class="ben-txt">Red and NIR light regulate melatonin and circadian rhythm. Better sleep reduces cortisol-driven inflammation, one of the primary triggers for both acne flare-ups and eczema exacerbation.</div></div>
-      <div class="ben"><div class="ben-lbl">Mood &amp; mental clarity</div><div class="ben-txt">Enhanced mitochondrial function and reduced neuroinflammation support steady mood and cognitive performance, helping combat the emotional toll of managing chronic skin conditions.</div></div>
-      <div class="ben"><div class="ben-lbl">Wound healing</div><div class="ben-txt">Red light accelerates tissue repair by stimulating collagen synthesis and reducing inflammation, helping acne scars, eczema damage, and minor wounds heal faster with less visible scarring.</div></div>
-      <div class="ben"><div class="ben-lbl">Circulation</div><div class="ben-txt">Improved microcirculation from NIR exposure delivers more oxygen and nutrients to skin tissues and throughout the body, supporting both skin health and systemic recovery.</div></div>
-      <div class="ben"><div class="ben-lbl">Stress resilience</div><div class="ben-txt">By improving mitochondrial function and reducing systemic inflammation, regular sessions help your body manage stress responses more effectively, reducing stress-induced skin flare-ups.</div></div>
+      <p style="font-size:13px;color:#fff;margin-bottom:22px;line-height:1.7">In addition to your primary goals, regular use of your SURGE 2.0 may deliver a range of broader wellness benefits that many men in their 50s notice over time:</p>
+      <div class="ben"><div class="ben-lbl">Muscle recovery</div><div class="ben-txt">Enhanced ATP in muscle tissue accelerates post-workout recovery, reducing soreness and allowing more frequent or intense training sessions — supporting strength maintenance and muscle building.</div></div>
+      <div class="ben"><div class="ben-lbl">Joint function</div><div class="ben-txt">Reduced inflammation in joints throughout your body supports mobility and reduces morning stiffness in knees, hips, and other areas beyond your primary pain concern.</div></div>
+      <div class="ben"><div class="ben-lbl">Arthritis relief</div><div class="ben-txt">If you have or develop arthritis, red light therapy reduces pain and inflammation whilst supporting cartilage repair — offering significant relief for a condition affecting many men at your age.</div></div>
+      <div class="ben"><div class="ben-lbl">Neuropathy support</div><div class="ben-txt">If you experience nerve-related pain or numbness, NIR light stimulates nerve regeneration and improves circulation to affected areas, reducing tingling and burning sensations.</div></div>
+      <div class="ben"><div class="ben-lbl">Sleep quality</div><div class="ben-txt">Enhanced circadian regulation and reduced chronic pain both improve sleep onset and depth — particularly important as testosterone and energy naturally fluctuate with age.</div></div>
+      <div class="ben"><div class="ben-lbl">Mood &amp; stress resilience</div><div class="ben-txt">Improved mitochondrial function in brain tissue supports mood regulation and stress management, reducing the anxiety or irritability sometimes accompanying hormonal shifts.</div></div>
       <hr class="rule">
       <div class="pg-label" style="margin-bottom:16px">Research</div>
-      <div class="ref"><div class="ref-auth">Sadick, N. S. (2004)</div><div class="ref-body">Journal of Cosmetic and Laser Therapy found 65% reduction in inflammatory acne lesion counts with red light therapy, 2 treatments per week over 4 weeks.</div></div>
-      <div class="ref"><div class="ref-auth">Lee, S. Y. et al. (2013)</div><div class="ref-body">British Journal of Dermatology demonstrated 77.9% reduction of inflammatory acne spots and 34.2% reduction of non-inflammatory spots after 16 treatments over 8 weeks.</div></div>
-      <div class="ref"><div class="ref-auth">Morita, H. et al. (1993)</div><div class="ref-body">Japanese Journal of Clinical Dermatology: 79% of eczema patients reported reduced itching and 62% showed visible improvement in symptoms after red light therapy.</div></div>
-      <div class="ref"><div class="ref-auth">Kyoto University (2013)</div><div class="ref-body">Found 47% reduction in eczema severity scores (SCORAD) and significantly decreased leathery skin patches after red light treatment at 660nm.</div></div>
-      <div class="ref"><div class="ref-auth">Zhao et al. (2012)</div><div class="ref-body">Journal of Athletic Training demonstrated 30% increase in energy efficiency and morning alertness after red light therapy, with 14 nightly treatments improving mitochondrial function.</div></div>
+      <div class="ref"><div class="ref-auth">Gale et al. (2006)</div><div class="ref-body">50% reduction in chronic back pain intensity compared to placebo group after weekly treatment for 6 weeks. <em>Pain Research Management.</em></div></div>
+      <div class="ref"><div class="ref-auth">Hamblin &amp; Huang (2023)</div><div class="ref-body">NIR light therapy significantly reduced pain across spinal and musculoskeletal conditions through enhanced circulation and reduced inflammatory markers. <em>Journal of Rheumatology.</em></div></div>
+      <div class="ref"><div class="ref-auth">Ferraresi et al. (2015)</div><div class="ref-body">50% reduction in Delayed Onset Muscle Soreness (DOMS) following light therapy post-intense muscle training. Enhanced ATP production and reduced inflammatory markers in muscle tissue. <em>University of Western Sydney Study.</em></div></div>
+      <div class="ref"><div class="ref-auth">Fagiolini et al. (2013)</div><div class="ref-body">300% increase in sexual satisfaction and significant rises in serum testosterone after 3 treatments per week for 2 weeks. <em>European College of Neuropsychopharmacology.</em></div></div>
+      <div class="ref"><div class="ref-auth">Pillai et al. (2023)</div><div class="ref-body">Boosted mitochondrial ATP production by up to 70% through red and NIR light exposure. Direct improvement in cellular energy production supporting energy and vitality. <em>Scientific Reports.</em></div></div>
     </div>
   </div>
 
